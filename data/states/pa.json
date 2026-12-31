@@ -35,7 +35,7 @@
       "programs": [
         {
           "name": "PECO Residential Energy Efficiency Rebates",
-          "amount": "Up to $500 for heat pumps, $200 for smart thermostats, $250 for insulation, $50-$150 for ENERGY STAR appliances",
+          "amount": "$200 or $300 for air-source heat pumps ($150 or $300 for ductless mini-splits); up to $50 for smart thermostats; check current amount for insulation and appliances",
           "eligible_items": "High-efficiency HVAC systems, heat pumps, smart thermostats, insulation, ENERGY STAR appliances, LED lighting",
           "url": "https://www.peco.com/ways-to-save/for-your-home"
         },
@@ -52,7 +52,7 @@
       "programs": [
         {
           "name": "PPL Residential Rebate Programs",
-          "amount": "Up to $500 for heat pumps, $300 for insulation, $100 for smart thermostats",
+          "amount": "$225 or $325 for ENERGY STAR air-source heat pumps; check current amount for insulation and smart thermostats",
           "eligible_items": "High-efficiency HVAC, heat pumps, heat pump water heaters, smart thermostats, insulation",
           "url": "https://www.pplelectric.com/"
         }
@@ -63,7 +63,7 @@
       "programs": [
         {
           "name": "Duquesne Light Watt Choices Residential Rebates",
-          "amount": "Up to $500 for HVAC, $200 for insulation, $100 for smart thermostats",
+          "amount": "Up to $425 for heat pumps; up to $400 for building insulation; $50 for thermostats",
           "eligible_items": "High-efficiency heat pumps, central air conditioners, insulation, smart thermostats, ENERGY STAR appliances",
           "url": "https://dlcenergyrebates.com/"
         }

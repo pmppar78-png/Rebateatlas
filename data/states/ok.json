@@ -27,7 +27,7 @@
       "programs": [
         {
           "name": "OG&E Residential Rebates",
-          "amount": "Up to $500 for heat pumps, $200 for smart thermostats, $250 for insulation",
+          "amount": "Up to $3,000 for HVAC burnout replacement, $50 for smart thermostats, up to $500 for attic and wall insulation",
           "eligible_items": "High-efficiency heat pumps, central air conditioners, smart thermostats, insulation, duct sealing",
           "url": "https://oge.com/"
         },
@@ -55,7 +55,7 @@
       "programs": [
         {
           "name": "Residential Efficiency Rebates",
-          "amount": "Up to $400 for high-efficiency furnaces, $200 for water heaters",
+          "amount": "$650 for a new 95%+ AFUE furnace, $325 for a tankless water heater or $650 for a condensing tank water heater",
           "eligible_items": "High-efficiency natural gas furnaces, tankless water heaters, smart thermostats",
           "url": "https://www.oklahomanaturalgas.com/"
         }

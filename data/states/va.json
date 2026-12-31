@@ -35,7 +35,7 @@
       "programs": [
         {
           "name": "Dominion Energy Residential Efficiency Rebates",
-          "amount": "Up to $500 for heat pumps, $250 for insulation, $75 for smart thermostats",
+          "amount": "Check current amount for heat pumps and insulation; $25 upfront plus $25 per year for smart thermostat rewards",
           "eligible_items": "High-efficiency heat pumps, central air conditioners, insulation, duct sealing, smart thermostats, ENERGY STAR appliances",
           "url": "https://www.dominionenergy.com/virginia/save-energy"
         },
@@ -58,7 +58,7 @@
       "programs": [
         {
           "name": "Take Charge Virginia Residential Rebates",
-          "amount": "Up to $500 for heat pumps, $200 for insulation, $75 for smart thermostats",
+          "amount": "Up to $400 for ductless mini-splits (2026 program; check 2027 amount), up to $2,000 for attic insulation (2026 program; check 2027 amount), $75 for smart thermostats",
           "eligible_items": "High-efficiency heat pumps, central air conditioners, insulation, duct sealing, smart thermostats",
           "url": "https://takechargevirginia.com/"
         }

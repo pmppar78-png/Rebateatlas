@@ -35,13 +35,13 @@
       "programs": [
         {
           "name": "Home Performance with ENERGY STAR",
-          "amount": "Up to $2,500 in rebates for comprehensive improvements",
+          "amount": "Check current amount for comprehensive improvements",
           "eligible_items": "Insulation, air sealing, duct sealing, HVAC upgrades, windows",
           "url": "https://www.aps.com/"
         },
         {
           "name": "Cool Savings Rebate Program",
-          "amount": "Up to $500 for qualifying AC/heat pump systems",
+          "amount": "Check current amount for AC/heat pump systems",
           "eligible_items": "High-efficiency air conditioners and heat pumps meeting minimum SEER2 requirements",
           "url": "https://www.aps.com/"
         },
@@ -81,7 +81,7 @@
       "programs": [
         {
           "name": "Residential Energy Efficiency Rebates",
-          "amount": "Varies; up to $400 for HVAC, up to $250 for insulation",
+          "amount": "Up to $720 for heat pump quality installation; up to $600 for high-efficiency AC quality installation or up to $100 per ton for mini-splits; up to $800 for attic or roof insulation",
           "eligible_items": "High-efficiency air conditioners, heat pumps, insulation, duct sealing, shade screens",
           "url": "https://www.tep.com/save-energy/"
         }

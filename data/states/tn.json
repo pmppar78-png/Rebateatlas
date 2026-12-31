@@ -15,7 +15,7 @@
     {
       "name": "TVA EnergyRight Residential Services",
       "administrator": "Tennessee Valley Authority (TVA) and local power companies",
-      "amount": "Up to $1,500 for qualifying heat pumps, $500 for insulation, $75 for smart thermostats",
+      "amount": "Up to $1,500 for qualifying heat pumps, $300 each for attic insulation, wall insulation, air sealing and duct sealing, $75 for smart thermostats",
       "eligible_items": "Heat pumps, insulation, air sealing, duct sealing, ENERGY STAR appliances, smart thermostats",
       "details": "TVA's EnergyRight program offers energy efficiency rebates through local power companies across Tennessee. Includes home energy evaluations and rebates for qualifying improvements.",
       "url": "https://energyright.com/"
@@ -41,7 +41,7 @@
         },
         {
           "name": "TVA EnergyRight Home Uplift",
-          "amount": "Free energy upgrades for income-qualifying customers (up to $5,000 in improvements)",
+          "amount": "Free energy upgrades for income-qualifying customers",
           "eligible_items": "Insulation, air sealing, HVAC repair or replacement, lighting upgrades",
           "url": "https://energyright.com/residential/home-uplift/"
         }
@@ -52,7 +52,7 @@
       "programs": [
         {
           "name": "TVA EnergyRight Residential Rebates",
-          "amount": "Up to $1,500 for heat pumps, $500 for insulation",
+          "amount": "Up to $1,500 for heat pumps, $300 each for attic insulation, wall insulation and air sealing",
           "eligible_items": "Heat pumps, insulation, air sealing, duct sealing, smart thermostats",
           "url": "https://www.mlgw.com/residential"
         }
@@ -63,7 +63,7 @@
       "programs": [
         {
           "name": "TVA EnergyRight Rebates",
-          "amount": "Up to $1,500 for heat pumps, $500 for insulation",
+          "amount": "Up to $1,500 for heat pumps, $300 each for attic insulation, wall insulation, air sealing and duct sealing",
           "eligible_items": "Heat pumps, insulation, air sealing, duct sealing, smart thermostats, ENERGY STAR appliances",
           "url": "https://www.kub.org/"
         }

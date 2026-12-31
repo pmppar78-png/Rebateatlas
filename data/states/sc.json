@@ -35,7 +35,7 @@
       "programs": [
         {
           "name": "Duke Energy Smart $aver Rebates",
-          "amount": "Up to $600 for heat pumps, $200 for smart thermostats, $300 for insulation",
+          "amount": "Up to $900 for heat pumps; $200 for smart thermostats; $300 for insulation",
           "eligible_items": "High-efficiency heat pumps, central air conditioners, smart thermostats, insulation, duct sealing",
           "url": "https://www.duke-energy.com/home/products/smart-saver"
         },
@@ -52,7 +52,7 @@
       "programs": [
         {
           "name": "Dominion Energy Conservation Programs",
-          "amount": "Up to $500 for heat pumps, $200 for insulation, $100 for smart thermostats",
+          "amount": "Up to $500 for heat pumps, $300 for duct insulation, $100 for smart thermostats",
           "eligible_items": "High-efficiency HVAC systems, heat pumps, insulation, smart thermostats",
           "url": "https://www.dominionenergy.com/south-carolina/save-energy"
         }

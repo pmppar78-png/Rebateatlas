@@ -35,7 +35,7 @@
       "programs": [
         {
           "name": "Residential Efficiency Rebates",
-          "amount": "Up to $1,000 for windows, $500 for insulation, $100 for smart thermostats",
+          "amount": "$525 HVAC Smart rebate for heat pumps; Up to $1,000 for windows, $500 for insulation, $100 for smart thermostats",
           "eligible_items": "High-efficiency HVAC systems, insulation, air sealing, smart thermostats, ENERGY STAR appliances",
           "url": "https://www.oppd.com/"
         },
@@ -52,7 +52,7 @@
       "programs": [
         {
           "name": "Sustainable Energy Program (SEP)",
-          "amount": "Up to $600 for HVAC, $250 for insulation, $50 for smart thermostats",
+          "amount": "$1,000 for a qualifying heat pump (up to $4,000 with City of Lincoln funds for income-eligible households), up to $1,500 for insulation and air sealing, $50 for smart thermostats",
           "eligible_items": "High-efficiency heat pumps, central air conditioners, insulation, smart thermostats",
           "url": "https://www.les.com/"
         },

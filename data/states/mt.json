@@ -48,7 +48,7 @@
       "programs": [
         {
           "name": "NorthWestern Energy E+ Home Rebates",
-          "amount": "$50-$1,500 depending on measure",
+          "amount": "Central heat pump $450; furnaces $425; smart thermostats $70",
           "eligible_items": "Insulation, air sealing, heat pumps, smart thermostats, ENERGY STAR windows, high-efficiency furnaces, water heaters",
           "url": "https://www.northwesternenergy.com/"
         },

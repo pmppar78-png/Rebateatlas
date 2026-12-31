@@ -27,7 +27,7 @@
       "programs": [
         {
           "name": "Duke Energy Residential Smart $aver",
-          "amount": "Up to $900 for heat pumps, $200 for smart thermostats, $400 for duct sealing",
+          "amount": "Up to $900 for heat pumps ($350/$450/$700 on failure; $700/$800/$900 for early replacement), $200 for smart thermostats, up to $350 for duct sealing",
           "eligible_items": "High-efficiency heat pumps, central air conditioners, duct sealing, smart thermostats, attic insulation",
           "url": "https://www.duke-energy.com/home/products/smart-saver"
         },
@@ -44,7 +44,7 @@
       "programs": [
         {
           "name": "Residential Energy Efficiency Rebates",
-          "amount": "Up to $900 for heat pumps, $200 for smart thermostats, $300 for insulation",
+          "amount": "Up to $900 for heat pumps ($350/$450/$700 on failure; $700/$800/$900 for early replacement), $200 for smart thermostats, $300 for insulation",
           "eligible_items": "High-efficiency heat pumps, central air conditioners, smart thermostats, insulation, duct sealing",
           "url": "https://www.duke-energy.com/home/products/smart-saver"
         }

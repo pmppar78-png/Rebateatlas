@@ -49,13 +49,13 @@
         },
         {
           "name": "Building Envelope Program",
-          "amount": "Up to $1,335 for ceiling insulation; up to $150 for duct repair",
+          "amount": "$220 instant rebate for ceiling insulation; up to $150 for duct repair",
           "eligible_items": "Ceiling insulation, duct system testing and repair",
           "url": "https://www.fpl.com/save/programs.html"
         },
         {
           "name": "Residential AC Rebate",
-          "amount": "Up to $377 for qualifying high-efficiency systems",
+          "amount": "$200 instant rebate for central AC or heat pumps",
           "eligible_items": "High-efficiency central air conditioning systems meeting minimum SEER requirements",
           "url": "https://www.fpl.com/save/programs.html"
         }
@@ -72,13 +72,13 @@
         },
         {
           "name": "Residential HVAC Rebates",
-          "amount": "Up to $467 for qualifying systems",
+          "amount": "Up to $1,000 for HVAC in single-family homes",
           "eligible_items": "High-efficiency central air conditioning systems and heat pumps",
           "url": "https://www.duke-energy.com/"
         },
         {
           "name": "Ceiling Insulation Rebate",
-          "amount": "Up to $862 for qualifying improvements",
+          "amount": "Check current amount for ceiling insulation",
           "eligible_items": "Ceiling/attic insulation meeting minimum R-value requirements",
           "url": "https://www.duke-energy.com/"
         }
@@ -89,7 +89,7 @@
       "programs": [
         {
           "name": "Conservation Rebate Programs",
-          "amount": "Varies by measure; up to $477 for qualifying HVAC",
+          "amount": "Varies by measure; $40 to $550 for HVAC",
           "eligible_items": "High-efficiency air conditioning, ceiling insulation, duct repair, heat pump water heaters",
           "url": "https://www.tampaelectric.com/"
         },
@@ -106,7 +106,7 @@
       "programs": [
         {
           "name": "Residential Energy Efficiency Rebates",
-          "amount": "Varies; up to $300 for HVAC, up to $200 for insulation",
+          "amount": "$200 for HVAC; $350 for heat pump water heaters; up to $200 for insulation",
           "eligible_items": "High-efficiency HVAC systems, insulation, duct sealing, solar water heating",
           "url": "https://www.jea.com/residential_customers/residential_rebates/"
         }

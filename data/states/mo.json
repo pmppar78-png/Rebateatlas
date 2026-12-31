@@ -58,7 +58,7 @@
       "programs": [
         {
           "name": "Evergy Residential Rebates",
-          "amount": "$100-$1,000 depending on measure",
+          "amount": "Check current amount for the Missouri Evergy tier",
           "eligible_items": "ENERGY STAR heat pumps, central air conditioners, ductless mini-splits, smart thermostats, insulation",
           "url": "https://www.evergy.com/ways-to-save/rebates"
         },

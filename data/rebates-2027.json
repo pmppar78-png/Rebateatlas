@@ -1106,7 +1106,7 @@
             },
             {
               "name": "Appliance Rebate Program",
-              "amount": "Varies; typical rebates $50-$300",
+              "amount": "Check current amount for appliance rebates",
               "eligible_items": "ENERGY STAR certified heat pumps, water heaters, smart thermostats",
               "url": "https://www.alabamapower.com/residential/save-money-and-energy.html"
             }
@@ -1196,7 +1196,7 @@
           "programs": [
             {
               "name": "Residential Energy Efficiency Rebates",
-              "amount": "Varies by measure; up to $400 for heat pumps",
+              "amount": "Up to $2,500 in combined incentives for heat pumps, heat pump water heaters and smart thermostats",
               "eligible_items": "Central air conditioners, heat pumps, heat pump water heaters, smart thermostats",
               "url": "https://www.swepco.com/savings/"
             }
@@ -1252,13 +1252,13 @@
           "programs": [
             {
               "name": "Home Performance with ENERGY STAR",
-              "amount": "Up to $2,500 in rebates for comprehensive improvements",
+              "amount": "Check current amount for comprehensive improvements",
               "eligible_items": "Insulation, air sealing, duct sealing, HVAC upgrades, windows",
               "url": "https://www.aps.com/"
             },
             {
               "name": "Cool Savings Rebate Program",
-              "amount": "Up to $500 for qualifying AC/heat pump systems",
+              "amount": "Check current amount for AC/heat pump systems",
               "eligible_items": "High-efficiency air conditioners and heat pumps meeting minimum SEER2 requirements",
               "url": "https://www.aps.com/"
             },
@@ -1298,7 +1298,7 @@
           "programs": [
             {
               "name": "Residential Energy Efficiency Rebates",
-              "amount": "Varies; up to $400 for HVAC, up to $250 for insulation",
+              "amount": "Up to $720 for heat pump quality installation; up to $600 for high-efficiency AC quality installation or up to $100 per ton for mini-splits; up to $800 for attic or roof insulation",
               "eligible_items": "High-efficiency air conditioners, heat pumps, insulation, duct sealing, shade screens",
               "url": "https://www.tep.com/save-energy/"
             }
@@ -1382,7 +1382,7 @@
           "programs": [
             {
               "name": "Energy Efficiency Rebates",
-              "amount": "Varies; up to $3,200 for qualifying heat pump HVAC systems through TECH Clean California",
+              "amount": "No confirmed statewide TECH Clean California amount; check current program status",
               "eligible_items": "Heat pump HVAC, heat pump water heaters, smart thermostats, insulation, pool pumps",
               "url": "https://www.pge.com/en/save-energy-and-money/energy-saving-programs.html"
             },
@@ -1498,13 +1498,13 @@
           "programs": [
             {
               "name": "Residential Heating Efficiency Rebates",
-              "amount": "Up to $2,500 for qualifying heat pumps; up to $800 for furnaces",
+              "amount": "$300 to $600 per cooling ton for air-source heat pumps; up to $800 for furnaces",
               "eligible_items": "Cold-climate air source heat pumps, ground source heat pumps, high-efficiency furnaces, boilers, smart thermostats",
               "url": "https://co.my.xcelenergy.com/s/residential/heating-cooling"
             },
             {
               "name": "Home Insulation Rebate",
-              "amount": "Up to $700 for attic insulation; up to $2,000 for comprehensive improvements",
+              "amount": "30% of project cost (up to $500 for attic insulation, $400 for air sealing and $350 for wall insulation)",
               "eligible_items": "Attic insulation, wall insulation, air sealing, duct sealing",
               "url": "https://co.my.xcelenergy.com/s/residential"
             },
@@ -1527,7 +1527,7 @@
           "programs": [
             {
               "name": "Residential Rebate Program",
-              "amount": "Up to $1,000 for heat pumps; varies for other measures",
+              "amount": "$1,500 or $3,000 for qualifying heat pumps; varies for other measures",
               "eligible_items": "Heat pumps, high-efficiency water heaters, smart thermostats, insulation",
               "url": "https://www.csu.org/rebates-incentives/"
             }
@@ -1579,7 +1579,7 @@
         {
           "name": "Energize CT Heating and Cooling Rebates",
           "administrator": "Eversource and United Illuminating (UI), through Energize CT",
-          "amount": "Up to $15,000 for ground source heat pumps; up to $3,000 for air source heat pumps; up to $750 for heat pump water heaters",
+          "amount": "$1,500 per ton (up to $10,000 combined) for heat pumps replacing oil, propane, gas, or electric resistance; $900 for ENERGY STAR heat pump water heaters",
           "eligible_items": "Air source heat pumps, ductless mini-splits, ground source heat pumps, heat pump water heaters, high-efficiency boilers and furnaces",
           "url": "https://www.energizect.com/your-home"
         },
@@ -1617,7 +1617,7 @@
             },
             {
               "name": "Heating and Cooling Equipment Rebates",
-              "amount": "Up to $3,000 for heat pumps; up to $500 for furnaces/boilers",
+              "amount": "$1,500 per ton for air-source heat pumps (up to $10,000 combined); up to $500 for furnaces/boilers",
               "eligible_items": "Air source heat pumps, ductless mini-splits, heat pump water heaters, high-efficiency furnaces, boilers",
               "url": "https://www.eversource.com/content/ct-c/residential/save-money-energy"
             },
@@ -1640,7 +1640,7 @@
             },
             {
               "name": "Heating and Cooling Rebates",
-              "amount": "Up to $3,000 for qualifying heat pumps",
+              "amount": "$1,500 per ton for heat pumps (up to $10,000 combined)",
               "eligible_items": "Air source heat pumps, ductless mini-splits, heat pump water heaters, high-efficiency boilers",
               "url": "https://www.uinet.com/residential-rebates-and-programs"
             }
@@ -1710,7 +1710,7 @@
           "programs": [
             {
               "name": "Pepco Residential Energy Savings Rebates",
-              "amount": "Up to $1,500 for heat pumps, $500 for insulation, $200 for smart thermostats, $100-$300 for ENERGY STAR appliances",
+              "amount": "$250 to $5,000 through DCSEU for electric heat pumps, central AC and heat pump water heaters, $500 for insulation, $200 for smart thermostats, $100-$300 for ENERGY STAR appliances",
               "eligible_items": "High-efficiency heat pumps, central air conditioners, insulation, air sealing, smart thermostats, ENERGY STAR appliances, heat pump water heaters",
               "url": "https://www.pepco.com/WaysToSave/ForYourHome/Pages/default.aspx"
             },
@@ -1733,7 +1733,7 @@
           "programs": [
             {
               "name": "Washington Gas Residential Rebates",
-              "amount": "Up to $500 for high-efficiency furnaces, $300 for water heaters, $50 for smart thermostats",
+              "amount": "Up to $500 for high-efficiency furnaces, $100 off qualifying Rinnai water heaters, $50 for smart thermostats",
               "eligible_items": "High-efficiency natural gas furnaces, boilers, tankless water heaters, smart thermostats",
               "url": "https://www.washingtongas.com/"
             }
@@ -1801,19 +1801,19 @@
               "name": "Home Performance Rebates",
               "amount": "Varies; up to $2,000 for qualifying efficiency improvements",
               "eligible_items": "HVAC upgrades, insulation, air sealing, smart thermostats, ENERGY STAR appliances",
-              "url": "https://homeenergysavings.delmarva.com/md/residential/appliance-rebate-program"
+              "url": "https://www.delmarva.com/WaysToSave/ForYourHome/Pages/Delaware.aspx"
             },
             {
               "name": "Quick Home Energy Check-Up",
               "amount": "Free or low-cost home energy assessment",
               "eligible_items": "Energy assessment including free LED lighting and water-saving measures",
-              "url": "https://homeenergysavings.delmarva.com/md/residential/appliance-rebate-program"
+              "url": "https://www.delmarva.com/WaysToSave/ForYourHome/Pages/Delaware.aspx"
             },
             {
               "name": "Appliance Rebates",
               "amount": "Varies by appliance; $50-$300",
               "eligible_items": "ENERGY STAR certified appliances including clothes washers, heat pump water heaters, smart thermostats",
-              "url": "https://homeenergysavings.delmarva.com/md/residential/appliance-rebate-program"
+              "url": "https://www.delmarva.com/WaysToSave/ForYourHome/Pages/Delaware.aspx"
             }
           ]
         },
@@ -1902,13 +1902,13 @@
             },
             {
               "name": "Building Envelope Program",
-              "amount": "Up to $1,335 for ceiling insulation; up to $150 for duct repair",
+              "amount": "$220 instant rebate for ceiling insulation; up to $150 for duct repair",
               "eligible_items": "Ceiling insulation, duct system testing and repair",
               "url": "https://www.fpl.com/save/programs.html"
             },
             {
               "name": "Residential AC Rebate",
-              "amount": "Up to $377 for qualifying high-efficiency systems",
+              "amount": "$200 instant rebate for central AC or heat pumps",
               "eligible_items": "High-efficiency central air conditioning systems meeting minimum SEER requirements",
               "url": "https://www.fpl.com/save/programs.html"
             }
@@ -1925,13 +1925,13 @@
             },
             {
               "name": "Residential HVAC Rebates",
-              "amount": "Up to $467 for qualifying systems",
+              "amount": "Up to $1,000 for HVAC in single-family homes",
               "eligible_items": "High-efficiency central air conditioning systems and heat pumps",
               "url": "https://www.duke-energy.com/"
             },
             {
               "name": "Ceiling Insulation Rebate",
-              "amount": "Up to $862 for qualifying improvements",
+              "amount": "Check current amount for ceiling insulation",
               "eligible_items": "Ceiling/attic insulation meeting minimum R-value requirements",
               "url": "https://www.duke-energy.com/"
             }
@@ -1942,7 +1942,7 @@
           "programs": [
             {
               "name": "Conservation Rebate Programs",
-              "amount": "Varies by measure; up to $477 for qualifying HVAC",
+              "amount": "Varies by measure; $40 to $550 for HVAC",
               "eligible_items": "High-efficiency air conditioning, ceiling insulation, duct repair, heat pump water heaters",
               "url": "https://www.tampaelectric.com/"
             },
@@ -1959,7 +1959,7 @@
           "programs": [
             {
               "name": "Residential Energy Efficiency Rebates",
-              "amount": "Varies; up to $300 for HVAC, up to $200 for insulation",
+              "amount": "$200 for HVAC; $350 for heat pump water heaters; up to $200 for insulation",
               "eligible_items": "High-efficiency HVAC systems, insulation, duct sealing, solar water heating",
               "url": "https://www.jea.com/residential_customers/residential_rebates/"
             }
@@ -2011,7 +2011,7 @@
           "programs": [
             {
               "name": "Home Energy Improvement Program (HEIP)",
-              "amount": "Free home energy assessment; rebates up to $2,000 for qualifying improvements",
+              "amount": "Free home energy assessment; up to $1,500 for air-source heat pump conversion, up to $500 for a ductless mini-split, up to $300 for attic insulation, and up to $1,850 for the Home Comfort Trio bundle",
               "eligible_items": "Insulation, HVAC upgrades, duct sealing, air sealing, windows (requires home energy audit)",
               "url": "https://www.georgiapower.com/residential/save-money-and-energy.html"
             },
@@ -2029,7 +2029,7 @@
             },
             {
               "name": "Residential Energy Efficiency Rebates",
-              "amount": "Varies by measure; up to $250 for HVAC tune-up, up to $500 for heat pump",
+              "amount": "Up to $1,500 for heat pump conversion or up to $500 for a ductless mini-split; check current amount for HVAC tune-up",
               "eligible_items": "ENERGY STAR rated HVAC systems, heat pumps, water heaters, duct sealing",
               "url": "https://www.georgiapower.com/residential/save-money-and-energy.html"
             }
@@ -2210,7 +2210,7 @@
           "programs": [
             {
               "name": "Alliant Energy Residential Rebates",
-              "amount": "$50-$1,200 depending on measure",
+              "amount": "Air-source heat pumps $300–$713; geothermal heat pumps $900–$1,200; heat pump water heaters $225",
               "eligible_items": "Heat pumps, central air conditioners, furnaces, insulation, smart thermostats, heat pump water heaters",
               "url": "https://www.alliantenergy.com/WaysToSave/RebatesAndDiscounts"
             },
@@ -2272,7 +2272,7 @@
           "programs": [
             {
               "name": "Home Improvement Program",
-              "amount": "Varies by measure: up to $1,000 for heat pumps, $100-$400 for weatherization",
+              "amount": "Varies by measure: $800 for ducted heat pumps or $400 for ductless heat pumps, $100-$400 for weatherization",
               "eligible_items": "Ductless heat pumps, central heat pumps, insulation, windows, smart thermostats",
               "url": "https://www.idahopower.com/energy-environment/ways-to-save/savings-for-your-home/"
             },
@@ -2517,7 +2517,7 @@
             },
             {
               "name": "Evergy Heating and Cooling Rebates",
-              "amount": "$200-$1,000 depending on equipment type and efficiency",
+              "amount": "Up to $1,000 for heat pumps and central air conditioners in Kansas (2026 schedule)",
               "eligible_items": "ENERGY STAR central air conditioners, heat pumps, ductless mini-splits, smart thermostats",
               "url": "https://www.evergy.com/ways-to-save/rebates"
             }
@@ -2688,7 +2688,7 @@
           "programs": [
             {
               "name": "SWEPCO Residential Energy Efficiency Rebates",
-              "amount": "$50-$600 depending on measure",
+              "amount": "Up to $2,500 in combined incentives for heat pumps, heat pump water heaters and smart thermostats",
               "eligible_items": "Heat pumps, central air conditioners, smart thermostats, ENERGY STAR appliances",
               "url": "https://www.swepco.com/savings/"
             }
@@ -2758,7 +2758,7 @@
           "programs": [
             {
               "name": "Mass Save Residential Rebates (Eversource)",
-              "amount": "$50-$10,000+ depending on measure and income eligibility",
+              "amount": "2027 heat pump rebates up to $7,500; smart thermostats up to $100",
               "eligible_items": "Heat pumps, insulation, air sealing, smart thermostats, ENERGY STAR appliances, heat pump water heaters",
               "url": "https://www.masssave.com/residential"
             },
@@ -2781,7 +2781,7 @@
           "programs": [
             {
               "name": "Mass Save Residential Rebates (National Grid)",
-              "amount": "$50-$10,000+ depending on measure and income eligibility",
+              "amount": "2027 heat pump rebates up to $7,500; smart thermostats up to $100",
               "eligible_items": "Heat pumps, insulation, air sealing, smart thermostats, ENERGY STAR appliances, heat pump water heaters",
               "url": "https://www.masssave.com/residential"
             },
@@ -2861,7 +2861,7 @@
           "programs": [
             {
               "name": "BGE Smart Energy Savers Program",
-              "amount": "$75-$3,000 depending on measure",
+              "amount": "Heat pump water heaters up to $1,600; home performance rebates averaging $3,000; smart thermostats up to $100",
               "eligible_items": "HVAC upgrades, heat pumps, smart thermostats, insulation, air sealing, ENERGY STAR appliances, LED lighting",
               "url": "https://bgesmartenergy.com/residential"
             },
@@ -3140,7 +3140,7 @@
             },
             {
               "name": "Xcel Energy Residential Heating and Cooling Rebates",
-              "amount": "$200-$2,500 depending on equipment type and efficiency level",
+              "amount": "Air-source heat pumps $500–$2,000; heat pump water heaters $400–$500",
               "eligible_items": "Air source heat pumps, ground source heat pumps, ductless mini-splits, high-efficiency furnaces, central air conditioners, smart thermostats",
               "url": "https://www.xcelenergy.com/programs_and_rebates/residential_programs_and_rebates/heating_and_cooling"
             },
@@ -3157,7 +3157,7 @@
           "programs": [
             {
               "name": "CenterPoint Energy Home Energy Rebates",
-              "amount": "$50-$1,500 depending on measure",
+              "amount": "Attic air sealing $750–$1,300; wall insulation $1,500; gas water heaters $250–$500",
               "eligible_items": "High-efficiency furnaces, boilers, water heaters, insulation, air sealing, smart thermostats",
               "url": "https://www.centerpointenergy.com/"
             },
@@ -3246,7 +3246,7 @@
           "programs": [
             {
               "name": "Evergy Residential Rebates",
-              "amount": "$100-$1,000 depending on measure",
+              "amount": "Check current amount for the Missouri Evergy tier",
               "eligible_items": "ENERGY STAR heat pumps, central air conditioners, ductless mini-splits, smart thermostats, insulation",
               "url": "https://www.evergy.com/ways-to-save/rebates"
             },
@@ -3308,7 +3308,7 @@
           "programs": [
             {
               "name": "Entergy Solutions Residential Program",
-              "amount": "$25-$500 depending on measure",
+              "amount": "Split air-source heat pumps $500/$750/$1,100 by efficiency tier",
               "eligible_items": "Smart thermostats, HVAC tune-ups, duct sealing, insulation, LED lighting",
               "url": "https://www.entergy.com/residential/energy-efficiency/"
             },
@@ -3325,7 +3325,7 @@
           "programs": [
             {
               "name": "Mississippi Power Residential Energy Efficiency Programs",
-              "amount": "$25-$400 depending on measure",
+              "amount": "HVAC up to $200 per ton; heat pump water heaters $350",
               "eligible_items": "HVAC tune-ups, duct sealing, insulation, LED lighting, smart thermostats",
               "url": "https://www.mississippipower.com/"
             }
@@ -3386,7 +3386,7 @@
           "programs": [
             {
               "name": "NorthWestern Energy E+ Home Rebates",
-              "amount": "$50-$1,500 depending on measure",
+              "amount": "Central heat pump $450; furnaces $425; smart thermostats $70",
               "eligible_items": "Insulation, air sealing, heat pumps, smart thermostats, ENERGY STAR windows, high-efficiency furnaces, water heaters",
               "url": "https://www.northwesternenergy.com/"
             },
@@ -3469,7 +3469,7 @@
           "programs": [
             {
               "name": "Duke Energy Residential Smart $aver",
-              "amount": "Up to $900 for heat pumps, $200 for smart thermostats, $400 for duct sealing",
+              "amount": "Up to $900 for heat pumps ($350/$450/$700 on failure; $700/$800/$900 for early replacement), $200 for smart thermostats, up to $350 for duct sealing",
               "eligible_items": "High-efficiency heat pumps, central air conditioners, duct sealing, smart thermostats, attic insulation",
               "url": "https://www.duke-energy.com/home/products/smart-saver"
             },
@@ -3486,7 +3486,7 @@
           "programs": [
             {
               "name": "Residential Energy Efficiency Rebates",
-              "amount": "Up to $900 for heat pumps, $200 for smart thermostats, $300 for insulation",
+              "amount": "Up to $900 for heat pumps ($350/$450/$700 on failure; $700/$800/$900 for early replacement), $200 for smart thermostats, $300 for insulation",
               "eligible_items": "High-efficiency heat pumps, central air conditioners, smart thermostats, insulation, duct sealing",
               "url": "https://www.duke-energy.com/home/products/smart-saver"
             }
@@ -3546,7 +3546,7 @@
           "programs": [
             {
               "name": "Xcel Energy Residential Rebates",
-              "amount": "Up to $800 for heat pumps, $400 for insulation, $75 for smart thermostats",
+              "amount": "$500 to $2,000 for air-source heat pumps depending on equipment, $400 for insulation, $75 for smart thermostats",
               "eligible_items": "High-efficiency furnaces, central air conditioners, heat pumps, insulation, smart thermostats, ENERGY STAR appliances",
               "url": "https://www.xcelenergy.com/programs_and_rebates/residential_programs_and_rebates"
             },
@@ -3626,7 +3626,7 @@
           "programs": [
             {
               "name": "Residential Efficiency Rebates",
-              "amount": "Up to $1,000 for windows, $500 for insulation, $100 for smart thermostats",
+              "amount": "$525 HVAC Smart rebate for heat pumps; Up to $1,000 for windows, $500 for insulation, $100 for smart thermostats",
               "eligible_items": "High-efficiency HVAC systems, insulation, air sealing, smart thermostats, ENERGY STAR appliances",
               "url": "https://www.oppd.com/"
             },
@@ -3643,7 +3643,7 @@
           "programs": [
             {
               "name": "Sustainable Energy Program (SEP)",
-              "amount": "Up to $600 for HVAC, $250 for insulation, $50 for smart thermostats",
+              "amount": "$1,000 for a qualifying heat pump (up to $4,000 with City of Lincoln funds for income-eligible households), up to $1,500 for insulation and air sealing, $50 for smart thermostats",
               "eligible_items": "High-efficiency heat pumps, central air conditioners, insulation, smart thermostats",
               "url": "https://www.les.com/"
             },
@@ -3712,13 +3712,13 @@
           "programs": [
             {
               "name": "NHSaves Heat Pump Rebates",
-              "amount": "Up to $500 per indoor head for qualifying ductless mini-split heat pumps",
+              "amount": "Check current amount for ductless mini-split heat pumps",
               "eligible_items": "ENERGY STAR certified ductless mini-split heat pumps and ducted heat pump systems",
               "url": "https://nhsaves.com/residential/heating-cooling/"
             },
             {
               "name": "NHSaves Home Performance with ENERGY STAR",
-              "amount": "Up to 50% of project cost, up to $4,000 for weatherization improvements",
+              "amount": "Up to 50% of project cost, up to $6,000 for overall home performance improvements (2026 NHSaves amount)",
               "eligible_items": "Insulation, air sealing, duct sealing, heating system upgrades following a home energy audit",
               "url": "https://nhsaves.com/residential/heating-cooling/"
             },
@@ -3809,7 +3809,7 @@
           "programs": [
             {
               "name": "PSE&G Residential Efficiency Rebates",
-              "amount": "Up to $500 for HVAC, $200-$500 for insulation, $100 for smart thermostats",
+              "amount": "Instant contractor rebates for HVAC (check current amount); up to $25,000 in financing ($75,000 with electrification); check current amount for insulation and smart thermostats",
               "eligible_items": "High-efficiency furnaces, central air conditioners, heat pumps, insulation, smart thermostats",
               "url": "https://nj.pseg.com/"
             },
@@ -3882,7 +3882,7 @@
           "programs": [
             {
               "name": "PNM Residential Rebates",
-              "amount": "Up to $800 for heat pumps, $400 for insulation, $100 for smart thermostats",
+              "amount": "Check current amount for heat pumps and insulation; $50 for smart thermostats",
               "eligible_items": "High-efficiency heat pumps, central air conditioners, insulation, duct sealing, smart thermostats, ENERGY STAR appliances",
               "url": "https://www.pnm.com/rebates-and-discounts"
             },
@@ -3966,7 +3966,7 @@
           "programs": [
             {
               "name": "Residential Energy Efficiency Rebates",
-              "amount": "Up to $1,800 for heat pumps, $750 for smart thermostats and insulation, $50-$200 for ENERGY STAR appliances",
+              "amount": "Check current amount for heat pumps; up to $300 for weatherization; free smart thermostats (up to four, valued at $300 each); check current amount for appliances",
               "eligible_items": "High-efficiency HVAC systems, heat pumps, insulation, smart thermostats, ENERGY STAR windows, duct sealing",
               "url": "https://www.nvenergy.com/save-with-powershift"
             },
@@ -4052,7 +4052,7 @@
           "programs": [
             {
               "name": "Con Edison Residential Energy Efficiency Rebates",
-              "amount": "Up to $1,000 for heat pumps, $300 for smart thermostats, $500 for insulation",
+              "amount": "Check current amount for heat pumps; $85 for smart thermostat enrollment; up to $4,000 for insulation and air sealing",
               "eligible_items": "High-efficiency heat pumps, smart thermostats, insulation, ENERGY STAR appliances, EV chargers",
               "url": "https://www.coned.com/en/save-money/rebates-incentives-tax-credits"
             },
@@ -4080,7 +4080,7 @@
           "programs": [
             {
               "name": "PSEG LI Home Comfort Program",
-              "amount": "Up to $1,500 for heat pumps, up to $1,000 for other HVAC",
+              "amount": "Check current amount for heat pumps and other HVAC",
               "eligible_items": "Heat pumps, central air conditioning, insulation, duct sealing",
               "url": "https://www.psegliny.com/saveenergyandmoney"
             },
@@ -4142,7 +4142,7 @@
           "programs": [
             {
               "name": "AEP Ohio Energy Efficiency Rebates",
-              "amount": "Up to $500 for heat pumps, $300 for smart thermostats and insulation, $50-$200 for ENERGY STAR appliances",
+              "amount": "Check current amount for heat pumps and insulation; up to $75 instant discount or $50 enrollment gift card for smart thermostats; check current amount for appliances",
               "eligible_items": "High-efficiency HVAC systems, heat pumps, smart thermostats, insulation, ENERGY STAR appliances, heat pump water heaters",
               "url": "https://www.aepohio.com/savings/"
             },
@@ -4219,7 +4219,7 @@
           "programs": [
             {
               "name": "OG&E Residential Rebates",
-              "amount": "Up to $500 for heat pumps, $200 for smart thermostats, $250 for insulation",
+              "amount": "Up to $3,000 for HVAC burnout replacement, $50 for smart thermostats, up to $500 for attic and wall insulation",
               "eligible_items": "High-efficiency heat pumps, central air conditioners, smart thermostats, insulation, duct sealing",
               "url": "https://oge.com/"
             },
@@ -4247,7 +4247,7 @@
           "programs": [
             {
               "name": "Residential Efficiency Rebates",
-              "amount": "Up to $400 for high-efficiency furnaces, $200 for water heaters",
+              "amount": "$650 for a new 95%+ AFUE furnace, $325 for a tankless water heater or $650 for a condensing tank water heater",
               "eligible_items": "High-efficiency natural gas furnaces, tankless water heaters, smart thermostats",
               "url": "https://www.oklahomanaturalgas.com/"
             }
@@ -4310,13 +4310,13 @@
           "programs": [
             {
               "name": "Energy Trust Residential Rebates (PGE territory)",
-              "amount": "Up to $3,000 for heat pumps, $2,500 for insulation, $1,000 for heat pump water heaters",
+              "amount": "Up to $3,000 for heat pumps, $1.25 to $1.50 per sq ft for attic insulation, heat pump water heaters: $1,000 in-store or $1,200 contractor-installed",
               "eligible_items": "Heat pumps, insulation, air sealing, smart thermostats, heat pump water heaters, windows",
               "url": "https://www.energytrust.org/residential/"
             },
             {
               "name": "PGE Smart Thermostat Program",
-              "amount": "Up to $100 instant rebate or free smart thermostat",
+              "amount": "$25 to $125 for smart thermostat purchases",
               "eligible_items": "Qualifying smart thermostats",
               "url": "https://portlandgeneral.com/save-money"
             }
@@ -4327,7 +4327,7 @@
           "programs": [
             {
               "name": "Energy Trust Residential Rebates (Pacific Power territory)",
-              "amount": "Up to $3,000 for heat pumps, $2,500 for insulation, $1,000 for heat pump water heaters",
+              "amount": "$800 to $2,000 for qualifying heat pumps, $0.75 to $2.25 per sq ft for insulation, heat pump water heaters: $1,000 in-store or $1,200 contractor-installed",
               "eligible_items": "Heat pumps, insulation, air sealing, smart thermostats, heat pump water heaters, windows",
               "url": "https://www.energytrust.org/residential/"
             }
@@ -4338,7 +4338,7 @@
           "programs": [
             {
               "name": "Energy Trust Gas Efficiency Rebates",
-              "amount": "Up to $1,000 for high-efficiency furnaces, $600 for insulation, $300 for water heaters",
+              "amount": "Up to $1,800 for high-efficiency furnace upgrades, $600 for insulation, $400 Energy Trust incentive for a tankless water heater",
               "eligible_items": "High-efficiency natural gas furnaces, tankless water heaters, insulation, smart thermostats",
               "url": "https://www.energytrust.org/residential/"
             }
@@ -4394,7 +4394,7 @@
           "programs": [
             {
               "name": "PECO Residential Energy Efficiency Rebates",
-              "amount": "Up to $500 for heat pumps, $200 for smart thermostats, $250 for insulation, $50-$150 for ENERGY STAR appliances",
+              "amount": "$200 or $300 for air-source heat pumps ($150 or $300 for ductless mini-splits); up to $50 for smart thermostats; check current amount for insulation and appliances",
               "eligible_items": "High-efficiency HVAC systems, heat pumps, smart thermostats, insulation, ENERGY STAR appliances, LED lighting",
               "url": "https://www.peco.com/ways-to-save/for-your-home"
             },
@@ -4411,7 +4411,7 @@
           "programs": [
             {
               "name": "PPL Residential Rebate Programs",
-              "amount": "Up to $500 for heat pumps, $300 for insulation, $100 for smart thermostats",
+              "amount": "$225 or $325 for ENERGY STAR air-source heat pumps; check current amount for insulation and smart thermostats",
               "eligible_items": "High-efficiency HVAC, heat pumps, heat pump water heaters, smart thermostats, insulation",
               "url": "https://www.pplelectric.com/"
             }
@@ -4422,7 +4422,7 @@
           "programs": [
             {
               "name": "Duquesne Light Watt Choices Residential Rebates",
-              "amount": "Up to $500 for HVAC, $200 for insulation, $100 for smart thermostats",
+              "amount": "Up to $425 for heat pumps; up to $400 for building insulation; $50 for thermostats",
               "eligible_items": "High-efficiency heat pumps, central air conditioners, insulation, smart thermostats, ENERGY STAR appliances",
               "url": "https://dlcenergyrebates.com/"
             }
@@ -4456,7 +4456,7 @@
         {
           "name": "RI Energy (formerly National Grid) Residential Energy Efficiency Programs",
           "administrator": "RI Energy / Rhode Island Energy Efficiency Resource Management Council",
-          "amount": "Up to $2,000 for heat pumps, up to $4,000 for weatherization, $50-$750 for ENERGY STAR appliances",
+          "amount": "Heat pumps: 2026 rates: $625 per ton for central ducted heat pumps, $450 per ton for ducted mini-splits, $325 per ton for non-ducted mini-splits, and $1,500 per ton enhanced rebate for homes heated by electric baseboard, up to $4,000 for weatherization, $50-$750 for ENERGY STAR appliances",
           "eligible_items": "Heat pumps (ductless and ducted), insulation, air sealing, smart thermostats, ENERGY STAR appliances, heat pump water heaters, windows",
           "url": "https://www.rienergy.com/"
         },
@@ -4487,7 +4487,7 @@
             },
             {
               "name": "Heat Pump Rebates",
-              "amount": "Up to $2,000 per system for qualifying air-source heat pumps",
+              "amount": "2026 rates: $625 per ton for central ducted heat pumps, $450 per ton for ducted mini-splits, $325 per ton for non-ducted mini-splits, and $1,500 per ton enhanced rebate for homes heated by electric baseboard",
               "eligible_items": "ENERGY STAR certified ductless mini-split and ducted heat pump systems",
               "url": "https://www.rienergy.com/"
             },
@@ -4553,7 +4553,7 @@
           "programs": [
             {
               "name": "Duke Energy Smart $aver Rebates",
-              "amount": "Up to $600 for heat pumps, $200 for smart thermostats, $300 for insulation",
+              "amount": "Up to $900 for heat pumps; $200 for smart thermostats; $300 for insulation",
               "eligible_items": "High-efficiency heat pumps, central air conditioners, smart thermostats, insulation, duct sealing",
               "url": "https://www.duke-energy.com/home/products/smart-saver"
             },
@@ -4570,7 +4570,7 @@
           "programs": [
             {
               "name": "Dominion Energy Conservation Programs",
-              "amount": "Up to $500 for heat pumps, $200 for insulation, $100 for smart thermostats",
+              "amount": "Up to $500 for heat pumps, $300 for duct insulation, $100 for smart thermostats",
               "eligible_items": "High-efficiency HVAC systems, heat pumps, insulation, smart thermostats",
               "url": "https://www.dominionenergy.com/south-carolina/save-energy"
             }
@@ -4630,7 +4630,7 @@
           "programs": [
             {
               "name": "Black Hills Energy Residential Rebates",
-              "amount": "Up to $500 for high-efficiency furnaces, $200 for water heaters, $50 for smart thermostats",
+              "amount": "Up to $500 for high-efficiency furnaces, $250 for heat pump water heaters (2026 form; check current amount), up to $75 for smart thermostats (2026 form)",
               "eligible_items": "High-efficiency natural gas furnaces, tankless water heaters, smart thermostats, insulation",
               "url": "https://www.blackhillsenergy.com/efficiency-and-savings/residential-rebates"
             },
@@ -4647,7 +4647,7 @@
           "programs": [
             {
               "name": "Xcel Energy Residential Rebates",
-              "amount": "Up to $800 for heat pumps, $300 for insulation, $75 for smart thermostats",
+              "amount": "$500 to $2,000 for air-source heat pumps depending on equipment, $300 for insulation, $75 for smart thermostats",
               "eligible_items": "High-efficiency heat pumps, central air conditioners, insulation, smart thermostats",
               "url": "https://www.xcelenergy.com/programs_and_rebates/residential_programs_and_rebates"
             }
@@ -4696,7 +4696,7 @@
         {
           "name": "TVA EnergyRight Residential Services",
           "administrator": "Tennessee Valley Authority (TVA) and local power companies",
-          "amount": "Up to $1,500 for qualifying heat pumps, $500 for insulation, $75 for smart thermostats",
+          "amount": "Up to $1,500 for qualifying heat pumps, $300 each for attic insulation, wall insulation, air sealing and duct sealing, $75 for smart thermostats",
           "eligible_items": "Heat pumps, insulation, air sealing, duct sealing, ENERGY STAR appliances, smart thermostats",
           "url": "https://energyright.com/"
         },
@@ -4720,7 +4720,7 @@
             },
             {
               "name": "TVA EnergyRight Home Uplift",
-              "amount": "Free energy upgrades for income-qualifying customers (up to $5,000 in improvements)",
+              "amount": "Free energy upgrades for income-qualifying customers",
               "eligible_items": "Insulation, air sealing, HVAC repair or replacement, lighting upgrades",
               "url": "https://energyright.com/residential/home-uplift/"
             }
@@ -4731,7 +4731,7 @@
           "programs": [
             {
               "name": "TVA EnergyRight Residential Rebates",
-              "amount": "Up to $1,500 for heat pumps, $500 for insulation",
+              "amount": "Up to $1,500 for heat pumps, $300 each for attic insulation, wall insulation and air sealing",
               "eligible_items": "Heat pumps, insulation, air sealing, duct sealing, smart thermostats",
               "url": "https://www.mlgw.com/residential"
             }
@@ -4742,7 +4742,7 @@
           "programs": [
             {
               "name": "TVA EnergyRight Rebates",
-              "amount": "Up to $1,500 for heat pumps, $500 for insulation",
+              "amount": "Up to $1,500 for heat pumps, $300 each for attic insulation, wall insulation, air sealing and duct sealing",
               "eligible_items": "Heat pumps, insulation, air sealing, duct sealing, smart thermostats, ENERGY STAR appliances",
               "url": "https://www.kub.org/"
             }
@@ -4812,7 +4812,7 @@
           "programs": [
             {
               "name": "CenterPoint Hard-to-Reach and Standard Offer Programs",
-              "amount": "Up to $500 for HVAC, $300 for insulation, free weatherization for income-qualifying",
+              "amount": "HVAC incentives starting at $200, $300 for insulation, free weatherization for income-qualifying",
               "eligible_items": "High-efficiency HVAC, insulation, duct sealing, smart thermostats; enhanced measures for income-qualifying customers",
               "url": "https://www.centerpointenergy.com/"
             }
@@ -4823,7 +4823,7 @@
           "programs": [
             {
               "name": "Austin Energy Power Saver Rebates",
-              "amount": "Up to $1,300 for heat pumps, $600 for insulation, $1,000 for heat pump water heaters",
+              "amount": "Check current amount for heat pumps and insulation; $1,000 for heat pump water heaters",
               "eligible_items": "Heat pumps, central air conditioners, insulation, air sealing, duct sealing, heat pump water heaters, solar",
               "url": "https://savings.austinenergy.com/rebates/residential/"
             },
@@ -4884,7 +4884,7 @@
           "programs": [
             {
               "name": "Wattsmart Residential Rebates",
-              "amount": "Up to $1,400 for heat pumps, $300 for insulation, $100 for smart thermostats, $300 for heat pump water heaters",
+              "amount": "Up to $1,600 for air-source heat pumps or up to $1,700 for ductless heat pumps; up to $0.65 per sq ft for insulation; up to $75 for smart thermostats; check current amount for heat pump water heaters",
               "eligible_items": "High-efficiency heat pumps, central air conditioners, insulation, smart thermostats, heat pump water heaters, ENERGY STAR windows",
               "url": "https://www.rockymountainpower.net/savings-energy-choices/home.html"
             },
@@ -4967,7 +4967,7 @@
           "programs": [
             {
               "name": "Dominion Energy Residential Efficiency Rebates",
-              "amount": "Up to $500 for heat pumps, $250 for insulation, $75 for smart thermostats",
+              "amount": "Check current amount for heat pumps and insulation; $25 upfront plus $25 per year for smart thermostat rewards",
               "eligible_items": "High-efficiency heat pumps, central air conditioners, insulation, duct sealing, smart thermostats, ENERGY STAR appliances",
               "url": "https://www.dominionenergy.com/virginia/save-energy"
             },
@@ -4990,7 +4990,7 @@
           "programs": [
             {
               "name": "Take Charge Virginia Residential Rebates",
-              "amount": "Up to $500 for heat pumps, $200 for insulation, $75 for smart thermostats",
+              "amount": "Up to $400 for ductless mini-splits (2026 program; check 2027 amount), up to $2,000 for attic insulation (2026 program; check 2027 amount), $75 for smart thermostats",
               "eligible_items": "High-efficiency heat pumps, central air conditioners, insulation, duct sealing, smart thermostats",
               "url": "https://takechargevirginia.com/"
             }
@@ -5147,7 +5147,7 @@
           "programs": [
             {
               "name": "PSE Residential Rebates",
-              "amount": "Up to $2,000 for heat pumps, $1,500 for ductless heat pumps, $600 for insulation, $100 for smart thermostats",
+              "amount": "$1,500 for heat pumps ($2,400 with Efficiency Boost; $4,000 for income-qualified gas conversions); up to $3,500 for attic insulation; $75 for smart thermostats (up to $175 with Efficiency Boost)",
               "eligible_items": "Heat pumps (ductless and ducted), insulation, air sealing, smart thermostats, heat pump water heaters, ENERGY STAR windows",
               "url": "https://www.pse.com/rebates"
             },
@@ -5170,7 +5170,7 @@
             },
             {
               "name": "Seattle City Light Rebates",
-              "amount": "Up to $2,000 for heat pumps, $500 for heat pump water heaters, $200 for smart thermostats",
+              "amount": "$1,250 to $2,000 for heat pumps; $750 for heat pump water heaters; $50 for qualifying smart thermostats",
               "eligible_items": "Heat pumps, heat pump water heaters, smart thermostats, ENERGY STAR appliances",
               "url": "https://www.seattle.gov/city-light/residential-services/home-energy-solutions"
             }
@@ -5219,7 +5219,7 @@
         {
           "name": "Focus on Energy Residential Programs",
           "administrator": "Focus on Energy (Wisconsin's statewide energy efficiency program)",
-          "amount": "Up to $1,200 for heat pumps, $500 for insulation, $200 for smart thermostats, $750 for heat pump water heaters, $500 for ENERGY STAR appliances",
+          "amount": "Up to $1,200 for heat pumps, $500 for insulation, $200 for smart thermostats, an instant discount of at least $300 for heat pump water heaters, $500 for ENERGY STAR appliances",
           "eligible_items": "Heat pumps (ductless and ducted), insulation, air sealing, smart thermostats, heat pump water heaters, ENERGY STAR appliances, furnaces, boilers",
           "url": "https://focusonenergy.com/residential"
         },
@@ -5244,7 +5244,7 @@
           "programs": [
             {
               "name": "Focus on Energy Rebates (WE Energies territory)",
-              "amount": "Up to $1,200 for heat pumps, $500 for insulation, $200 for smart thermostats",
+              "amount": "Up to $1,000 for heat pumps, $500 for insulation, up to $50 for smart thermostats",
               "eligible_items": "Heat pumps, insulation, air sealing, smart thermostats, heat pump water heaters, ENERGY STAR appliances",
               "url": "https://focusonenergy.com/residential"
             },
@@ -5261,7 +5261,7 @@
           "programs": [
             {
               "name": "Focus on Energy Rebates (Alliant territory)",
-              "amount": "Up to $1,200 for heat pumps, $500 for insulation, $200 for smart thermostats",
+              "amount": "Up to $1,000 for heat pumps, $500 for insulation, $200 for smart thermostats",
               "eligible_items": "Heat pumps, insulation, air sealing, smart thermostats, heat pump water heaters, ENERGY STAR appliances",
               "url": "https://focusonenergy.com/residential"
             }
@@ -5327,7 +5327,7 @@
           "programs": [
             {
               "name": "Take Charge West Virginia Residential Rebates",
-              "amount": "Up to $500 for heat pumps, $200 for insulation, $75 for smart thermostats",
+              "amount": "$600 for ducted heat pumps; up to $500 for attic insulation; $50 for smart thermostats",
               "eligible_items": "High-efficiency heat pumps, central air conditioners, insulation, duct sealing, smart thermostats",
               "url": "https://takechargewv.com/"
             },
@@ -5404,7 +5404,7 @@
           "programs": [
             {
               "name": "Wattsmart Residential Rebates",
-              "amount": "Up to $1,000 for heat pumps, $300 for insulation, $100 for smart thermostats",
+              "amount": "Up to $1,700 for air-source heat pumps or up to $2,000 for ductless heat pumps, $300 for insulation, $100 for smart thermostats",
               "eligible_items": "High-efficiency heat pumps, central air conditioners, insulation, smart thermostats, heat pump water heaters",
               "url": "https://www.rockymountainpower.net/savings-energy-choices/home.html"
             },

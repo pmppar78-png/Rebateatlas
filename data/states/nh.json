@@ -35,13 +35,13 @@
       "programs": [
         {
           "name": "NHSaves Heat Pump Rebates",
-          "amount": "Up to $500 per indoor head for qualifying ductless mini-split heat pumps",
+          "amount": "Check current amount for ductless mini-split heat pumps",
           "eligible_items": "ENERGY STAR certified ductless mini-split heat pumps and ducted heat pump systems",
           "url": "https://nhsaves.com/residential/heating-cooling/"
         },
         {
           "name": "NHSaves Home Performance with ENERGY STAR",
-          "amount": "Up to 50% of project cost, up to $4,000 for weatherization improvements",
+          "amount": "Up to 50% of project cost, up to $6,000 for overall home performance improvements (2026 NHSaves amount)",
           "eligible_items": "Insulation, air sealing, duct sealing, heating system upgrades following a home energy audit",
           "url": "https://nhsaves.com/residential/heating-cooling/"
         },

@@ -51,7 +51,7 @@
       "programs": [
         {
           "name": "Pepco Residential Energy Savings Rebates",
-          "amount": "Up to $1,500 for heat pumps, $500 for insulation, $200 for smart thermostats, $100-$300 for ENERGY STAR appliances",
+          "amount": "$250 to $5,000 through DCSEU for electric heat pumps, central AC and heat pump water heaters, $500 for insulation, $200 for smart thermostats, $100-$300 for ENERGY STAR appliances",
           "eligible_items": "High-efficiency heat pumps, central air conditioners, insulation, air sealing, smart thermostats, ENERGY STAR appliances, heat pump water heaters",
           "url": "https://www.pepco.com/WaysToSave/ForYourHome/Pages/default.aspx"
         },
@@ -74,7 +74,7 @@
       "programs": [
         {
           "name": "Washington Gas Residential Rebates",
-          "amount": "Up to $500 for high-efficiency furnaces, $300 for water heaters, $50 for smart thermostats",
+          "amount": "Up to $500 for high-efficiency furnaces, $100 off qualifying Rinnai water heaters, $50 for smart thermostats",
           "eligible_items": "High-efficiency natural gas furnaces, boilers, tankless water heaters, smart thermostats",
           "url": "https://www.washingtongas.com/"
         }

@@ -23,7 +23,7 @@
     {
       "name": "Energize CT Heating and Cooling Rebates",
       "administrator": "Eversource and United Illuminating (UI), through Energize CT",
-      "amount": "Up to $15,000 for ground source heat pumps; up to $3,000 for air source heat pumps; up to $750 for heat pump water heaters",
+      "amount": "$1,500 per ton (up to $10,000 combined) for heat pumps replacing oil, propane, gas, or electric resistance; $900 for ENERGY STAR heat pump water heaters",
       "eligible_items": "Air source heat pumps, ductless mini-splits, ground source heat pumps, heat pump water heaters, high-efficiency boilers and furnaces",
       "details": "Connecticut has been aggressively promoting heat pump adoption. Rebate amounts vary by system type and efficiency. Additional incentives may be available for income-qualifying households.",
       "url": "https://www.energizect.com/your-home"
@@ -65,7 +65,7 @@
         },
         {
           "name": "Heating and Cooling Equipment Rebates",
-          "amount": "Up to $3,000 for heat pumps; up to $500 for furnaces/boilers",
+          "amount": "$1,500 per ton for air-source heat pumps (up to $10,000 combined); up to $500 for furnaces/boilers",
           "eligible_items": "Air source heat pumps, ductless mini-splits, heat pump water heaters, high-efficiency furnaces, boilers",
           "url": "https://www.eversource.com/content/ct-c/residential/save-money-energy"
         },
@@ -88,7 +88,7 @@
         },
         {
           "name": "Heating and Cooling Rebates",
-          "amount": "Up to $3,000 for qualifying heat pumps",
+          "amount": "$1,500 per ton for heat pumps (up to $10,000 combined)",
           "eligible_items": "Air source heat pumps, ductless mini-splits, heat pump water heaters, high-efficiency boilers",
           "url": "https://www.uinet.com/residential-rebates-and-programs"
         }

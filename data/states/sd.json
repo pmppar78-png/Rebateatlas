@@ -27,7 +27,7 @@
       "programs": [
         {
           "name": "Black Hills Energy Residential Rebates",
-          "amount": "Up to $500 for high-efficiency furnaces, $200 for water heaters, $50 for smart thermostats",
+          "amount": "Up to $500 for high-efficiency furnaces, $250 for heat pump water heaters (2026 form; check current amount), up to $75 for smart thermostats (2026 form)",
           "eligible_items": "High-efficiency natural gas furnaces, tankless water heaters, smart thermostats, insulation",
           "url": "https://www.blackhillsenergy.com/efficiency-and-savings/residential-rebates"
         },
@@ -44,7 +44,7 @@
       "programs": [
         {
           "name": "Xcel Energy Residential Rebates",
-          "amount": "Up to $800 for heat pumps, $300 for insulation, $75 for smart thermostats",
+          "amount": "$500 to $2,000 for air-source heat pumps depending on equipment, $300 for insulation, $75 for smart thermostats",
           "eligible_items": "High-efficiency heat pumps, central air conditioners, insulation, smart thermostats",
           "url": "https://www.xcelenergy.com/programs_and_rebates/residential_programs_and_rebates"
         }

@@ -58,7 +58,7 @@
       "programs": [
         {
           "name": "Mass Save Residential Rebates (Eversource)",
-          "amount": "$50-$10,000+ depending on measure and income eligibility",
+          "amount": "2027 heat pump rebates up to $7,500; smart thermostats up to $100",
           "eligible_items": "Heat pumps, insulation, air sealing, smart thermostats, ENERGY STAR appliances, heat pump water heaters",
           "url": "https://www.masssave.com/residential"
         },
@@ -81,7 +81,7 @@
       "programs": [
         {
           "name": "Mass Save Residential Rebates (National Grid)",
-          "amount": "$50-$10,000+ depending on measure and income eligibility",
+          "amount": "2027 heat pump rebates up to $7,500; smart thermostats up to $100",
           "eligible_items": "Heat pumps, insulation, air sealing, smart thermostats, ENERGY STAR appliances, heat pump water heaters",
           "url": "https://www.masssave.com/residential"
         },

@@ -35,7 +35,7 @@
       "programs": [
         {
           "name": "Home Energy Improvement Program (HEIP)",
-          "amount": "Free home energy assessment; rebates up to $2,000 for qualifying improvements",
+          "amount": "Free home energy assessment; up to $1,500 for air-source heat pump conversion, up to $500 for a ductless mini-split, up to $300 for attic insulation, and up to $1,850 for the Home Comfort Trio bundle",
           "eligible_items": "Insulation, HVAC upgrades, duct sealing, air sealing, windows (requires home energy audit)",
           "url": "https://www.georgiapower.com/residential/save-money-and-energy.html"
         },
@@ -53,7 +53,7 @@
         },
         {
           "name": "Residential Energy Efficiency Rebates",
-          "amount": "Varies by measure; up to $250 for HVAC tune-up, up to $500 for heat pump",
+          "amount": "Up to $1,500 for heat pump conversion or up to $500 for a ductless mini-split; check current amount for HVAC tune-up",
           "eligible_items": "ENERGY STAR rated HVAC systems, heat pumps, water heaters, duct sealing",
           "url": "https://www.georgiapower.com/residential/save-money-and-energy.html"
         }

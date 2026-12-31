@@ -23,7 +23,7 @@
     {
       "name": "RI Energy (formerly National Grid) Residential Energy Efficiency Programs",
       "administrator": "RI Energy / Rhode Island Energy Efficiency Resource Management Council",
-      "amount": "Up to $2,000 for heat pumps, up to $4,000 for weatherization, $50-$750 for ENERGY STAR appliances",
+      "amount": "Heat pumps: 2026 rates: $625 per ton for central ducted heat pumps, $450 per ton for ducted mini-splits, $325 per ton for non-ducted mini-splits, and $1,500 per ton enhanced rebate for homes heated by electric baseboard, up to $4,000 for weatherization, $50-$750 for ENERGY STAR appliances",
       "eligible_items": "Heat pumps (ductless and ducted), insulation, air sealing, smart thermostats, ENERGY STAR appliances, heat pump water heaters, windows",
       "details": "RI Energy administers comprehensive residential energy efficiency programs funded through the System Benefit Charge. Rhode Island's programs are among the strongest in the nation, consistently ranking highly for per-capita energy efficiency spending.",
       "url": "https://www.rienergy.com/"
@@ -57,7 +57,7 @@
         },
         {
           "name": "Heat Pump Rebates",
-          "amount": "Up to $2,000 per system for qualifying air-source heat pumps",
+          "amount": "2026 rates: $625 per ton for central ducted heat pumps, $450 per ton for ducted mini-splits, $325 per ton for non-ducted mini-splits, and $1,500 per ton enhanced rebate for homes heated by electric baseboard",
           "eligible_items": "ENERGY STAR certified ductless mini-split and ducted heat pump systems",
           "url": "https://www.rienergy.com/"
         },

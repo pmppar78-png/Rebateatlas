@@ -52,7 +52,7 @@
       "programs": [
         {
           "name": "Alliant Energy Residential Rebates",
-          "amount": "$50-$1,200 depending on measure",
+          "amount": "Air-source heat pumps $300–$713; geothermal heat pumps $900–$1,200; heat pump water heaters $225",
           "eligible_items": "Heat pumps, central air conditioners, furnaces, insulation, smart thermostats, heat pump water heaters",
           "url": "https://www.alliantenergy.com/WaysToSave/RebatesAndDiscounts"
         },

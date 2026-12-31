@@ -58,7 +58,7 @@
       "programs": [
         {
           "name": "Con Edison Residential Energy Efficiency Rebates",
-          "amount": "Up to $1,000 for heat pumps, $300 for smart thermostats, $500 for insulation",
+          "amount": "Check current amount for heat pumps; $85 for smart thermostat enrollment; up to $4,000 for insulation and air sealing",
           "eligible_items": "High-efficiency heat pumps, smart thermostats, insulation, ENERGY STAR appliances, EV chargers",
           "url": "https://www.coned.com/en/save-money/rebates-incentives-tax-credits"
         },
@@ -86,7 +86,7 @@
       "programs": [
         {
           "name": "PSEG LI Home Comfort Program",
-          "amount": "Up to $1,500 for heat pumps, up to $1,000 for other HVAC",
+          "amount": "Check current amount for heat pumps and other HVAC",
           "eligible_items": "Heat pumps, central air conditioning, insulation, duct sealing",
           "url": "https://www.psegliny.com/saveenergyandmoney"
         },

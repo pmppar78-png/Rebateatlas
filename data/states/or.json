@@ -51,13 +51,13 @@
       "programs": [
         {
           "name": "Energy Trust Residential Rebates (PGE territory)",
-          "amount": "Up to $3,000 for heat pumps, $2,500 for insulation, $1,000 for heat pump water heaters",
+          "amount": "Up to $3,000 for heat pumps, $1.25 to $1.50 per sq ft for attic insulation, heat pump water heaters: $1,000 in-store or $1,200 contractor-installed",
           "eligible_items": "Heat pumps, insulation, air sealing, smart thermostats, heat pump water heaters, windows",
           "url": "https://www.energytrust.org/residential/"
         },
         {
           "name": "PGE Smart Thermostat Program",
-          "amount": "Up to $100 instant rebate or free smart thermostat",
+          "amount": "$25 to $125 for smart thermostat purchases",
           "eligible_items": "Qualifying smart thermostats",
           "url": "https://portlandgeneral.com/save-money"
         }
@@ -68,7 +68,7 @@
       "programs": [
         {
           "name": "Energy Trust Residential Rebates (Pacific Power territory)",
-          "amount": "Up to $3,000 for heat pumps, $2,500 for insulation, $1,000 for heat pump water heaters",
+          "amount": "$800 to $2,000 for qualifying heat pumps, $0.75 to $2.25 per sq ft for insulation, heat pump water heaters: $1,000 in-store or $1,200 contractor-installed",
           "eligible_items": "Heat pumps, insulation, air sealing, smart thermostats, heat pump water heaters, windows",
           "url": "https://www.energytrust.org/residential/"
         }
@@ -79,7 +79,7 @@
       "programs": [
         {
           "name": "Energy Trust Gas Efficiency Rebates",
-          "amount": "Up to $1,000 for high-efficiency furnaces, $600 for insulation, $300 for water heaters",
+          "amount": "Up to $1,800 for high-efficiency furnace upgrades, $600 for insulation, $400 Energy Trust incentive for a tankless water heater",
           "eligible_items": "High-efficiency natural gas furnaces, tankless water heaters, insulation, smart thermostats",
           "url": "https://www.energytrust.org/residential/"
         }

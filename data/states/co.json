@@ -58,13 +58,13 @@
       "programs": [
         {
           "name": "Residential Heating Efficiency Rebates",
-          "amount": "Up to $2,500 for qualifying heat pumps; up to $800 for furnaces",
+          "amount": "$300 to $600 per cooling ton for air-source heat pumps; up to $800 for furnaces",
           "eligible_items": "Cold-climate air source heat pumps, ground source heat pumps, high-efficiency furnaces, boilers, smart thermostats",
           "url": "https://co.my.xcelenergy.com/s/residential/heating-cooling"
         },
         {
           "name": "Home Insulation Rebate",
-          "amount": "Up to $700 for attic insulation; up to $2,000 for comprehensive improvements",
+          "amount": "30% of project cost (up to $500 for attic insulation, $400 for air sealing and $350 for wall insulation)",
           "eligible_items": "Attic insulation, wall insulation, air sealing, duct sealing",
           "url": "https://co.my.xcelenergy.com/s/residential"
         },
@@ -87,7 +87,7 @@
       "programs": [
         {
           "name": "Residential Rebate Program",
-          "amount": "Up to $1,000 for heat pumps; varies for other measures",
+          "amount": "$1,500 or $3,000 for qualifying heat pumps; varies for other measures",
           "eligible_items": "Heat pumps, high-efficiency water heaters, smart thermostats, insulation",
           "url": "https://www.csu.org/rebates-incentives/"
         }

@@ -35,7 +35,7 @@
       "programs": [
         {
           "name": "Entergy Solutions Residential Program",
-          "amount": "$25-$500 depending on measure",
+          "amount": "Split air-source heat pumps $500/$750/$1,100 by efficiency tier",
           "eligible_items": "Smart thermostats, HVAC tune-ups, duct sealing, insulation, LED lighting",
           "url": "https://www.entergy.com/residential/energy-efficiency/"
         },
@@ -52,7 +52,7 @@
       "programs": [
         {
           "name": "Mississippi Power Residential Energy Efficiency Programs",
-          "amount": "$25-$400 depending on measure",
+          "amount": "HVAC up to $200 per ton; heat pump water heaters $350",
           "eligible_items": "HVAC tune-ups, duct sealing, insulation, LED lighting, smart thermostats",
           "url": "https://www.mississippipower.com/"
         }

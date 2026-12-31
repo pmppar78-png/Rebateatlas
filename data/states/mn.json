@@ -64,7 +64,7 @@
         },
         {
           "name": "Xcel Energy Residential Heating and Cooling Rebates",
-          "amount": "$200-$2,500 depending on equipment type and efficiency level",
+          "amount": "Air-source heat pumps $500–$2,000; heat pump water heaters $400–$500",
           "eligible_items": "Air source heat pumps, ground source heat pumps, ductless mini-splits, high-efficiency furnaces, central air conditioners, smart thermostats",
           "url": "https://www.xcelenergy.com/programs_and_rebates/residential_programs_and_rebates/heating_and_cooling"
         },
@@ -81,7 +81,7 @@
       "programs": [
         {
           "name": "CenterPoint Energy Home Energy Rebates",
-          "amount": "$50-$1,500 depending on measure",
+          "amount": "Attic air sealing $750–$1,300; wall insulation $1,500; gas water heaters $250–$500",
           "eligible_items": "High-efficiency furnaces, boilers, water heaters, insulation, air sealing, smart thermostats",
           "url": "https://www.centerpointenergy.com/"
         },
