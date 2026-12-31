@@ -1,11 +1,11 @@
 [build]
-  command = ""
+  command = "node scripts/build-site-index.mjs"
   publish = "."
   functions = "netlify/functions"
 
 [functions]
   node_bundler = "esbuild"
-  included_files = ["data/zip-lookup.json", "data/rebates-2027.json", "data/states/*.json", "data/utilities/*.json", "data/tools/ami-fy2026.json"]
+  included_files = ["data/zip-lookup.json", "data/rebates-2027.json", "data/states/*.json", "data/utilities/*.json", "data/tools/ami-fy2026.json", "data/site-index.json", "data/tools/monetize-slots.json"]
 
 # ─── Domain canonicalization (mandatory) ───
 # Every non-canonical variant → https://rebateatlas.org in ONE hop.
@@ -217,4 +217,40 @@
   from = "/readme.md"
   to = "/404.html"
   status = 404
+  force = true
+
+[[redirects]]
+  from = "/utilities"
+  to = "/utilities/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/zip"
+  to = "/zip/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/methodology"
+  to = "/methodology/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/updates"
+  to = "/updates/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/editorial-standards"
+  to = "/editorial-standards/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/metro"
+  to = "/metro/index.html"
+  status = 200
   force = true
