@@ -49,7 +49,7 @@ for(const file of files.sort()){
   for(const sentence of clean(fragment).split(/(?<=[.!?])\s+(?=[A-Z0-9$])/)){
    const s=sentence.trim();
    if(s.length<35||s.includes('Rebate Atlas currently has no active affiliate partnerships'))continue;
-   if(/^(?:Reviewed|Last reviewed|Last updated|Last verified)\b/i.test(s))continue;
+   if(/^(?:Reviewed|Last reviewed|Last updated|Last verified|Updated \d|Updated December|By Paul Paradis\b)/i.test(s))continue;
    if(seen.has(s.toLowerCase()))continue;
    seen.add(s.toLowerCase());
    candidates.push({s:clip(s,320),priority,order:candidates.length});
@@ -97,6 +97,7 @@ for(const file of files.sort()){
   const href=attr('<a '+m[1]+'>','href');
   if(!/^https:\/\//i.test(href)||/rebateatlas\.org|gumroad|sunpower|mosaic|weedmaps|leafly|dutchie/i.test(href))continue;
   if(/sponsored/i.test(attr('<a '+m[1]+'>','rel')))continue;
+  if(/\bra-affiliate-cta\b/.test(attr('<a '+m[1]+'>','class')))continue;
   const label=clean(m[2]);
   if(!label||sources.some(s=>s.url===href))continue;
   sources.push({label:clip(label,70),url:href});
