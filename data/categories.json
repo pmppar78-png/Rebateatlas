@@ -55,7 +55,7 @@
     "faqs": [
       {
         "question": "Which water heaters qualify for the federal tax credit?",
-        "answer": "Heat pump water heaters (hybrid water heaters) that meet ENERGY STAR requirements qualify for the full $2,000 annual credit. Some high-efficiency gas water heaters qualify for up to $600."
+        "answer": "Heat pump water heaters (hybrid water heaters) that met ENERGY STAR requirements qualified for the full $2,000 annual 25C credit when placed in service by December 31, 2025. Some high-efficiency gas water heaters qualified for up to $600. The 25C credit ended for property placed in service after December 31, 2025."
       },
       {
         "question": "How much does a heat pump water heater cost?",
@@ -117,7 +117,7 @@
     "faqs": [
       {
         "question": "Does the federal EV charger credit cover installation costs?",
-        "answer": "Yes. The 30C credit covers 30% of equipment and installation costs combined, up to $1,000 for residential installations."
+        "answer": "For a charger placed in service by June 30, 2026, the 30C credit covered 30% of equipment and installation costs combined, up to $1,000 for residential installations. The credit ended after June 30, 2026."
       },
       {
         "question": "Do I need a specific type of charger to qualify?",
@@ -157,7 +157,7 @@
       },
       {
         "question": "Does the credit apply to battery storage too?",
-        "answer": "Yes, as of 2023, standalone battery storage systems also qualify for the 30% Residential Clean Energy Credit, even if not paired with solar."
+        "answer": "Standalone battery storage systems placed in service by December 31, 2025 could qualify for the 30% Residential Clean Energy Credit, even if not paired with solar. That credit ended for later installations."
       }
     ],
     "related_affiliates": [
@@ -254,7 +254,7 @@
     "faqs": [
       {
         "question": "Do I need solar panels to get the battery tax credit?",
-        "answer": "No. As of 2023, standalone battery storage systems qualify for the 30% Residential Clean Energy Credit independently of solar panels."
+        "answer": "No. Standalone battery storage systems placed in service by December 31, 2025 could qualify for the 30% Residential Clean Energy Credit independently of solar panels. That credit ended for later installations."
       },
       {
         "question": "How much does a home battery system cost?",
