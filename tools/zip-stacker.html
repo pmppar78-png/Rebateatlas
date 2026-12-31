@@ -152,6 +152,12 @@
         <button class="btn-primary" type="submit">Show my rebate stack</button>
       </form>
       <div id="stacker-results" class="tool-results" aria-live="polite"></div>
+      <!-- D:monetize start: official next step inside tool results area; approved-partner quote card slot reserved and hidden -->
+      <div class="official-next-step" data-monetize="official-only">
+        <p><strong>Next step:</strong> Confirm any program on this list with your <a href="/states/" class="inline-link">state energy office page</a> and the <a href="https://www.energystar.gov/rebate-finder" class="inline-link" target="_blank" rel="noopener">ENERGY STAR Rebate Finder</a> before you sign a contract.</p>
+      </div>
+      <div class="monetize-slot quote-card" data-monetize-slot="zip-stacker" hidden></div>
+      <!-- D:monetize end -->
 
       <h2>How the stacker decides what to show</h2>
       <p>The first three digits of the ZIP code identify the state. The state record supplies the HOMES and HEAR status checked against the <a href="https://www.naseo.org/topics/home-energy-rebates" target="_blank" rel="noopener">NASEO Home Energy Rebates tracker</a> (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026), plus the state and utility programs recorded for that state. The income lines come from the <a href="https://www.huduser.gov/portal/datasets/il.html" target="_blank" rel="noopener">HUD FY2026 Income Limits</a>, matched to your ZIP through the Census Bureau's 2020 ZIP-area-to-county files. Utility territories do not follow ZIP boundaries, so choose your utility from your bill if you want to narrow the list.</p>

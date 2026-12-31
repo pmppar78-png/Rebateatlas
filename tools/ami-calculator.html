@@ -142,6 +142,12 @@
         <button class="btn-primary" type="submit">Check my income tier</button>
       </form>
       <div id="ami-results" class="tool-results" aria-live="polite"></div>
+      <!-- D:monetize start: official next step inside tool results area; approved-partner quote card slot reserved and hidden -->
+      <div class="official-next-step" data-monetize="official-only">
+        <p><strong>Next step:</strong> Income limits come from <a href="https://www.huduser.gov/portal/datasets/il.html" class="inline-link" target="_blank" rel="noopener">HUD User</a>. Check your state's HEAR status on the <a href="/blog/homes-hear-program-tracker-2026" class="inline-link">HOMES/HEAR tracker</a>.</p>
+      </div>
+      <div class="monetize-slot quote-card" data-monetize-slot="ami-calculator" hidden></div>
+      <!-- D:monetize end -->
       <h2>Where these income lines come from</h2>
       <p>HUD publishes the median family income and income limits for every county and metro area each fiscal year. This calculator reads the <a href="https://www.huduser.gov/portal/datasets/il/il26/Section8-FY26.xlsx" target="_blank" rel="noopener">HUD FY2026 Income Limits file</a> and matches your ZIP code to a county, or in New England to a town, using the Census Bureau's 2020 relationship files. It then adjusts the median for household size with HUD's standard factors: 70% of the 4-person figure for 1 person, 80% for 2, 90% for 3, 100% for 4, and 8 percentage points more for each person above 4.</p>
       <p>The result also shows HUD's published low-income (80%) limit. In some high-cost areas HUD sets that limit above 80% of the median, and some rebate programs use the published limit, so confirm which figure your program uses.</p>

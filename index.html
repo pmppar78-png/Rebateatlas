@@ -29,7 +29,7 @@
     "name": "Rebate Atlas",
     "url": "https://rebateatlas.org",
     "datePublished": "2026-03-27",
-    "dateModified": "2026-03-27",
+    "dateModified": "2026-12-31",
     "description": "Free AI-powered platform helping US households discover energy-efficiency rebates, tax credits, and incentives.",
     "potentialAction": {
       "@type": "SearchAction",
@@ -112,7 +112,7 @@
     </nav>
 
     <section class="hero">
-      <p class="eyebrow">US home energy credits · 2026</p>
+      <p class="eyebrow">US home energy rebates · 2027 live tracker</p>
       <h1>Type your ZIP. <span class="accent">See every rebate you can claim.</span></h1>
       <p class="lede">
         Rebate Atlas scans current federal, state, and utility incentives for heat pumps,
@@ -159,6 +159,12 @@
         </p>
       </form>
     </section>
+
+    <!-- D:answer-box start -->
+    <section class="answer-box" data-geo="answer" aria-label="Short answer">
+      <p><strong>Short answer:</strong> The federal 25C and 25D home energy tax credits ended for property placed in service after December 31, 2025 (<a href="https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit" class="inline-link" target="_blank" rel="noopener">IRS</a>). For 2027 projects, savings come from state and utility rebates and from HEAR and HOMES rebates in states that have launched them. See which states are live on the <a href="/blog/homes-hear-program-tracker-2026" class="inline-link">HOMES/HEAR tracker</a>.</p>
+    </section>
+    <!-- D:answer-box end -->
 
     <section class="ai-promo">
       <p>Not sure what you qualify for? Ask our AI.</p>
@@ -333,16 +339,40 @@
 
     <hr class="section-divider" />
 
-    <section class="partners">
-      <h2>Trusted partners &amp; tools</h2>
-      <p class="partners-intro">
-        When it makes sense, our AI may recommend these trusted partner resources to help you explore 
-        rebates and complete your energy-efficient home upgrades. We may earn a referral fee if you 
-        choose to use these services.
-      </p>
-      
-      <div id="partners-container"></div>
+    <!-- D:monetize start (no approved affiliate partner yet: official non-affiliate links only) -->
+    <section class="partners official-resources" data-monetize="official-only">
+      <h2>Official rebate resources</h2>
+      <p class="partners-intro">Free official sources for rebate rules, program status and income limits. These are not affiliate links, and Rebate Atlas earns nothing when you use them.</p>
+      <div class="partner-grid">
+        <a href="https://www.energy.gov/cmei/scep/home-energy-rebates-program" class="partner-link" target="_blank" rel="noopener">
+          <strong>U.S. Department of Energy</strong>
+          <span>Home Energy Rebates (HOMES and HEAR)</span>
+        </a>
+        <a href="https://www.naseo.org/topics/home-energy-rebates" class="partner-link" target="_blank" rel="noopener">
+          <strong>NASEO tracker</strong>
+          <span>State HOMES and HEAR launch status</span>
+        </a>
+        <a href="https://www.energystar.gov/rebate-finder" class="partner-link" target="_blank" rel="noopener">
+          <strong>ENERGY STAR Rebate Finder</strong>
+          <span>Utility and state rebates by ZIP code</span>
+        </a>
+        <a href="https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit" class="partner-link" target="_blank" rel="noopener">
+          <strong>IRS energy credits</strong>
+          <span>25C and 25D rules for 2025 projects</span>
+        </a>
+        <a href="https://www.huduser.gov/portal/datasets/il.html" class="partner-link" target="_blank" rel="noopener">
+          <strong>HUD income limits</strong>
+          <span>Area median income limits</span>
+        </a>
+        <a href="https://dsireusa.org/" class="partner-link" target="_blank" rel="noopener">
+          <strong>DSIRE</strong>
+          <span>State and utility incentive database</span>
+        </a>
+      </div>
+      <!-- Reserved slot for approved partner cards. Hidden until a partner approves Rebate Atlas and issues a tracking link. -->
+      <div class="monetize-slot" data-monetize-slot="home" hidden></div>
     </section>
+    <!-- D:monetize end -->
 
     <hr class="section-divider" />
 
@@ -411,7 +441,6 @@
   </footer>
 
   <script src="/main.js"></script>
-  <script src="/partners.js"></script>
   <script src="/forms.js"></script>
   <script src="/injectors.js"></script>
   <script src="/assets/js/layout.js"></script>

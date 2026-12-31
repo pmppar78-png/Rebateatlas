@@ -27,7 +27,7 @@
     "description": "Track which states have launched HOMES and HEAR rebate programs in 2026. Updated status, application links, and estimated launch dates for all 50 states.",
     "url": "https://rebateatlas.org/blog/homes-hear-program-tracker-2026",
     "datePublished": "2026-02-08",
-    "dateModified": "2026-10-22",
+    "dateModified": "2026-12-31",
     "publisher": {
       "@type": "Organization",
       "name": "Rebate Atlas",
@@ -47,6 +47,55 @@
   }
   </script>
   <script data-grow-initializer="">!(function(){window.growMe||((window.growMe=function(e){window.growMe._.push(e);}),(window.growMe._=[]));var e=document.createElement("script");(e.type="text/javascript"),(e.src="https://faves.grow.me/main.js"),(e.defer=!0),e.setAttribute("data-grow-faves-site-id","U2l0ZTpmZTljYTU0Zi1hMmEzLTQyYzMtYTEwYS02ZTkzZjgxNjk1NmE=");var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t);})();</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "HOMES and HEAR Program Launch Status by State (50 States + DC)",
+  "description": "Monthly-verified launch status of the DOE Home Efficiency Rebates (HOMES) and Home Electrification and Appliance Rebates (HEAR) programs for all 50 states and Washington, DC, with each state energy office. Verified December 31, 2026 against the NASEO Home Energy Rebates tracker.",
+  "url": "https://rebateatlas.org/blog/homes-hear-program-tracker-2026",
+  "sameAs": "https://rebateatlas.org/data/homes-hear-50-state-tracker.json",
+  "creator": {
+    "@type": "Organization",
+    "name": "Rebate Atlas",
+    "url": "https://rebateatlas.org/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rebate Atlas",
+    "url": "https://rebateatlas.org/"
+  },
+  "dateModified": "2026-12-31",
+  "temporalCoverage": "2026-12-31",
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "United States"
+  },
+  "isAccessibleForFree": true,
+  "isBasedOn": [
+    "https://www.naseo.org/topics/home-energy-rebates",
+    "https://www.energy.gov/cmei/scep/home-energy-rebates-program"
+  ],
+  "keywords": [
+    "HOMES rebates",
+    "HEAR rebates",
+    "home energy rebates",
+    "state rebate status"
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://rebateatlas.org/data/homes-hear-50-state-tracker.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://rebateatlas.org/data/homes-hear-50-state-tracker.json"
+    }
+  ]
+}
+  </script>
 </head>
 <body class="page">
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -99,9 +148,14 @@
       <span>HOMES &amp; HEAR Program Tracker</span>
     </nav>
     <article class="explainer">
-      <p class="blog-date">Last updated: February 2026</p>
+      <p class="blog-date">Last updated: December 31, 2026</p>
       <h1>HOMES &amp; HEAR Program Launch Tracker: Which States Are Live?</h1>
       <aside class="update-box" style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.08);padding:14px 16px;border-radius:10px;margin:16px 0 24px;"><p style="margin:0;"><strong>Updated October 22, 2026:</strong> The federal 25C home improvement credit ended for property placed in service after December 31, 2025, the 25D solar/battery credit ended for expenditures after December 31, 2025, and the 30C EV charger credit ended for property placed in service after June 30, 2026 (<a href="https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb" target="_blank" rel="noopener">IRS</a>). Federal credit details on this page apply only to work completed before those dates. For new projects, use <a href="/guides/hear-rebate-program">HEAR</a> and <a href="/guides/homes-rebate-program">HOMES</a> rebates where your state has launched them, plus <a href="/states/">state and utility rebates</a>.</p></aside>
+      <!-- D:answer-box start -->
+      <div class="answer-box" data-geo="answer">
+        <p><strong>Short answer:</strong> HOMES and HEAR launch status differs by state. The table below shows each state's status as verified on December 31, 2026 against the NASEO Home Energy Rebates tracker, with downloadable JSON and CSV files. See also: <a href="/states/" class="inline-link">all state pages</a>.</p>
+      </div>
+      <!-- D:answer-box end -->
 
       <p>The Inflation Reduction Act (IRA) created two major rebate programs for residential energy efficiency: the Home Owner Managing Energy Savings (HOMES) rebate and the High-Efficiency Electric Home Rebate (HEAR). These programs are administered by individual states, each on its own timeline. This tracker monitors which states have launched their programs and which are still in the planning phase.</p>
 
@@ -117,11 +171,78 @@
 
       <p>To check the current status for your state, visit your <a href="/states/" class="inline-link">state's Rebate Atlas page</a> for the latest program details, or <a href="/chat" class="inline-link">ask our AI assistant</a> for personalized guidance based on your ZIP code.</p>
 
-      <h2>Federal Tax Credits Available Now</h2>
+      <h2>Federal Tax Credits for 2025 Projects</h2>
 
       <p>For projects completed in 2025 or earlier, federal tax credits under Sections <a href="/guides/25c-tax-credit" class="inline-link">25C</a> and <a href="/guides/25d-clean-energy-credit" class="inline-link">25D</a> of the tax code are available immediately. These credits provide up to $3,200 per year for energy-efficient home improvements and 30% of the cost for solar panels and battery storage with no dollar cap.</p>
 
-      <h2>Browse State Programs</h2>
+            <!-- D:dataset-table start -->
+      <section class="tracker-dataset" aria-labelledby="tracker-table-title">
+      <h2 id="tracker-table-title">All 50 states and DC: HOMES and HEAR status</h2>
+      <p>Status as verified on December 31, 2026 against the <a href="https://www.naseo.org/topics/home-energy-rebates" class="inline-link" target="_blank" rel="noopener">NASEO Home Energy Rebates tracker</a> (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). &ldquo;Not listed as launched&rdquo; means the state was not on those lists. This dataset is free to reuse with a link to this page.</p>
+      <p class="tracker-downloads"><strong>Download the open dataset:</strong> <a href="/data/homes-hear-50-state-tracker.csv" class="inline-link" download>CSV</a> &middot; <a href="/data/homes-hear-50-state-tracker.json" class="inline-link">JSON</a> &middot; <a href="/data/rebates-2027.json" class="inline-link">Full 2027 rebate dataset (JSON)</a> &middot; <a href="/llms.txt" class="inline-link">llms.txt</a></p>
+      <div class="table-scroll">
+      <table class="tracker-table">
+        <caption>HOMES and HEAR launch status by state, verified December 31, 2026</caption>
+        <thead><tr><th scope="col">State</th><th scope="col">HEAR status</th><th scope="col">HOMES status</th><th scope="col">State energy office</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><a href="/states/alabama/" class="inline-link">Alabama</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://adeca.alabama.gov/energy/" class="inline-link" target="_blank" rel="noopener">Alabama Department of Economic and Community Affairs (ADECA)</a></td></tr>
+          <tr><th scope="row"><a href="/states/alaska/" class="inline-link">Alaska</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://www.ahfc.us/" class="inline-link" target="_blank" rel="noopener">Alaska Housing Finance Corporation (AHFC)</a></td></tr>
+          <tr><th scope="row"><a href="/states/arizona/" class="inline-link">Arizona</a></th><td>Open Now</td><td>Not listed as launched</td><td><a href="https://energy.az.gov/" class="inline-link" target="_blank" rel="noopener">Arizona Energy Office (within the Governor&#x27;s Office)</a></td></tr>
+          <tr><th scope="row"><a href="/states/arkansas/" class="inline-link">Arkansas</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://www.adeq.state.ar.us/energy/" class="inline-link" target="_blank" rel="noopener">Arkansas Energy Office, Department of Energy and Environment</a></td></tr>
+          <tr><th scope="row"><a href="/states/california/" class="inline-link">California</a></th><td>Waitlist / Funds Exhausted</td><td>Not listed as launched</td><td><a href="https://www.energy.ca.gov/" class="inline-link" target="_blank" rel="noopener">California Energy Commission (CEC)</a></td></tr>
+          <tr><th scope="row"><a href="/states/colorado/" class="inline-link">Colorado</a></th><td>Open Now</td><td>Open Now (limited eligibility)<br><span class="tracker-note">launched December 2026 for manufactured/mobile homes and large multifamily buildings</span></td><td><a href="https://energyoffice.colorado.gov/" class="inline-link" target="_blank" rel="noopener">Colorado Energy Office (CEO)</a></td></tr>
+          <tr><th scope="row"><a href="/states/connecticut/" class="inline-link">Connecticut</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://portal.ct.gov/deep" class="inline-link" target="_blank" rel="noopener">Connecticut Department of Energy and Environmental Protection (DEEP)</a></td></tr>
+          <tr><th scope="row"><a href="/states/delaware/" class="inline-link">Delaware</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://dnrec.delaware.gov/climate-coastal-energy/" class="inline-link" target="_blank" rel="noopener">Delaware Division of Climate, Coastal and Energy (DNREC)</a></td></tr>
+          <tr><th scope="row"><a href="/states/washington-d-c/" class="inline-link">District of Columbia</a></th><td>Open Now<br><span class="tracker-note">households below 80% AMI until 2027</span></td><td>Open Now (limited eligibility)<br><span class="tracker-note">affordable multifamily buildings</span></td><td><a href="https://doee.dc.gov/" class="inline-link" target="_blank" rel="noopener">District of Columbia Department of Energy and Environment (DOEE)</a></td></tr>
+          <tr><th scope="row"><a href="/states/florida/" class="inline-link">Florida</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://www.fdacs.gov/Energy" class="inline-link" target="_blank" rel="noopener">Florida Department of Agriculture and Consumer Services, Office of Energy</a></td></tr>
+          <tr><th scope="row"><a href="/states/georgia/" class="inline-link">Georgia</a></th><td>Open Now</td><td>Open Now</td><td><a href="https://gefa.georgia.gov/" class="inline-link" target="_blank" rel="noopener">Georgia Environmental Finance Authority (GEFA)</a></td></tr>
+          <tr><th scope="row"><a href="/states/hawaii/" class="inline-link">Hawaii</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://energy.hawaii.gov/" class="inline-link" target="_blank" rel="noopener">Hawaii State Energy Office</a></td></tr>
+          <tr><th scope="row"><a href="/states/idaho/" class="inline-link">Idaho</a></th><td>Not Participating</td><td>Not Participating</td><td><a href="https://oemr.idaho.gov/" class="inline-link" target="_blank" rel="noopener">Idaho Office of Energy and Mineral Resources</a></td></tr>
+          <tr><th scope="row"><a href="/states/illinois/" class="inline-link">Illinois</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://dceo.illinois.gov/expandingcleanenergy.html" class="inline-link" target="_blank" rel="noopener">Illinois Energy Office (within DCEO)</a></td></tr>
+          <tr><th scope="row"><a href="/states/indiana/" class="inline-link">Indiana</a></th><td>Open Now</td><td>Open Now</td><td><a href="https://www.in.gov/oed/" class="inline-link" target="_blank" rel="noopener">Indiana Office of Energy Development</a></td></tr>
+          <tr><th scope="row"><a href="/states/iowa/" class="inline-link">Iowa</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://www.iowaeda.com/energy/" class="inline-link" target="_blank" rel="noopener">Iowa Economic Development Authority - Energy Office</a></td></tr>
+          <tr><th scope="row"><a href="/states/kansas/" class="inline-link">Kansas</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://www.kcc.ks.gov/" class="inline-link" target="_blank" rel="noopener">Kansas Energy Office</a></td></tr>
+          <tr><th scope="row"><a href="/states/kentucky/" class="inline-link">Kentucky</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://eec.ky.gov/Energy/" class="inline-link" target="_blank" rel="noopener">Kentucky Energy and Environment Cabinet - Department for Energy Development and Independence</a></td></tr>
+          <tr><th scope="row"><a href="/states/louisiana/" class="inline-link">Louisiana</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://www.dnr.louisiana.gov/index.cfm/page/889" class="inline-link" target="_blank" rel="noopener">Louisiana Department of Natural Resources - Technology Assessment Division</a></td></tr>
+          <tr><th scope="row"><a href="/states/maine/" class="inline-link">Maine</a></th><td>Open Now (limited eligibility)<br><span class="tracker-note">low-income manufactured homes and affordable multifamily new construction</span></td><td>Not listed as launched</td><td><a href="https://www.maine.gov/energy/" class="inline-link" target="_blank" rel="noopener">Governor&#x27;s Energy Office</a></td></tr>
+          <tr><th scope="row"><a href="/states/maryland/" class="inline-link">Maryland</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://energy.maryland.gov/" class="inline-link" target="_blank" rel="noopener">Maryland Energy Administration</a></td></tr>
+          <tr><th scope="row"><a href="/states/massachusetts/" class="inline-link">Massachusetts</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://www.mass.gov/orgs/department-of-energy-resources" class="inline-link" target="_blank" rel="noopener">Massachusetts Department of Energy Resources (DOER)</a></td></tr>
+          <tr><th scope="row"><a href="/states/michigan/" class="inline-link">Michigan</a></th><td>Open Now</td><td>Open Now</td><td><a href="https://www.michigan.gov/egle/about/organization/materials-management/energy" class="inline-link" target="_blank" rel="noopener">Michigan Department of Environment, Great Lakes, and Energy (EGLE) - Office of Climate and Energy</a></td></tr>
+          <tr><th scope="row"><a href="/states/minnesota/" class="inline-link">Minnesota</a></th><td>Open Now (limited eligibility)<br><span class="tracker-note">closed-application pilot through the Weatherization Assistance Program, launched November 2026</span></td><td>Not listed as launched</td><td><a href="https://mn.gov/commerce/energy/" class="inline-link" target="_blank" rel="noopener">Minnesota Department of Commerce - Division of Energy Resources</a></td></tr>
+          <tr><th scope="row"><a href="/states/mississippi/" class="inline-link">Mississippi</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://www.mississippi.org/energy/" class="inline-link" target="_blank" rel="noopener">Mississippi Development Authority - Energy Division</a></td></tr>
+          <tr><th scope="row"><a href="/states/missouri/" class="inline-link">Missouri</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://energy.mo.gov/" class="inline-link" target="_blank" rel="noopener">Missouri Department of Natural Resources - Division of Energy</a></td></tr>
+          <tr><th scope="row"><a href="/states/montana/" class="inline-link">Montana</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://deq.mt.gov/energy" class="inline-link" target="_blank" rel="noopener">Montana Department of Environmental Quality - Energy Bureau</a></td></tr>
+          <tr><th scope="row"><a href="/states/nebraska/" class="inline-link">Nebraska</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://neo.ne.gov/" class="inline-link" target="_blank" rel="noopener">Nebraska Energy Office</a></td></tr>
+          <tr><th scope="row"><a href="/states/nevada/" class="inline-link">Nevada</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://energy.nv.gov/" class="inline-link" target="_blank" rel="noopener">Governor&#x27;s Office of Energy</a></td></tr>
+          <tr><th scope="row"><a href="/states/new-hampshire/" class="inline-link">New Hampshire</a></th><td>Open Now</td><td>Not listed as launched</td><td><a href="https://www.nh.gov/osi/energy/" class="inline-link" target="_blank" rel="noopener">New Hampshire Office of Strategic Initiatives - Energy Division</a></td></tr>
+          <tr><th scope="row"><a href="/states/new-jersey/" class="inline-link">New Jersey</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://www.nj.gov/bpu/" class="inline-link" target="_blank" rel="noopener">New Jersey Board of Public Utilities (NJBPU)</a></td></tr>
+          <tr><th scope="row"><a href="/states/new-mexico/" class="inline-link">New Mexico</a></th><td>Open Now</td><td>Not listed as launched</td><td><a href="https://www.emnrd.nm.gov/ecmd/" class="inline-link" target="_blank" rel="noopener">New Mexico Energy, Minerals and Natural Resources Department (EMNRD)</a></td></tr>
+          <tr><th scope="row"><a href="/states/new-york/" class="inline-link">New York</a></th><td>Open Now</td><td>Open Now (limited eligibility)<br><span class="tracker-note">NYC multifamily buildings</span></td><td><a href="https://www.nyserda.ny.gov/" class="inline-link" target="_blank" rel="noopener">New York State Energy Research and Development Authority (NYSERDA)</a></td></tr>
+          <tr><th scope="row"><a href="/states/north-carolina/" class="inline-link">North Carolina</a></th><td>Open Now</td><td>Open Now</td><td><a href="https://www.deq.nc.gov/energy-climate/state-energy-office" class="inline-link" target="_blank" rel="noopener">North Carolina Department of Environmental Quality - State Energy Office</a></td></tr>
+          <tr><th scope="row"><a href="/states/north-dakota/" class="inline-link">North Dakota</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://www.communityservices.nd.gov/energy/" class="inline-link" target="_blank" rel="noopener">North Dakota Division of Community Services</a></td></tr>
+          <tr><th scope="row"><a href="/states/ohio/" class="inline-link">Ohio</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://development.ohio.gov/community/energy" class="inline-link" target="_blank" rel="noopener">Ohio Development Services Agency - Office of Community Development</a></td></tr>
+          <tr><th scope="row"><a href="/states/oklahoma/" class="inline-link">Oklahoma</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://www.okcommerce.gov/community/energy/" class="inline-link" target="_blank" rel="noopener">Oklahoma Department of Commerce - Division of Community Affairs and Development</a></td></tr>
+          <tr><th scope="row"><a href="/states/oregon/" class="inline-link">Oregon</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://www.oregon.gov/energy/" class="inline-link" target="_blank" rel="noopener">Oregon Department of Energy (ODOE)</a></td></tr>
+          <tr><th scope="row"><a href="/states/pennsylvania/" class="inline-link">Pennsylvania</a></th><td>Launching 2027</td><td>Launching 2027</td><td><a href="https://www.dep.pa.gov/Citizens/Energy/Pages/default.aspx" class="inline-link" target="_blank" rel="noopener">Pennsylvania Department of Environmental Protection - Energy Programs Office</a></td></tr>
+          <tr><th scope="row"><a href="/states/rhode-island/" class="inline-link">Rhode Island</a></th><td>Open Now</td><td>Open Now (limited eligibility)<br><span class="tracker-note">low-income multifamily buildings, launched September 2026</span></td><td><a href="https://energy.ri.gov/" class="inline-link" target="_blank" rel="noopener">Rhode Island Office of Energy Resources (OER)</a></td></tr>
+          <tr><th scope="row"><a href="/states/south-carolina/" class="inline-link">South Carolina</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://ors.sc.gov/energy-office" class="inline-link" target="_blank" rel="noopener">South Carolina Office of Regulatory Staff - Energy Office</a></td></tr>
+          <tr><th scope="row"><a href="/states/south-dakota/" class="inline-link">South Dakota</a></th><td>Not Participating</td><td>Not Participating</td><td><a href="https://sdgoed.com/" class="inline-link" target="_blank" rel="noopener">South Dakota Governor&#x27;s Office of Economic Development</a></td></tr>
+          <tr><th scope="row"><a href="/states/tennessee/" class="inline-link">Tennessee</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://www.tn.gov/environment/program-areas/energy.html" class="inline-link" target="_blank" rel="noopener">Tennessee Department of Environment and Conservation (TDEC) - Office of Energy Programs</a></td></tr>
+          <tr><th scope="row"><a href="/states/texas/" class="inline-link">Texas</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://comptroller.texas.gov/programs/seco/" class="inline-link" target="_blank" rel="noopener">State Energy Conservation Office (SECO) - Texas Comptroller of Public Accounts</a></td></tr>
+          <tr><th scope="row"><a href="/states/utah/" class="inline-link">Utah</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://energy.utah.gov/" class="inline-link" target="_blank" rel="noopener">Utah Office of Energy Development</a></td></tr>
+          <tr><th scope="row"><a href="/states/vermont/" class="inline-link">Vermont</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://publicservice.vermont.gov/" class="inline-link" target="_blank" rel="noopener">Vermont Department of Public Service</a></td></tr>
+          <tr><th scope="row"><a href="/states/virginia/" class="inline-link">Virginia</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://energy.virginia.gov/" class="inline-link" target="_blank" rel="noopener">Virginia Department of Energy (Virginia Energy)</a></td></tr>
+          <tr><th scope="row"><a href="/states/washington/" class="inline-link">Washington</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://www.commerce.wa.gov/growing-the-economy/energy/" class="inline-link" target="_blank" rel="noopener">Washington State Department of Commerce - State Energy Office</a></td></tr>
+          <tr><th scope="row"><a href="/states/west-virginia/" class="inline-link">West Virginia</a></th><td>Open Now</td><td>Open Now (limited eligibility)<br><span class="tracker-note">pilot for select households, launched August 2026</span></td><td><a href="https://energywv.org/" class="inline-link" target="_blank" rel="noopener">West Virginia Division of Energy</a></td></tr>
+          <tr><th scope="row"><a href="/states/wisconsin/" class="inline-link">Wisconsin</a></th><td>Open Now</td><td>Open Now</td><td><a href="https://osce.wi.gov/" class="inline-link" target="_blank" rel="noopener">Wisconsin Office of Sustainability and Clean Energy (OSCE)</a></td></tr>
+          <tr><th scope="row"><a href="/states/wyoming/" class="inline-link">Wyoming</a></th><td>Not listed as launched</td><td>Not listed as launched</td><td><a href="https://wyoenergy.org/" class="inline-link" target="_blank" rel="noopener">Wyoming Energy Authority</a></td></tr>
+        </tbody>
+      </table>
+      </div>
+      </section>
+      <!-- D:dataset-table end -->
+
+<h2>Browse State Programs</h2>
       <div class="chip-row">
         <a href="/states/california/" class="chip chip-link">California</a>
         <a href="/states/new-york/" class="chip chip-link">New York</a>
@@ -148,7 +269,22 @@
     </section>
 
     <div class="ad-slot" data-ad-format="auto" style="margin:24px 0; min-height:0;"></div>
-  </main>
+  
+    <!-- D:sources start -->
+    <section class="explainer official-sources" style="margin-top:18px;" aria-label="Official sources">
+      <h2>Official sources</h2>
+      <p class="sources-verified">Last verified: December 31, 2026.</p>
+      <ul>
+        <li><a href="https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit" class="inline-link" target="_blank" rel="noopener">IRS: Energy Efficient Home Improvement Credit (25C)</a> and <a href="https://www.irs.gov/credits-deductions/residential-clean-energy-credit" class="inline-link" target="_blank" rel="noopener">IRS: Residential Clean Energy Credit (25D)</a>.</li>
+        <li><a href="https://www.energy.gov/cmei/scep/home-energy-rebates-program" class="inline-link" target="_blank" rel="noopener">U.S. Department of Energy: Home Energy Rebates</a>.</li>
+        <li><a href="https://www.naseo.org/topics/home-energy-rebates" class="inline-link" target="_blank" rel="noopener">NASEO Home Energy Rebates tracker</a>.</li>
+      </ul>
+      <div class="official-next-step" data-monetize="official-only">
+        <p><strong>Next step:</strong> Download the data: <a href="/data/homes-hear-50-state-tracker.json" class="inline-link">JSON</a> or <a href="/data/homes-hear-50-state-tracker.csv" class="inline-link">CSV</a>. Status source: <a href="https://www.naseo.org/topics/home-energy-rebates" class="inline-link" target="_blank" rel="noopener">NASEO tracker</a>.</p>
+      </div>
+    </section>
+    <!-- D:sources end -->
+</main>
 
   <footer class="site-footer" role="contentinfo">
     <p>&copy; <span id="year"></span> Rebate Atlas. Educational use only &middot; Not tax or legal advice.</p>

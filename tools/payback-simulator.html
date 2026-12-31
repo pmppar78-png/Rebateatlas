@@ -184,6 +184,12 @@
         <button class="btn-primary" type="submit">Calculate payback</button>
       </form>
       <div id="payback-results" class="tool-results" aria-live="polite"></div>
+      <!-- D:monetize start: official next step inside tool results area; approved-partner quote card slot reserved and hidden -->
+      <div class="official-next-step" data-monetize="official-only">
+        <p><strong>Next step:</strong> Check current rebates in the <a href="https://www.energystar.gov/rebate-finder" class="inline-link" target="_blank" rel="noopener">ENERGY STAR Rebate Finder</a>, and for solar, estimate production with <a href="https://pvwatts.nlr.gov/" class="inline-link" target="_blank" rel="noopener">NLR PVWatts</a>.</p>
+      </div>
+      <div class="monetize-slot quote-card" data-monetize-slot="payback-simulator" hidden></div>
+      <!-- D:monetize end -->
       <h2>Where the prices come from</h2>
       <p>When you enter a ZIP code or pick a state, the electricity price is filled with that state's average residential price for October 2026 from the U.S. Energy Information Administration, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" target="_blank" rel="noopener">Electric Power Monthly, Table 5.6.A</a>. Natural gas prices are the 2025 annual residential averages from <a href="https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_DMcf_a.htm" target="_blank" rel="noopener">EIA natural gas prices by state</a>. Heating oil and propane prices are the residential prices for December 28, 2026 in the <a href="https://www.eia.gov/petroleum/heatingoilpropane/" target="_blank" rel="noopener">EIA Heating Oil and Propane Update</a>. Where EIA does not publish a state price for oil or propane, the regional average is used and you can type in your own price.</p>
       <h2>How the savings estimate works</h2>
