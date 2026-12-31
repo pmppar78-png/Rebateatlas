@@ -94,7 +94,7 @@
         "quotes",
         "compare"
       ],
-      "cta": "Compare EnergySage solar quotes"
+      "cta": "Get quotes from EnergySage"
     },
     {
       "id": "sunrun",
@@ -145,7 +145,7 @@
         "compare",
         "quotes"
       ],
-      "cta": "Compare solar installers on SolarReviews"
+      "cta": "Get quotes from SolarReviews"
     },
     {
       "id": "ecobee",
