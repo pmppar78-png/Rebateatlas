@@ -270,7 +270,7 @@ for st in states:
  if not ms:continue
  f='states/'+st['slug']+'/index.html'
  content='<section class="explainer"><h2>Local rebate guides in '+esc(sname(st))+'</h2><ul>'+''.join(
- '<li><a class="inline-link" href="'+m['url']+'">'+esc(m['h1'])+'</a></li>' for m in ms)+'</ul></section>'
+ '<li><a class="inline-link" href="'+m['url']+'">'+esc(m['name'])+'</a></li>' for m in ms)+'</ul></section>'
  write(f,block(Path(f).read_text(),'state-metros',content,'</main>'))
 
 for target in [u['url'].strip('/')+'/index.html' for u in utilities]+[h for h,_ in hubs]:
@@ -281,7 +281,7 @@ for target in [u['url'].strip('/')+'/index.html' for u in utilities]+[h for h,_ 
   if part and 'href="'+url(target)+'"' in part.group(1):ms.append(m)
  if ms:
   content='<section class="explainer"><h2>Local metro rebate guides</h2><ul>'+''.join(
-   '<li><a class="inline-link" href="'+m['url']+'">'+esc(m['h1'])+'</a></li>' for m in ms)+'</ul></section>'
+   '<li><a class="inline-link" href="'+m['url']+'">'+esc(m['name'])+'</a></li>' for m in ms)+'</ul></section>'
   write(target,block(Path(target).read_text(),'related-metros',content,'</main>'))
 
 if metros:
@@ -525,4 +525,37 @@ for d in ['utilities','zip','methodology','updates','editorial-standards','metro
  if Path(d,'index.html').exists() and 'from = "/'+d+'"' not in t:
   t+='\n[[redirects]]\n  from = "/'+d+'"\n  to = "/'+d+'/index.html"\n  status = 200\n  force = true\n'
 write('netlify.toml',t)
+# Remove duplicate body disclosures, keeping the disclosure in every footer.
+utility_names={u['slug']:u['name'] for u in utilities}
+for f in files():
+ if not public(f):continue
+ content=Path(f).read_text()
+ original=content
+ if '<main' in content:
+  start=content.index('<main');end=content.index('</main>',start)
+  body=content[start:end]
+  body=re.sub(r'[ \t]*<p\b[^>]*class="affiliate-disclosure"[^>]*>\s*Rebate Atlas currently has no active affiliate partnerships\.\s*See our\s*<a\b[^>]*>.*?</a>\.\s*</p>\n?','',body,flags=re.S)
+  if f.startswith('utilities/') and f!='utilities/index.html':
+   name=esc(utility_names[f.split('/')[1]])
+   body=re.sub(r'(<a\b[^>]*href="/tools/ami-calculator"[^>]*>AMI Income Calculator</a>)\s*(?:&mdash;|—)\s*verify 80% and 150% county income limits',r'\1',body)
+   body=re.sub(r'(<a\b[^>]*href="/tools/payback-simulator"[^>]*>Payback Simulator</a>)\s*(?:&mdash;|—)\s*estimate annual bill savings and break-even timeline',r'\1',body)
+   body=re.sub(r'(<a\b[^>]*href="/tools/contractor-checklist"[^>]*>Contractor Checklist</a>)\s*(?:&mdash;|—)\s*verify licensing, AHRI certificates, and pre-approval steps',r'\1',body)
+   body=body.replace('<span class="status-label">Verified December 31, 2026</span> against official utility and program portals.',
+                     '<span class="status-label">Verified December 31, 2026</span>')
+   body=body.replace('U.S. Energy Information Administration (EIA), Form EIA-861 (2024 Residential Customer Data) &amp; American Gas Association (AGA) 2024 Statistics Database',
+                     'Customer data for '+name+': EIA-861 and American Gas Association (2024)')
+   if f=='utilities/duke-energy-progress/index.html':
+    body=body.replace('State overview:','Duke Energy Progress customers, see:')
+  content=content[:start]+body+content[end:]
+ footer=re.search(r'<footer\b[^>]*>.*?</footer>',content,re.S)
+ if footer:
+  ft=footer.group(0)
+  spanish=bool(re.search(r'<html\b[^>]*lang="es',content,re.I))
+  statement='Rebate Atlas no tiene actualmente ninguna afiliación activa.' if spanish else 'Rebate Atlas currently has no active affiliate partnerships.'
+  if statement not in BeautifulSoup(ft,'html.parser').get_text(' ',strip=True):
+   op=ft.index('>')+1
+   ft=ft[:op]+'<p>'+statement+'</p>'+ft[op:]
+ if footer:content=content[:footer.start()]+ft+content[footer.end():]
+ if content!=original:write(f,content)
+
 print(json.dumps({'utilities':len(utilities),'jurisdictions':len(set(c for u in utilities for c in u['states'])),'sitemap_added':len(added),'sitemap_total':len(existing)}))
