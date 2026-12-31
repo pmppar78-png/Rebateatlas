@@ -22,9 +22,9 @@ document.addEventListener('DOMContentLoaded', () => {
       quickLinks.innerHTML =
         '<a href="/states/">States</a>' +
         '<a href="/categories/">Categories</a>' +
-        '<a href="/about.html">About</a>' +
-        '<a href="/faq.html">FAQ</a>' +
-        '<a href="/contact.html">Contact</a>';
+        '<a href="/about">About</a>' +
+        '<a href="/faq">FAQ</a>' +
+        '<a href="/contact">Contact</a>';
       header.insertAdjacentElement('afterend', quickLinks);
     }
 
