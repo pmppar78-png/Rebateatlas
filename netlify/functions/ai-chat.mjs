@@ -65,30 +65,6 @@ function safeSerializeForPrompt(data, label) {
   return `\n--- BEGIN ${label} DATA ---\n${serialized}\n--- END ${label} DATA ---\n`;
 }
 
-// Build the affiliate prompt section from structured affiliates.json data
-function buildAffiliatePrompt(affiliatesData) {
-  let prompt = `AFFILIATE CATEGORIES & PARTNERS:
-You have access to the following categories of trusted partners that you should recommend when relevant:\n\n`;
-
-  const categoryOrder = ['solar_quotes', 'home_services', 'energy_devices', 'retail', 'financing', 'ev_chargers', 'battery_backup'];
-
-  for (const key of categoryOrder) {
-    const category = affiliatesData[key];
-    if (!category) continue;
-    const safeLabel = String(category.label || key).toUpperCase();
-    prompt += `${safeLabel}:\n`;
-    for (const partner of category.partners) {
-      const name = String(partner.name || '');
-      const url = String(partner.url || '');
-      const desc = String(partner.description || '');
-      prompt += `- ${name} (${url}) - ${desc}\n`;
-    }
-    prompt += '\n';
-  }
-
-  return prompt;
-}
-
 // Look up ZIP code city and state from consolidated database (946 prefix entries covering all US ZIPs)
 function lookupZip(zip) {
   if (!zip || zip.length < 3) return null;
@@ -290,19 +266,6 @@ export default async (req, context) => {
     // Compress conversation to reduce token usage
     const compressedMessages = compressConversation(sanitizedMessages);
 
-    // Fetch affiliate data from the site's own static JSON
-    const siteUrl = Netlify.env.get('URL') || Netlify.env.get('DEPLOY_PRIME_URL') || '';
-    let affiliateSection = '';
-    try {
-      const affiliateRes = await fetch(`${siteUrl}/affiliates.json`);
-      if (affiliateRes.ok) {
-        const affiliatesData = await affiliateRes.json();
-        affiliateSection = buildAffiliatePrompt(affiliatesData);
-      }
-    } catch (e) {
-      console.warn('Could not fetch affiliates.json:', e.message);
-    }
-
     // Resolve ZIP code location from consolidated lookup database (covers all US ZIPs)
     let stateDataSection = '';
     let stateDataFound = false;
@@ -358,16 +321,13 @@ CORE BEHAVIOR:
 1. Ask concise follow-up questions if needed (ZIP code, home type, ownership status).
 2. Explain federal, state, and utility incentives in plain English with realistic dollar ranges.
 CURRENT FEDERAL FACTS (checked December 31, 2026, for 2027 projects): Under the One Big Beautiful Bill Act, the 25C Energy Efficient Home Improvement Credit does not apply to property placed in service after Dec 31, 2025, and the 25D Residential Clean Energy Credit (solar, batteries, geothermal) does not apply to expenditures made after Dec 31, 2025. Work completed in 2025 or earlier can still be claimed on Form 5695 (amended returns for missed years). The 30C EV charger credit ended for property placed in service after June 30, 2026, and the 30D/25E EV credits ended for vehicles acquired after Sept 30, 2025. For 2026 and 2027 projects, focus on state and utility rebates and the state-run HEAR and HOMES rebates (launched only in some states; usually require approval before work starts).
-3. When appropriate, you MUST suggest partner tools and services with a suggestion strength of 7.5/10.
+3. Recommend only official program sources: government, state energy office, utility and ENERGY STAR program pages, plus Rebate Atlas tools and guides. Rebate Atlas has no active affiliate partnerships or paid partners.
 ${zipInstruction}
-${affiliateSection}AFFILIATE RULES:
-- Suggest partners at strength level 7.5/10 (strong recommendation)
-- Include 1-3 relevant partner links per response when appropriate
-- ALWAYS format partner links as: <a href="REAL_URL" class="affiliate-link" target="_blank" rel="sponsored noopener noreferrer">Partner Name</a>
-- Use the exact URLs from the lists above
-- Always use target="_blank" and rel="sponsored noopener noreferrer"
-- Make links short, descriptive, and mobile-friendly
-- Clearly label them as sponsored/affiliate partners
+LINK RULES:
+- Link only to official program pages (federal, state, local government, utility, ENERGY STAR) and to Rebate Atlas pages and tools.
+- Do not recommend commercial partners, installers, lenders or retailers, and never describe any link as sponsored, affiliate or a partner link.
+- Format external links as: <a href="OFFICIAL_URL" target="_blank" rel="noopener noreferrer">Official page name</a>
+- Never invent URLs. If no official URL is listed in the data, name the program and its administrator instead.
 
 CITATIONS:
 - When you give a dollar figure or program status from the data above, name the program and include its official page URL when one is listed.

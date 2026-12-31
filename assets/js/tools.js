@@ -132,12 +132,12 @@
     var solar = upgrades && upgrades.length && upgrades.every(function (u) { return u === 'solar'; });
     var html = '<div class="tool-cta"><p><strong>Getting quotes?</strong> Compare written quotes before you sign, and confirm rebate pre-approval first.</p><p>';
     if (upgrades && upgrades.indexOf('solar') !== -1) {
-      html += '<a class="tool-partner" href="https://www.energysage.com/" target="_blank" rel="sponsored noopener noreferrer">Compare solar and battery quotes on EnergySage</a> ';
+      html += '<a href="https://www.energysage.com/" target="_blank" rel="noopener noreferrer">Compare solar and battery quotes on EnergySage</a> ';
     }
     if (!solar) {
       html += '<a href="https://modernize.com" target="_blank" rel="noopener noreferrer">Find local contractors on Modernize</a> ';
       if (upgrades && upgrades.indexOf('smart thermostat') !== -1) {
-        html += '<a class="tool-partner" href="https://www.ecobee.com/" target="_blank" rel="sponsored noopener noreferrer">Shop Ecobee thermostats</a> ';
+        html += '<a href="https://www.ecobee.com/" target="_blank" rel="noopener noreferrer">Shop Ecobee thermostats</a> ';
       }
     }
     html += '</p>';
@@ -607,7 +607,7 @@
       html += '<p class="tool-note">Electricity price: ' + (rate !== null ? rate.toFixed(2) : '') + ' cents per kWh. State averages come from <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" target="_blank" rel="noopener">EIA Electric Power Monthly, Table 5.6.A (October 2026)</a>; gas prices from <a href="https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_DMcf_a.htm" target="_blank" rel="noopener">EIA 2025 annual residential gas prices</a>; oil and propane from the <a href="https://www.eia.gov/petroleum/heatingoilpropane/" target="_blank" rel="noopener">EIA Heating Oil and Propane Update for December 28, 2026</a>. Federal 25C and 25D credits ended for property placed in service after December 31, 2025, so they are not subtracted.</p>';
       var zip = zipEl.value.trim();
       html += '<p><a href="/tools/zip-stacker' + (/^\d{5}$/.test(zip) ? '?zip=' + esc(zip) : '') + '">Find rebates to enter above</a> &middot; <a href="/tools/contractor-checklist">Check the quote</a></p>';
-      if (net > 0) html += '<p class="tool-note">If you plan to finance the remaining ' + money(net) + ', compare offers from more than one lender, for example <a href="https://www.lendingtree.com/" target="_blank" rel="sponsored noopener noreferrer">LendingTree</a> (partner link).</p>';
+      if (net > 0) html += '<p class="tool-note">If you plan to finance the remaining ' + money(net) + ', compare offers from more than one lender, for example <a href="https://www.lendingtree.com/" target="_blank" rel="noopener noreferrer">LendingTree</a>.</p>';
       out.innerHTML = html;
     });
   }
