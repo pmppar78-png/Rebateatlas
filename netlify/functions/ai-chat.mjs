@@ -572,7 +572,7 @@ async function searchSite(req,messages,locationContext) {
       .sort((a,b)=>b.score-a.score||a.i-b.i);
     const selected=new Set([0,...ranked.slice(0,5).map(x=>x.i)]);
     return {
-      url:p.url,title:p.title,description:p.description,
+      url:p.url,title:decodeTitleEntities(p.title),description:p.description,
       facts:facts.filter((_,i)=>selected.has(i)),
       sources:p.sources||[]
     };
@@ -615,6 +615,24 @@ function normalizeAnswerUrl(value) {
     return u.href;
   }catch{return '';}
 }
+function decodeTitleEntities(value) {
+  let text=String(value ?? '');
+  const named={amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:' ',ndash:'–',mdash:'—',lsquo:'‘',rsquo:'’',ldquo:'“',rdquo:'”',hellip:'…',middot:'·',sect:'§',copy:'©',reg:'®',trade:'™'};
+  for(let i=0;i<3;i++){
+    const next=text.replace(/&(#x[0-9a-f]+|#\d+|[a-z][a-z0-9]*);/gi,(all,key)=>{
+      if(key[0]==='#'){
+        const n=key[1].toLowerCase()==='x'?parseInt(key.slice(2),16):parseInt(key.slice(1),10);
+        return n>0&&n<=0x10ffff&&!(n>=0xd800&&n<=0xdfff)?String.fromCodePoint(n):all;
+      }
+      const k=key.toLowerCase();
+      return Object.prototype.hasOwnProperty.call(named,k)?named[k]:all;
+    });
+    if(next===text)break;
+    text=next;
+  }
+  return text;
+}
+
 function groundedReply(reply,systemPrompt) {
   const allowed=new Set();
   for(const m of systemPrompt.matchAll(/https:\/\/[^\s"<>\\]+/g)){
@@ -624,8 +642,9 @@ function groundedReply(reply,systemPrompt) {
   }
   const render=(url,label)=>{
     const n=normalizeAnswerUrl(url);
-    if(!n||!allowed.has(n)||/mosaic|sunpower|gumroad|weedmaps|leafly|dutchie/i.test(n))return escapeAnswer(label);
-    return '<a href="'+escapeAnswer(n)+'" target="_blank" rel="noopener noreferrer">'+escapeAnswer(label)+'</a>';
+    const title=decodeTitleEntities(label);
+    if(!n||!allowed.has(n)||/mosaic|sunpower|gumroad|weedmaps|leafly|dutchie/i.test(n))return escapeAnswer(title);
+    return '<a href="'+escapeAnswer(n)+'" target="_blank" rel="noopener noreferrer">'+escapeAnswer(title)+'</a>';
   };
   // Convert supported model links into a consistent format. Other markup remains plain text.
   const links=[];
@@ -633,7 +652,7 @@ function groundedReply(reply,systemPrompt) {
   let text=String(reply).replace(/[\uE000\uE001]/g,'');
   text=text.replace(/<a\b[^>]*\bhref\s*=\s*["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi,(_,url,label)=>{
     if(/sponsored/i.test(_ ) )return label.replace(/<[^>]*>/g,'');
-    return hold(url,label.replace(/<[^>]*>/g,''));
+    return hold(url,decodeTitleEntities(label.replace(/<[^>]*>/g,'')));
   });
   text=text.replace(/\[([^\]\n]+)\]\((https?:\/\/[^\s)]+|\/[^\s)]*)\)/g,(_,label,url)=>hold(url,label));
   // Keep surrounding text unchanged for the client, which escapes it.
@@ -758,6 +777,8 @@ CORE BEHAVIOR:
 1. Ask concise follow-up questions if needed (ZIP code, home type, ownership status).
 2. Explain federal, state, and utility incentives in plain English with realistic dollar ranges.
 CURRENT FEDERAL FACTS (checked December 31, 2026, for 2027 projects): Under the One Big Beautiful Bill Act, the 25C Energy Efficient Home Improvement Credit does not apply to property placed in service after Dec 31, 2025, and the 25D Residential Clean Energy Credit (solar, batteries, geothermal) does not apply to expenditures made after Dec 31, 2025. Work completed in 2025 or earlier can still be claimed on Form 5695 (amended returns for missed years). The 30C EV charger credit ended for property placed in service after June 30, 2026, and the 30D/25E EV credits ended for vehicles acquired after Sept 30, 2025. For 2026 and 2027 projects, focus on state and utility rebates and the state-run HEAR and HOMES rebates (launched only in some states; usually require approval before work starts).
+- Whenever HEAR (Home Electrification and Appliance Rebates, formerly HEEHRA) comes up, mention that HEAR can pay up to $8,000 toward a qualifying heat pump, within a $14,000 household cap. Availability and launch status depend on the state; do not imply that HEAR is open in a state where it has not launched.
+- Whenever you answer about solar, mention the federal Section 25D Residential Clean Energy Credit only in the past tense. It ended for property placed in service after December 31, 2025. For example: "The federal 25D residential clean energy credit ended for property placed in service after December 31, 2025." Do not say that a 2026 or 2027 solar installation qualifies for this credit.
 3. Recommend only official program sources: government, state energy office, utility and ENERGY STAR program pages, plus Rebate Atlas tools and guides. Rebate Atlas currently has no active affiliate partnerships.
 ${zipInstruction}
 ${safeSerializeForPrompt(sitePages, 'REBATE ATLAS SITE')}
@@ -799,7 +820,7 @@ IMPORTANT: You must not give tax, legal, or financial advice. Always remind user
     const modelReply = completion.choices?.[0]?.message?.content || 'Sorry — I could not generate a response at this time.';
 
     const reply = groundedReply(modelReply, systemPrompt);
-    const links = sitePages.slice(0, 3).map(p => ({ url: p.url, title: p.title }));
+    const links = sitePages.slice(0, 3).map(p => ({ url: p.url, title: decodeTitleEntities(p.title) }));
     return new Response(JSON.stringify({ reply, links, ctas: partnerButtons, ctaContext: providerResult.context }), {
       status: 200,
       headers: { 'Content-Type': 'application/json', ...corsHeaders(req) }
