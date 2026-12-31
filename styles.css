@@ -1672,3 +1672,22 @@ html body a.ra-affiliate-cta:focus-visible {
   .site-header { gap: 6px; padding-left: 10px; padding-right: 10px; }
   .site-header > .header-ai-cta { padding: 8px 8px !important; font-size: 0.78rem !important; white-space: nowrap; }
 }
+
+.review-notice {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  width: fit-content;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 6px 0;
+  padding: 4px 10px;
+  border: 1px solid rgba(147,197,253,0.35);
+  border-radius: 12px;
+  background: rgba(147,197,253,0.08);
+  font-size: 12px;
+  line-height: 1.4;
+}
+.review-notice-label { font-weight: 700; color: #93c5fd; margin-right: 4px; }
+.status-strip .review-notice { margin: 0; }
