@@ -6,8 +6,8 @@
  "state_energy_office": "Hawaii State Energy Office",
  "state_energy_office_url": "https://energy.hawaii.gov/",
  "income_thresholds": {
-  "low_income_80_ami": "For a family of four in Honolulu County, 80% AMI is approximately $86,400. Outer islands have lower thresholds. Low-income households qualify for up to 100% of project costs covered under HOMES.",
-  "moderate_income_150_ami": "For a family of four in Honolulu County, 150% AMI is approximately $162,000. Moderate-income households qualify for up to 50% of project costs under HOMES."
+  "low_income_80_ami": "For a family of four in Honolulu County, 80% AMI is approximately $123,200. Outer islands have lower thresholds. Low-income households qualify for up to 100% of project costs covered under HOMES.",
+  "moderate_income_150_ami": "For a family of four in Honolulu County, 150% AMI is approximately $200,100. Moderate-income households qualify for up to 50% of project costs under HOMES."
  },
  "net_metering": "Hawaii transitioned from traditional net metering to Customer Grid-Supply (CGS) and Customer Self-Supply (CSS) programs. Under CGS, customers receive a credit for exported solar energy at a rate lower than the retail rate. CSS requires all solar generation to be used on-site. Smart Export programs offer time-of-use export credits.",
  "state_tax_credits": [
@@ -26,7 +26,7 @@
    "amount": "$200-$1,500 depending on measure",
    "eligible_items": "Energy-efficient appliances, LED lighting, HVAC systems, heat pump water heaters, building envelope improvements",
    "details": "Hawaii Energy is the state's ratepayer-funded conservation and efficiency program. Rebates are available for residential and commercial customers of HECO, MECO, and HELCO.",
-   "url": "https://www.hawaiienergy.com/residential"
+   "url": "https://www.hawaiienergy.com/"
   },
   {
    "name": "Heat Pump Water Heater Rebate",
@@ -51,7 +51,7 @@
      "name": "Battery Bonus Program",
      "amount": "Up to $850/kW for residential battery storage",
      "eligible_items": "Battery energy storage systems paired with solar PV",
-     "url": "https://www.hawaiianelectric.com/products-and-services/customer-renewable-programs/battery-bonus"
+     "url": "https://www.hawaiianelectric.com/products-and-services/customer-renewable-programs"
     },
     {
      "name": "Time-of-Use Rate Program",

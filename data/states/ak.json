@@ -6,8 +6,8 @@
  "state_energy_office": "Alaska Housing Finance Corporation (AHFC)",
  "state_energy_office_url": "https://www.ahfc.us/",
  "income_thresholds": {
-  "low_income_80_ami": "For Alaska, 80% of Area Median Income is adjusted for the high cost of living. In Anchorage, 80% AMI for a family of four is approximately $72,100. Remote areas may have different thresholds.",
-  "moderate_income_150_ami": "For Alaska, 150% of Area Median Income in Anchorage for a family of four is approximately $135,200."
+  "low_income_80_ami": "For Alaska, 80% of Area Median Income is adjusted for the high cost of living. In Anchorage, 80% AMI for a family of four is approximately $106,800. Remote areas may have different thresholds.",
+  "moderate_income_150_ami": "For Alaska, 150% of Area Median Income in Anchorage for a family of four is approximately $202,650."
  },
  "net_metering": "Alaska does not have a statewide net metering mandate. Some utilities, such as Chugach Electric Association and Matanuska Electric Association, offer net metering programs for small-scale renewable energy systems, typically up to 25 kW.",
  "state_tax_credits": [],

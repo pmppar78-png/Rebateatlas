@@ -6,8 +6,8 @@
  "state_energy_office": "Delaware Division of Climate, Coastal and Energy (DNREC)",
  "state_energy_office_url": "https://dnrec.delaware.gov/climate-coastal-energy/",
  "income_thresholds": {
-  "low_income_80_ami": "For Delaware, 80% of Area Median Income varies by county. In New Castle County (Wilmington metro), 80% AMI for a family of four is approximately $68,650.",
-  "moderate_income_150_ami": "For Delaware, 150% of Area Median Income in New Castle County for a family of four is approximately $128,700."
+  "low_income_80_ami": "For Delaware, 80% of Area Median Income varies by county. In New Castle County (Wilmington metro), 80% AMI for a family of four is approximately $98,150.",
+  "moderate_income_150_ami": "For Delaware, 150% of Area Median Income in New Castle County for a family of four is approximately $184,050."
  },
  "net_metering": "Delaware has net metering under Delaware Code Title 26, Section 1014. Residential systems up to 25 kW qualify. Customers receive credits at the full retail rate. Excess credits roll forward monthly for up to 12 months. The state also has a renewable portfolio standard requiring 40% renewable energy by 2035, including a solar carve-out.",
  "state_tax_credits": [],

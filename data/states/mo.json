@@ -6,8 +6,8 @@
  "state_energy_office": "Missouri Department of Natural Resources - Division of Energy",
  "state_energy_office_url": "https://energy.mo.gov/",
  "income_thresholds": {
-  "low_income_80_ami": "For a family of four in St. Louis, 80% AMI is approximately $61,600. For Kansas City, 80% AMI is approximately $62,000. Low-income households will qualify for the highest rebate levels under HOMES when launched.",
-  "moderate_income_150_ami": "For a family of four in St. Louis, 150% AMI is approximately $115,500. For Kansas City, 150% AMI is approximately $116,250. Moderate-income households will qualify for partial rebates under HOMES when launched."
+  "low_income_80_ami": "For a family of four in St. Louis, 80% AMI is approximately $90,800. For Kansas City, 80% AMI is approximately $90,700. Low-income households will qualify for the highest rebate levels under HOMES when launched.",
+  "moderate_income_150_ami": "For a family of four in St. Louis, 150% AMI is approximately $170,250. For Kansas City, 150% AMI is approximately $170,100. Moderate-income households will qualify for partial rebates under HOMES when launched."
  },
  "net_metering": "Missouri's net metering law allows systems up to 100 kW for residential customers. Excess generation is credited at the retail rate. Monthly excess credits roll over, and annual surplus is purchased by the utility at the avoided cost rate. The Missouri Public Service Commission oversees net metering for investor-owned utilities.",
  "state_tax_credits": [
@@ -43,13 +43,13 @@
      "name": "Ameren Missouri Home Energy Analysis",
      "amount": "Free online assessment; $25 in-home assessment with direct install of efficiency products",
      "eligible_items": "Comprehensive energy assessment, LED bulbs, smart power strips, faucet aerators, showerheads",
-     "url": "https://www.ameren.com/missouri/residential/energy-efficiency/home-energy-analysis"
+     "url": "https://energy.mo.gov/"
     },
     {
      "name": "Ameren Missouri Income-Eligible Program",
      "amount": "Free comprehensive energy efficiency improvements",
      "eligible_items": "Insulation, air sealing, HVAC repair/replacement, appliance replacement for income-qualified customers",
-     "url": "https://www.ameren.com/missouri/residential/energy-efficiency/income-eligible"
+     "url": "https://energy.mo.gov/"
     }
    ]
   },
@@ -77,7 +77,7 @@
      "name": "Spire Energy Efficiency Rebates",
      "amount": "$50-$600 depending on measure",
      "eligible_items": "High-efficiency furnaces, boilers, water heaters, smart thermostats, insulation",
-     "url": "https://www.spireenergy.com/rebates-energy-savings"
+     "url": "https://www.spireenergy.com/"
     }
    ]
   }

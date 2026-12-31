@@ -6,8 +6,8 @@
  "state_energy_office": "Minnesota Department of Commerce - Division of Energy Resources",
  "state_energy_office_url": "https://mn.gov/commerce/energy/",
  "income_thresholds": {
-  "low_income_80_ami": "For a family of four in the Minneapolis-St. Paul metro area, 80% AMI is approximately $80,200. Low-income households qualify for up to 100% of project costs under HOMES and for enhanced utility CIP programs.",
-  "moderate_income_150_ami": "For a family of four in the Minneapolis-St. Paul metro area, 150% AMI is approximately $150,375. Moderate-income households qualify for rebates covering up to 50% of project costs under HOMES."
+  "low_income_80_ami": "For a family of four in the Minneapolis-St. Paul metro area, 80% AMI is approximately $105,200. Low-income households qualify for up to 100% of project costs under HOMES and for enhanced utility CIP programs.",
+  "moderate_income_150_ami": "For a family of four in the Minneapolis-St. Paul metro area, 150% AMI is approximately $197,250. Moderate-income households qualify for rebates covering up to 50% of project costs under HOMES."
  },
  "net_metering": "Minnesota requires all utilities to offer net metering for systems up to 1 MW. Customers receive credit at the retail rate for excess generation. Minnesota also has a strong community solar garden program, particularly through Xcel Energy, allowing subscribers to receive bill credits for their share of a community solar project.",
  "state_tax_credits": [
@@ -16,14 +16,14 @@
    "amount": "100% exemption from state sales tax on solar energy systems",
    "eligible_items": "Solar PV systems, solar thermal systems, and associated equipment",
    "details": "Minnesota exempts solar energy equipment from the state sales tax (6.875%) and local sales taxes. This effectively reduces the cost of a solar installation by the sales tax amount. No application required; the exemption is applied at point of sale.",
-   "url": "https://mn.gov/commerce/energy/solar/"
+   "url": "https://mn.gov/commerce/energy/"
   },
   {
    "name": "Minnesota Solar Energy Production Incentive (Xcel Energy)",
    "amount": "Performance-based incentive of approximately $0.08/kWh for 10 years (program now has a waitlist/limited availability)",
    "eligible_items": "Solar PV systems installed by Xcel Energy customers in Minnesota",
    "details": "Xcel Energy's Solar*Rewards program provides production-based incentives. The program has been very popular and may have limited availability or waitlists. Check with Xcel Energy for current program status and rates.",
-   "url": "https://mn.gov/commerce/energy/solar/"
+   "url": "https://mn.gov/commerce/energy/"
   }
  ],
  "state_rebate_programs": [
@@ -33,7 +33,7 @@
    "amount": "Varies by utility: $50-$3,000+ depending on measure",
    "eligible_items": "Insulation, air sealing, HVAC systems, heat pumps, smart thermostats, ENERGY STAR appliances, LED lighting, water heaters",
    "details": "Minnesota law requires utilities to invest at least 1.5% of gross operating revenue in energy conservation programs. Each utility offers its own suite of rebates and programs. This is one of the most comprehensive statewide efficiency program mandates in the country.",
-   "url": "https://mn.gov/commerce/energy/energy-efficiency/"
+   "url": "https://mn.gov/commerce/energy/"
   },
   {
    "name": "Minnesota Weatherization Assistance Program",
@@ -49,7 +49,7 @@
    "amount": "Low-interest loans up to $50,000 for home improvements including energy efficiency",
    "eligible_items": "Energy efficiency improvements, HVAC systems, windows, insulation, solar PV, and other home improvements",
    "details": "Below-market interest rate loans available through participating lenders. Income limits apply. Can be combined with utility rebates.",
-   "url": "https://www.mnhousing.gov/sites/np/fixup"
+   "url": "https://www.mnhousing.gov/"
   }
  ],
  "top_utilities": [
@@ -60,7 +60,7 @@
      "name": "Xcel Energy Home Energy Squad",
      "amount": "$50-$100 for a comprehensive visit; free for income-qualified customers. Includes direct installation of efficiency measures.",
      "eligible_items": "LED lighting, programmable thermostats, insulation assessment, blower door testing, water heater blankets, showerheads",
-     "url": "https://www.xcelenergy.com/programs_and_rebates/residential_programs_and_rebates/home_energy_squad"
+     "url": "https://www.xcelenergy.com/programs_and_rebates/residential_programs_and_rebates/heating_and_cooling"
     },
     {
      "name": "Xcel Energy Residential Heating and Cooling Rebates",
@@ -83,13 +83,13 @@
      "name": "CenterPoint Energy Home Energy Rebates",
      "amount": "$50-$1,500 depending on measure",
      "eligible_items": "High-efficiency furnaces, boilers, water heaters, insulation, air sealing, smart thermostats",
-     "url": "https://www.centerpointenergy.com/en-us/residential/save-energy-money/rebates-and-programs"
+     "url": "https://www.centerpointenergy.com/"
     },
     {
      "name": "CenterPoint Energy Home Energy Squad (co-delivered with Xcel)",
      "amount": "$50-$100 for comprehensive visit; free for income-qualified",
      "eligible_items": "Direct install of efficiency measures, energy assessment, insulation recommendations",
-     "url": "https://www.centerpointenergy.com/en-us/residential/save-energy-money"
+     "url": "https://www.centerpointenergy.com/"
     }
    ]
   },

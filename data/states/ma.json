@@ -6,8 +6,8 @@
  "state_energy_office": "Massachusetts Department of Energy Resources (DOER)",
  "state_energy_office_url": "https://www.mass.gov/orgs/department-of-energy-resources",
  "income_thresholds": {
-  "low_income_80_ami": "For a family of four in Boston, 80% AMI is approximately $90,650. Low-income households qualify for up to 100% of project costs under HOMES and receive no-cost services through Mass Save income-eligible programs.",
-  "moderate_income_150_ami": "For a family of four in Boston, 150% AMI is approximately $169,950. Moderate-income households qualify for rebates covering up to 50% of project costs under HOMES, with enhanced Mass Save incentives."
+  "low_income_80_ami": "For a family of four in Boston, 80% AMI is approximately $137,100. Low-income households qualify for up to 100% of project costs under HOMES and receive no-cost services through Mass Save income-eligible programs.",
+  "moderate_income_150_ami": "For a family of four in Boston, 150% AMI is approximately $246,900. Moderate-income households qualify for rebates covering up to 50% of project costs under HOMES, with enhanced Mass Save incentives."
  },
  "net_metering": "Massachusetts offers net metering with tiered capacity classes. Residential systems under 10 kW receive full retail-rate net metering credits. Larger systems receive credits that may exclude certain charges. The SMART program (Solar Massachusetts Renewable Target) provides additional incentive payments. Virtual net metering and community shared solar are permitted.",
  "state_tax_credits": [
@@ -41,7 +41,7 @@
    "amount": "0% interest loans up to $50,000 with terms up to 7 years",
    "eligible_items": "Insulation, HVAC systems, heat pumps, windows, water heaters, solar thermal, and other qualifying energy improvements",
    "details": "One of the most generous energy efficiency financing programs in the country. No income restrictions. Must have a Mass Save home energy assessment before applying.",
-   "url": "https://www.masssave.com/residential/rebates-and-incentives/heat-loan-program"
+   "url": "https://www.masssave.com/residential"
   },
   {
    "name": "Massachusetts Weatherization Assistance Program",
@@ -60,19 +60,19 @@
      "name": "Mass Save Residential Rebates (Eversource)",
      "amount": "$50-$10,000+ depending on measure and income eligibility",
      "eligible_items": "Heat pumps, insulation, air sealing, smart thermostats, ENERGY STAR appliances, heat pump water heaters",
-     "url": "https://www.masssave.com/residential/rebates-and-incentives"
+     "url": "https://www.masssave.com/residential"
     },
     {
      "name": "Mass Save Home Energy Assessment",
      "amount": "Free (no-cost home energy assessment)",
      "eligible_items": "Comprehensive home energy assessment including blower door testing and thermal imaging",
-     "url": "https://www.masssave.com/residential/home-energy-assessments"
+     "url": "https://www.masssave.com/residential"
     },
     {
      "name": "ConnectedSolutions Demand Response",
      "amount": "Up to $1,500/year for battery storage participation; thermostat and EV programs also available",
      "eligible_items": "Battery storage systems, smart thermostats, EV chargers enrolled in demand response",
-     "url": "https://www.masssave.com/residential/rebates-and-incentives/connected-solutions"
+     "url": "https://www.masssave.com/residential"
     }
    ]
   },
@@ -83,7 +83,7 @@
      "name": "Mass Save Residential Rebates (National Grid)",
      "amount": "$50-$10,000+ depending on measure and income eligibility",
      "eligible_items": "Heat pumps, insulation, air sealing, smart thermostats, ENERGY STAR appliances, heat pump water heaters",
-     "url": "https://www.masssave.com/residential/rebates-and-incentives"
+     "url": "https://www.masssave.com/residential"
     },
     {
      "name": "National Grid ConnectedSolutions",
@@ -100,7 +100,7 @@
      "name": "Mass Save Residential Rebates (Unitil)",
      "amount": "$50-$10,000+ depending on measure",
      "eligible_items": "Heat pumps, insulation, air sealing, smart thermostats, appliances, weatherization",
-     "url": "https://www.masssave.com/residential/rebates-and-incentives"
+     "url": "https://www.masssave.com/residential"
     }
    ]
   }

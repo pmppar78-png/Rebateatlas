@@ -6,8 +6,8 @@
  "state_energy_office": "Illinois Energy Office (within DCEO)",
  "state_energy_office_url": "https://dceo.illinois.gov/",
  "income_thresholds": {
-  "low_income_80_ami": "For a family of four in the Chicago metro area, 80% AMI is approximately $72,800. Downstate areas have lower thresholds. Low-income households qualify for up to 100% of project costs under HOMES.",
-  "moderate_income_150_ami": "For a family of four in the Chicago metro area, 150% AMI is approximately $136,500. Moderate-income households qualify for rebates covering up to 50% of project costs under HOMES."
+  "low_income_80_ami": "For a family of four in the Chicago metro area, 80% AMI is approximately $97,200. Downstate areas have lower thresholds. Low-income households qualify for up to 100% of project costs under HOMES.",
+  "moderate_income_150_ami": "For a family of four in the Chicago metro area, 150% AMI is approximately $182,250. Moderate-income households qualify for rebates covering up to 50% of project costs under HOMES."
  },
  "net_metering": "Illinois offers full retail-rate net metering for systems up to 2 MW under the Illinois Power Agency's distributed generation program. Monthly excess credits roll over, and annual true-up is at the avoided cost rate. The Climate and Equitable Jobs Act (CEJA) expanded support for community solar and distributed generation.",
  "state_tax_credits": [

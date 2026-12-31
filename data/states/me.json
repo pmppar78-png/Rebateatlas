@@ -6,8 +6,8 @@
  "state_energy_office": "Governor's Energy Office",
  "state_energy_office_url": "https://www.maine.gov/energy/",
  "income_thresholds": {
-  "low_income_80_ami": "For a family of four in Portland, 80% AMI is approximately $65,650. Low-income households qualify for up to 100% of project costs under HOMES, with enhanced rebates through Efficiency Maine.",
-  "moderate_income_150_ami": "For a family of four in Portland, 150% AMI is approximately $123,100. Moderate-income households qualify for rebates covering up to 50% of project costs under HOMES."
+  "low_income_80_ami": "For a family of four in Portland, 80% AMI is approximately $106,800. Low-income households qualify for up to 100% of project costs under HOMES, with enhanced rebates through Efficiency Maine.",
+  "moderate_income_150_ami": "For a family of four in Portland, 150% AMI is approximately $208,650. Moderate-income households qualify for rebates covering up to 50% of project costs under HOMES."
  },
  "net_metering": "Maine enacted LD 1711 in 2019 creating a net energy billing (NEB) program that replaced traditional net metering. Customers receive bill credits at a rate based on the standard offer rate for excess generation. Systems up to 660 kW qualify. Community solar projects and third-party ownership are permitted. Credits can be used to offset delivery charges.",
  "state_tax_credits": [

@@ -992,11 +992,11 @@
    "ami_examples_family4": [
     {
      "area": "Anchorage",
-     "ami80_family4": 72100
+     "ami80_family4": 106800
     }
    ],
-   "ami_source_text_80": "For Alaska, 80% of Area Median Income is adjusted for the high cost of living. In Anchorage, 80% AMI for a family of four is approximately $72,100. Remote areas may have different thresholds.",
-   "ami_source_text_150": "For Alaska, 150% of Area Median Income in Anchorage for a family of four is approximately $135,200.",
+   "ami_source_text_80": "For Alaska, 80% of Area Median Income is adjusted for the high cost of living. In Anchorage, 80% AMI for a family of four is approximately $106,800. Remote areas may have different thresholds.",
+   "ami_source_text_150": "For Alaska, 150% of Area Median Income in Anchorage for a family of four is approximately $202,650.",
    "state_programs": [
     {
      "name": "AHFC Home Energy Rebate Program",
@@ -1073,11 +1073,11 @@
    "ami_examples_family4": [
     {
      "area": "Jefferson County (Birmingham)",
-     "ami80_family4": 55300
+     "ami80_family4": 83300
     }
    ],
-   "ami_source_text_80": "For Alabama, 80% of Area Median Income varies by county. For example, in Jefferson County (Birmingham), 80% AMI for a family of four is approximately $55,300. Rural counties may be significantly lower.",
-   "ami_source_text_150": "For Alabama, 150% of Area Median Income varies by county. In Jefferson County (Birmingham), 150% AMI for a family of four is approximately $103,700.",
+   "ami_source_text_80": "For Alabama, 80% of Area Median Income varies by county. For example, in Jefferson County (Birmingham), 80% AMI for a family of four is approximately $83,300. Rural counties may be significantly lower.",
+   "ami_source_text_150": "For Alabama, 150% of Area Median Income varies by county. In Jefferson County (Birmingham), 150% AMI for a family of four is approximately $156,150.",
    "state_programs": [
     {
      "name": "TVA EnergyRight Residential Services",
@@ -1153,11 +1153,11 @@
    "ami_examples_family4": [
     {
      "area": "Pulaski County (Little Rock)",
-     "ami80_family4": 52650
+     "ami80_family4": 74950
     }
    ],
-   "ami_source_text_80": "For Arkansas, 80% of Area Median Income varies by county. In Pulaski County (Little Rock), 80% AMI for a family of four is approximately $52,650.",
-   "ami_source_text_150": "For Arkansas, 150% of Area Median Income in Pulaski County for a family of four is approximately $98,700.",
+   "ami_source_text_80": "For Arkansas, 80% of Area Median Income varies by county. In Pulaski County (Little Rock), 80% AMI for a family of four is approximately $74,950.",
+   "ami_source_text_150": "For Arkansas, 150% of Area Median Income in Pulaski County for a family of four is approximately $140,550.",
    "state_programs": [
     {
      "name": "Weatherization Assistance Program",
@@ -1232,11 +1232,11 @@
    "ami_examples_family4": [
     {
      "area": "Maricopa County (Phoenix metro)",
-     "ami80_family4": 62100
+     "ami80_family4": 89900
     }
    ],
-   "ami_source_text_80": "For Arizona, 80% of Area Median Income varies by county. In Maricopa County (Phoenix metro), 80% AMI for a family of four is approximately $62,100.",
-   "ami_source_text_150": "For Arizona, 150% of Area Median Income in Maricopa County for a family of four is approximately $116,400.",
+   "ami_source_text_80": "For Arizona, 80% of Area Median Income varies by county. In Maricopa County (Phoenix metro), 80% AMI for a family of four is approximately $89,900.",
+   "ami_source_text_150": "For Arizona, 150% of Area Median Income in Maricopa County for a family of four is approximately $168,600.",
    "state_programs": [
     {
      "name": "Weatherization Assistance Program",
@@ -1323,15 +1323,15 @@
    "ami_examples_family4": [
     {
      "area": "Los Angeles County",
-     "ami80_family4": 76100
+     "ami80_family4": 133250
     },
     {
      "area": "San Francisco Bay Area (can exceed this figure)",
-     "ami80_family4": 100000
+     "ami80_family4": 168100
     }
    ],
-   "ami_source_text_80": "For California, 80% of Area Median Income varies significantly by county due to high cost of living. In Los Angeles County, 80% AMI for a family of four is approximately $76,100. In the San Francisco Bay Area, it can exceed $100,000.",
-   "ami_source_text_150": "For California, 150% of Area Median Income in Los Angeles County for a family of four is approximately $142,700. In the San Francisco Bay Area, 150% AMI can exceed $190,000.",
+   "ami_source_text_80": "For California, 80% of Area Median Income varies significantly by county due to high cost of living. In Los Angeles County, 80% AMI for a family of four is approximately $133,250. In the San Francisco Bay Area, it can exceed $168,100.",
+   "ami_source_text_150": "For California, 150% of Area Median Income in Los Angeles County for a family of four is approximately $162,150. In the San Francisco Bay Area, 150% AMI can exceed $301,200.",
    "state_programs": [
     {
      "name": "TECH Clean California",
@@ -1464,11 +1464,11 @@
    "ami_examples_family4": [
     {
      "area": "Denver County",
-     "ami80_family4": 72250
+     "ami80_family4": 106800
     }
    ],
-   "ami_source_text_80": "For Colorado, 80% of Area Median Income varies by county. In Denver County, 80% AMI for a family of four is approximately $72,250. Mountain resort communities may have higher AMI thresholds.",
-   "ami_source_text_150": "For Colorado, 150% of Area Median Income in Denver County for a family of four is approximately $135,450.",
+   "ami_source_text_80": "For Colorado, 80% of Area Median Income varies by county. In Denver County, 80% AMI for a family of four is approximately $106,800. Mountain resort communities may have higher AMI thresholds.",
+   "ami_source_text_150": "For Colorado, 150% of Area Median Income in Denver County for a family of four is approximately $216,000.",
    "state_programs": [
     {
      "name": "Colorado Heat Pump Incentive Program",
@@ -1563,11 +1563,11 @@
    "ami_examples_family4": [
     {
      "area": "Hartford County",
-     "ami80_family4": 72800
+     "ami80_family4": 103350
     }
    ],
-   "ami_source_text_80": "For Connecticut, 80% of Area Median Income varies by county. In Hartford County, 80% AMI for a family of four is approximately $72,800. Fairfield County (near NYC) has higher thresholds.",
-   "ami_source_text_150": "For Connecticut, 150% of Area Median Income in Hartford County for a family of four is approximately $136,500.",
+   "ami_source_text_80": "For Connecticut, 80% of Area Median Income varies by county. In Hartford County, 80% AMI for a family of four is approximately $103,350. Fairfield County (near NYC) has higher thresholds.",
+   "ami_source_text_150": "For Connecticut, 150% of Area Median Income in Hartford County for a family of four is approximately $193,800.",
    "state_programs": [
     {
      "name": "Energize CT Home Energy Solutions",
@@ -1676,11 +1676,11 @@
    "ami_examples_family4": [
     {
      "area": "Washington, D.C. metro area",
-     "ami80_family4": 92800
+     "ami80_family4": 106800
     }
    ],
-   "ami_source_text_80": "For Washington D.C., 80% of Area Median Income for a family of four is approximately $92,800 based on the Washington-Arlington-Alexandria metropolitan area.",
-   "ami_source_text_150": "For Washington D.C., 150% of Area Median Income for a family of four is approximately $174,000 based on the Washington-Arlington-Alexandria metropolitan area.",
+   "ami_source_text_80": "For Washington D.C., 80% of Area Median Income for a family of four is approximately $106,800 based on the Washington-Arlington-Alexandria metropolitan area.",
+   "ami_source_text_150": "For Washington D.C., 150% of Area Median Income for a family of four is approximately $249,150 based on the Washington-Arlington-Alexandria metropolitan area.",
    "state_programs": [
     {
      "name": "DC Sustainable Energy Utility (DCSEU) Residential Programs",
@@ -1758,11 +1758,11 @@
    "ami_examples_family4": [
     {
      "area": "New Castle County (Wilmington metro)",
-     "ami80_family4": 68650
+     "ami80_family4": 98150
     }
    ],
-   "ami_source_text_80": "For Delaware, 80% of Area Median Income varies by county. In New Castle County (Wilmington metro), 80% AMI for a family of four is approximately $68,650.",
-   "ami_source_text_150": "For Delaware, 150% of Area Median Income in New Castle County for a family of four is approximately $128,700.",
+   "ami_source_text_80": "For Delaware, 80% of Area Median Income varies by county. In New Castle County (Wilmington metro), 80% AMI for a family of four is approximately $98,150.",
+   "ami_source_text_150": "For Delaware, 150% of Area Median Income in New Castle County for a family of four is approximately $184,050.",
    "state_programs": [
     {
      "name": "Energize Delaware - Green Energy Program Rebates",
@@ -1858,15 +1858,15 @@
    "ami_examples_family4": [
     {
      "area": "Miami-Dade County",
-     "ami80_family4": 58600
+     "ami80_family4": 109000
     },
     {
      "area": "Orange County (Orlando)",
-     "ami80_family4": 57500
+     "ami80_family4": 91900
     }
    ],
-   "ami_source_text_80": "For Florida, 80% of Area Median Income varies significantly by county. In Miami-Dade County, 80% AMI for a family of four is approximately $58,600. In Orange County (Orlando), it is approximately $57,500.",
-   "ami_source_text_150": "For Florida, 150% of Area Median Income in Miami-Dade County for a family of four is approximately $109,900. In Orange County (Orlando), it is approximately $107,800.",
+   "ami_source_text_80": "For Florida, 80% of Area Median Income varies significantly by county. In Miami-Dade County, 80% AMI for a family of four is approximately $109,000. In Orange County (Orlando), it is approximately $91,900.",
+   "ami_source_text_150": "For Florida, 150% of Area Median Income in Miami-Dade County for a family of four is approximately $134,700. In Orange County (Orlando), it is approximately $146,400.",
    "state_programs": [
     {
      "name": "Residential Property Tax Exemption for Renewable Energy",
@@ -1984,11 +1984,11 @@
    "ami_examples_family4": [
     {
      "area": "Fulton County (Atlanta)",
-     "ami80_family4": 62250
+     "ami80_family4": 94250
     }
    ],
-   "ami_source_text_80": "For Georgia, 80% of Area Median Income varies by county. In Fulton County (Atlanta), 80% AMI for a family of four is approximately $62,250.",
-   "ami_source_text_150": "For Georgia, 150% of Area Median Income in Fulton County (Atlanta) for a family of four is approximately $116,700.",
+   "ami_source_text_80": "For Georgia, 80% of Area Median Income varies by county. In Fulton County (Atlanta), 80% AMI for a family of four is approximately $94,250.",
+   "ami_source_text_150": "For Georgia, 150% of Area Median Income in Fulton County (Atlanta) for a family of four is approximately $176,700.",
    "state_programs": [
     {
      "name": "Georgia Sales Tax Exemption for Solar Energy Equipment",
@@ -2087,11 +2087,11 @@
    "ami_examples_family4": [
     {
      "area": "Honolulu County",
-     "ami80_family4": 86400
+     "ami80_family4": 123200
     }
    ],
-   "ami_source_text_80": "For a family of four in Honolulu County, 80% AMI is approximately $86,400. Outer islands have lower thresholds. Low-income households qualify for up to 100% of project costs covered under HOMES.",
-   "ami_source_text_150": "For a family of four in Honolulu County, 150% AMI is approximately $162,000. Moderate-income households qualify for up to 50% of project costs under HOMES.",
+   "ami_source_text_80": "For a family of four in Honolulu County, 80% AMI is approximately $123,200. Outer islands have lower thresholds. Low-income households qualify for up to 100% of project costs covered under HOMES.",
+   "ami_source_text_150": "For a family of four in Honolulu County, 150% AMI is approximately $200,100. Moderate-income households qualify for up to 50% of project costs under HOMES.",
    "state_programs": [
     {
      "name": "Hawaii Energy Efficiency Rebate Program",
@@ -2173,11 +2173,11 @@
    "ami_examples_family4": [
     {
      "area": "Des Moines",
-     "ami80_family4": 62400
+     "ami80_family4": 93100
     }
    ],
-   "ami_source_text_80": "For a family of four in Des Moines, 80% AMI is approximately $62,400. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
-   "ami_source_text_150": "For a family of four in Des Moines, 150% AMI is approximately $117,000. Moderate-income households will qualify for partial rebates under HOMES when the program launches.",
+   "ami_source_text_80": "For a family of four in Des Moines, 80% AMI is approximately $93,100. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
+   "ami_source_text_150": "For a family of four in Des Moines, 150% AMI is approximately $174,600. Moderate-income households will qualify for partial rebates under HOMES when the program launches.",
    "state_programs": [
     {
      "name": "Iowa Weatherization Assistance Program",
@@ -2252,11 +2252,11 @@
    "ami_examples_family4": [
     {
      "area": "Boise",
-     "ami80_family4": 58250
+     "ami80_family4": 88550
     }
    ],
-   "ami_source_text_80": "For a family of four in Boise, 80% AMI is approximately $58,250. Low-income households will qualify for the highest rebate levels under HOMES when launched.",
-   "ami_source_text_150": "For a family of four in Boise, 150% AMI is approximately $109,200. Moderate-income households will qualify for partial rebates under HOMES when launched.",
+   "ami_source_text_80": "For a family of four in Boise, 80% AMI is approximately $88,550. Low-income households will qualify for the highest rebate levels under HOMES when launched.",
+   "ami_source_text_150": "For a family of four in Boise, 150% AMI is approximately $166,050. Moderate-income households will qualify for partial rebates under HOMES when launched.",
    "state_programs": [
     {
      "name": "Idaho Weatherization Assistance Program",
@@ -2325,11 +2325,11 @@
    "ami_examples_family4": [
     {
      "area": "the Chicago metro area",
-     "ami80_family4": 72800
+     "ami80_family4": 97200
     }
    ],
-   "ami_source_text_80": "For a family of four in the Chicago metro area, 80% AMI is approximately $72,800. Downstate areas have lower thresholds. Low-income households qualify for up to 100% of project costs under HOMES.",
-   "ami_source_text_150": "For a family of four in the Chicago metro area, 150% AMI is approximately $136,500. Moderate-income households qualify for rebates covering up to 50% of project costs under HOMES.",
+   "ami_source_text_80": "For a family of four in the Chicago metro area, 80% AMI is approximately $97,200. Downstate areas have lower thresholds. Low-income households qualify for up to 100% of project costs under HOMES.",
+   "ami_source_text_150": "For a family of four in the Chicago metro area, 150% AMI is approximately $182,250. Moderate-income households qualify for rebates covering up to 50% of project costs under HOMES.",
    "state_programs": [
     {
      "name": "Illinois Home Weatherization Assistance Program",
@@ -2411,11 +2411,11 @@
    "ami_examples_family4": [
     {
      "area": "Indianapolis",
-     "ami80_family4": 60100
+     "ami80_family4": 88250
     }
    ],
-   "ami_source_text_80": "For a family of four in Indianapolis, 80% AMI is approximately $60,100. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
-   "ami_source_text_150": "For a family of four in Indianapolis, 150% AMI is approximately $112,700. Moderate-income households will qualify for partial rebates under HOMES when the program launches.",
+   "ami_source_text_80": "For a family of four in Indianapolis, 80% AMI is approximately $88,250. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
+   "ami_source_text_150": "For a family of four in Indianapolis, 150% AMI is approximately $165,450. Moderate-income households will qualify for partial rebates under HOMES when the program launches.",
    "state_programs": [
     {
      "name": "Indiana Weatherization Assistance Program",
@@ -2491,11 +2491,11 @@
    "ami_examples_family4": [
     {
      "area": "the Kansas City metro area (Kansas side)",
-     "ami80_family4": 62000
+     "ami80_family4": 90700
     }
    ],
-   "ami_source_text_80": "For a family of four in the Kansas City metro area (Kansas side), 80% AMI is approximately $62,000. Low-income households will qualify for the highest rebate levels under HOMES when launched.",
-   "ami_source_text_150": "For a family of four in the Kansas City metro area (Kansas side), 150% AMI is approximately $116,250. Moderate-income households will qualify for partial rebates under HOMES when launched.",
+   "ami_source_text_80": "For a family of four in the Kansas City metro area (Kansas side), 80% AMI is approximately $90,700. Low-income households will qualify for the highest rebate levels under HOMES when launched.",
+   "ami_source_text_150": "For a family of four in the Kansas City metro area (Kansas side), 150% AMI is approximately $170,100. Moderate-income households will qualify for partial rebates under HOMES when launched.",
    "state_programs": [
     {
      "name": "Kansas Weatherization Assistance Program",
@@ -2564,11 +2564,11 @@
    "ami_examples_family4": [
     {
      "area": "Louisville",
-     "ami80_family4": 58800
+     "ami80_family4": 79200
     }
    ],
-   "ami_source_text_80": "For a family of four in Louisville, 80% AMI is approximately $58,800. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
-   "ami_source_text_150": "For a family of four in Louisville, 150% AMI is approximately $110,250. Moderate-income households will qualify for partial rebates under HOMES when the program launches.",
+   "ami_source_text_80": "For a family of four in Louisville, 80% AMI is approximately $79,200. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
+   "ami_source_text_150": "For a family of four in Louisville, 150% AMI is approximately $148,500. Moderate-income households will qualify for partial rebates under HOMES when the program launches.",
    "state_programs": [
     {
      "name": "Kentucky Weatherization Assistance Program",
@@ -2644,11 +2644,11 @@
    "ami_examples_family4": [
     {
      "area": "New Orleans",
-     "ami80_family4": 55900
+     "ami80_family4": 70900
     }
    ],
-   "ami_source_text_80": "For a family of four in New Orleans, 80% AMI is approximately $55,900. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
-   "ami_source_text_150": "For a family of four in New Orleans, 150% AMI is approximately $104,850. Moderate-income households will qualify for partial rebates under HOMES when the program launches.",
+   "ami_source_text_80": "For a family of four in New Orleans, 80% AMI is approximately $70,900. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
+   "ami_source_text_150": "For a family of four in New Orleans, 150% AMI is approximately $132,900. Moderate-income households will qualify for partial rebates under HOMES when the program launches.",
    "state_programs": [
     {
      "name": "Louisiana Weatherization Assistance Program",
@@ -2724,11 +2724,11 @@
    "ami_examples_family4": [
     {
      "area": "Boston",
-     "ami80_family4": 90650
+     "ami80_family4": 137100
     }
    ],
-   "ami_source_text_80": "For a family of four in Boston, 80% AMI is approximately $90,650. Low-income households qualify for up to 100% of project costs under HOMES and receive no-cost services through Mass Save income-eligible programs.",
-   "ami_source_text_150": "For a family of four in Boston, 150% AMI is approximately $169,950. Moderate-income households qualify for rebates covering up to 50% of project costs under HOMES, with enhanced Mass Save incentives.",
+   "ami_source_text_80": "For a family of four in Boston, 80% AMI is approximately $137,100. Low-income households qualify for up to 100% of project costs under HOMES and receive no-cost services through Mass Save income-eligible programs.",
+   "ami_source_text_150": "For a family of four in Boston, 150% AMI is approximately $246,900. Moderate-income households qualify for rebates covering up to 50% of project costs under HOMES, with enhanced Mass Save incentives.",
    "state_programs": [
     {
      "name": "Mass Save Residential Rebates and Incentives",
@@ -2823,15 +2823,15 @@
    "ami_examples_family4": [
     {
      "area": "the Baltimore metro area",
-     "ami80_family4": 78300
+     "ami80_family4": 106800
     },
     {
      "area": "the DC suburbs (Montgomery/Prince George's)",
-     "ami80_family4": 99250
+     "ami80_family4": 106800
     }
    ],
-   "ami_source_text_80": "For a family of four in the Baltimore metro area, 80% AMI is approximately $78,300. In the DC suburbs (Montgomery/Prince George's), 80% AMI is approximately $99,250. Low-income households qualify for up to 100% of project costs under HOMES.",
-   "ami_source_text_150": "For a family of four in the Baltimore metro area, 150% AMI is approximately $146,800. In the DC suburbs, 150% AMI is approximately $186,100. Moderate-income households qualify for rebates covering up to 50% of project costs.",
+   "ami_source_text_80": "For a family of four in the Baltimore metro area, 80% AMI is approximately $106,800. In the DC suburbs (Montgomery/Prince George's), 80% AMI is approximately $106,800. Low-income households qualify for up to 100% of project costs under HOMES.",
+   "ami_source_text_150": "For a family of four in the Baltimore metro area, 150% AMI is approximately $201,000. In the DC suburbs, 150% AMI is approximately $249,150. Moderate-income households qualify for rebates covering up to 50% of project costs.",
    "state_programs": [
     {
      "name": "EmPOWER Maryland Residential Programs",
@@ -2920,11 +2920,11 @@
    "ami_examples_family4": [
     {
      "area": "Portland",
-     "ami80_family4": 65650
+     "ami80_family4": 106800
     }
    ],
-   "ami_source_text_80": "For a family of four in Portland, 80% AMI is approximately $65,650. Low-income households qualify for up to 100% of project costs under HOMES, with enhanced rebates through Efficiency Maine.",
-   "ami_source_text_150": "For a family of four in Portland, 150% AMI is approximately $123,100. Moderate-income households qualify for rebates covering up to 50% of project costs under HOMES.",
+   "ami_source_text_80": "For a family of four in Portland, 80% AMI is approximately $106,800. Low-income households qualify for up to 100% of project costs under HOMES, with enhanced rebates through Efficiency Maine.",
+   "ami_source_text_150": "For a family of four in Portland, 150% AMI is approximately $208,650. Moderate-income households qualify for rebates covering up to 50% of project costs under HOMES.",
    "state_programs": [
     {
      "name": "Efficiency Maine Heat Pump Program",
@@ -3008,11 +3008,11 @@
    "ami_examples_family4": [
     {
      "area": "Detroit",
-     "ami80_family4": 58000
+     "ami80_family4": 83850
     }
    ],
-   "ami_source_text_80": "For a family of four in Detroit, 80% AMI is approximately $58,000. Low-income households qualify for up to 100% of project costs under HOMES.",
-   "ami_source_text_150": "For a family of four in Detroit, 150% AMI is approximately $108,750. Moderate-income households qualify for rebates covering up to 50% of project costs under HOMES.",
+   "ami_source_text_80": "For a family of four in Detroit, 80% AMI is approximately $83,850. Low-income households qualify for up to 100% of project costs under HOMES.",
+   "ami_source_text_150": "For a family of four in Detroit, 150% AMI is approximately $157,200. Moderate-income households qualify for rebates covering up to 50% of project costs under HOMES.",
    "state_programs": [
     {
      "name": "Michigan Saves Home Energy Loan Program",
@@ -3100,18 +3100,18 @@
    "ami_examples_family4": [
     {
      "area": "the Minneapolis-St. Paul metro area",
-     "ami80_family4": 80200
+     "ami80_family4": 105200
     }
    ],
-   "ami_source_text_80": "For a family of four in the Minneapolis-St. Paul metro area, 80% AMI is approximately $80,200. Low-income households qualify for up to 100% of project costs under HOMES and for enhanced utility CIP programs.",
-   "ami_source_text_150": "For a family of four in the Minneapolis-St. Paul metro area, 150% AMI is approximately $150,375. Moderate-income households qualify for rebates covering up to 50% of project costs under HOMES.",
+   "ami_source_text_80": "For a family of four in the Minneapolis-St. Paul metro area, 80% AMI is approximately $105,200. Low-income households qualify for up to 100% of project costs under HOMES and for enhanced utility CIP programs.",
+   "ami_source_text_150": "For a family of four in the Minneapolis-St. Paul metro area, 150% AMI is approximately $197,250. Moderate-income households qualify for rebates covering up to 50% of project costs under HOMES.",
    "state_programs": [
     {
      "name": "Minnesota Conservation Improvement Programs (CIP)",
      "administrator": "All Minnesota utilities under Department of Commerce oversight",
      "amount": "Varies by utility: $50-$3,000+ depending on measure",
      "eligible_items": "Insulation, air sealing, HVAC systems, heat pumps, smart thermostats, ENERGY STAR appliances, LED lighting, water heaters",
-     "url": "https://mn.gov/commerce/energy/energy-efficiency/"
+     "url": "https://mn.gov/commerce/energy/"
     },
     {
      "name": "Minnesota Weatherization Assistance Program",
@@ -3199,15 +3199,15 @@
    "ami_examples_family4": [
     {
      "area": "St. Louis",
-     "ami80_family4": 61600
+     "ami80_family4": 90800
     },
     {
      "area": "Kansas City",
-     "ami80_family4": 62000
+     "ami80_family4": 90700
     }
    ],
-   "ami_source_text_80": "For a family of four in St. Louis, 80% AMI is approximately $61,600. For Kansas City, 80% AMI is approximately $62,000. Low-income households will qualify for the highest rebate levels under HOMES when launched.",
-   "ami_source_text_150": "For a family of four in St. Louis, 150% AMI is approximately $115,500. For Kansas City, 150% AMI is approximately $116,250. Moderate-income households will qualify for partial rebates under HOMES when launched.",
+   "ami_source_text_80": "For a family of four in St. Louis, 80% AMI is approximately $90,800. For Kansas City, 80% AMI is approximately $90,700. Low-income households will qualify for the highest rebate levels under HOMES when launched.",
+   "ami_source_text_150": "For a family of four in St. Louis, 150% AMI is approximately $170,250. For Kansas City, 150% AMI is approximately $170,100. Moderate-income households will qualify for partial rebates under HOMES when launched.",
    "state_programs": [
     {
      "name": "Missouri Weatherization Assistance Program",
@@ -3288,11 +3288,11 @@
    "ami_examples_family4": [
     {
      "area": "Jackson",
-     "ami80_family4": 49900
+     "ami80_family4": 73100
     }
    ],
-   "ami_source_text_80": "For a family of four in Jackson, 80% AMI is approximately $49,900. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
-   "ami_source_text_150": "For a family of four in Jackson, 150% AMI is approximately $93,600. Moderate-income households will qualify for partial rebates under HOMES when the program launches.",
+   "ami_source_text_80": "For a family of four in Jackson, 80% AMI is approximately $73,100. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
+   "ami_source_text_150": "For a family of four in Jackson, 150% AMI is approximately $137,100. Moderate-income households will qualify for partial rebates under HOMES when the program launches.",
    "state_programs": [
     {
      "name": "Mississippi Weatherization Assistance Program",
@@ -3361,11 +3361,11 @@
    "ami_examples_family4": [
     {
      "area": "Billings",
-     "ami80_family4": 56950
+     "ami80_family4": 85450
     }
    ],
-   "ami_source_text_80": "For a family of four in Billings, 80% AMI is approximately $56,950. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
-   "ami_source_text_150": "For a family of four in Billings, 150% AMI is approximately $106,800. Moderate-income households will qualify for partial rebates under HOMES when the program launches.",
+   "ami_source_text_80": "For a family of four in Billings, 80% AMI is approximately $85,450. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
+   "ami_source_text_150": "For a family of four in Billings, 150% AMI is approximately $169,500. Moderate-income households will qualify for partial rebates under HOMES when the program launches.",
    "state_programs": [
     {
      "name": "Montana Weatherization Assistance Program",
@@ -3445,15 +3445,15 @@
    "ami_examples_family4": [
     {
      "area": "Mecklenburg County (Charlotte)",
-     "ami80_family4": 64650
+     "ami80_family4": 93900
     },
     {
      "area": "Wake County (Raleigh)",
-     "ami80_family4": 68400
+     "ami80_family4": 105850
     }
    ],
-   "ami_source_text_80": "For North Carolina, 80% of Area Median Income varies by county. In Mecklenburg County (Charlotte), 80% AMI for a family of four is approximately $64,650. In Wake County (Raleigh), it is approximately $68,400.",
-   "ami_source_text_150": "For North Carolina, 150% of Area Median Income varies by county. In Mecklenburg County (Charlotte), 150% AMI for a family of four is approximately $121,200. In Wake County (Raleigh), it is approximately $128,250.",
+   "ami_source_text_80": "For North Carolina, 80% of Area Median Income varies by county. In Mecklenburg County (Charlotte), 80% AMI for a family of four is approximately $93,900. In Wake County (Raleigh), it is approximately $105,850.",
+   "ami_source_text_150": "For North Carolina, 150% of Area Median Income varies by county. In Mecklenburg County (Charlotte), 150% AMI for a family of four is approximately $176,100. In Wake County (Raleigh), it is approximately $198,450.",
    "state_programs": [
     {
      "name": "Weatherization Assistance Program",
@@ -3522,15 +3522,15 @@
    "ami_examples_family4": [
     {
      "area": "Cass County (Fargo)",
-     "ami80_family4": 68100
+     "ami80_family4": 92150
     },
     {
      "area": "Burleigh County (Bismarck)",
-     "ami80_family4": 65700
+     "ami80_family4": 90400
     }
    ],
-   "ami_source_text_80": "For North Dakota, 80% of Area Median Income varies by county. In Cass County (Fargo), 80% AMI for a family of four is approximately $68,100. In Burleigh County (Bismarck), it is approximately $65,700.",
-   "ami_source_text_150": "For North Dakota, 150% of Area Median Income varies by county. In Cass County (Fargo), 150% AMI for a family of four is approximately $127,700. In Burleigh County (Bismarck), it is approximately $123,200.",
+   "ami_source_text_80": "For North Dakota, 80% of Area Median Income varies by county. In Cass County (Fargo), 80% AMI for a family of four is approximately $92,150. In Burleigh County (Bismarck), it is approximately $90,400.",
+   "ami_source_text_150": "For North Dakota, 150% of Area Median Income varies by county. In Cass County (Fargo), 150% AMI for a family of four is approximately $172,800. In Burleigh County (Bismarck), it is approximately $169,500.",
    "state_programs": [
     {
      "name": "Weatherization Assistance Program",
@@ -3599,11 +3599,11 @@
    "ami_examples_family4": [
     {
      "area": "Douglas County (Omaha)",
-     "ami80_family4": 66250
+     "ami80_family4": 91200
     }
    ],
-   "ami_source_text_80": "For Nebraska, 80% of Area Median Income varies by county. In Douglas County (Omaha), 80% AMI for a family of four is approximately $66,250. Rural counties may be lower.",
-   "ami_source_text_150": "For Nebraska, 150% of Area Median Income varies by county. In Douglas County (Omaha), 150% AMI for a family of four is approximately $124,200.",
+   "ami_source_text_80": "For Nebraska, 80% of Area Median Income varies by county. In Douglas County (Omaha), 80% AMI for a family of four is approximately $91,200. Rural counties may be lower.",
+   "ami_source_text_150": "For Nebraska, 150% of Area Median Income varies by county. In Douglas County (Omaha), 150% AMI for a family of four is approximately $171,000.",
    "state_programs": [
     {
      "name": "Nebraska Dollar and Energy Saving Loans",
@@ -3685,11 +3685,11 @@
    "ami_examples_family4": [
     {
      "area": "Hillsborough County (Manchester/Nashua)",
-     "ami80_family4": 78550
+     "ami80_family4": 100500
     }
    ],
-   "ami_source_text_80": "For New Hampshire, 80% of Area Median Income varies by county. In Hillsborough County (Manchester/Nashua), 80% AMI for a family of four is approximately $78,550. Rural counties may be lower.",
-   "ami_source_text_150": "For New Hampshire, 150% of Area Median Income varies by county. In Hillsborough County (Manchester/Nashua), 150% AMI for a family of four is approximately $147,300.",
+   "ami_source_text_80": "For New Hampshire, 80% of Area Median Income varies by county. In Hillsborough County (Manchester/Nashua), 80% AMI for a family of four is approximately $100,500. Rural counties may be lower.",
+   "ami_source_text_150": "For New Hampshire, 150% of Area Median Income varies by county. In Hillsborough County (Manchester/Nashua), 150% AMI for a family of four is approximately $188,400.",
    "state_programs": [
     {
      "name": "NHSaves Residential Rebate Programs",
@@ -3771,15 +3771,15 @@
    "ami_examples_family4": [
     {
      "area": "Essex County (Newark)",
-     "ami80_family4": 79900
+     "ami80_family4": 106800
     },
     {
      "area": "Bergen County",
-     "ami80_family4": 88650
+     "ami80_family4": 108400
     }
    ],
-   "ami_source_text_80": "For New Jersey, 80% of Area Median Income varies by county. In Essex County (Newark), 80% AMI for a family of four is approximately $79,900. In Bergen County, it is approximately $88,650.",
-   "ami_source_text_150": "For New Jersey, 150% of Area Median Income varies by county. In Essex County (Newark), 150% AMI for a family of four is approximately $149,800. In Bergen County, it is approximately $166,200.",
+   "ami_source_text_80": "For New Jersey, 80% of Area Median Income varies by county. In Essex County (Newark), 80% AMI for a family of four is approximately $106,800. In Bergen County, it is approximately $108,400.",
+   "ami_source_text_150": "For New Jersey, 150% of Area Median Income varies by county. In Essex County (Newark), 150% AMI for a family of four is approximately $207,600. In Bergen County, it is approximately $208,650.",
    "state_programs": [
     {
      "name": "NJ Clean Energy Program - Residential New Construction and HVAC",
@@ -3862,11 +3862,11 @@
    "ami_examples_family4": [
     {
      "area": "Bernalillo County (Albuquerque)",
-     "ami80_family4": 55950
+     "ami80_family4": 80300
     }
    ],
-   "ami_source_text_80": "For New Mexico, 80% of Area Median Income varies by county. In Bernalillo County (Albuquerque), 80% AMI for a family of four is approximately $55,950. Rural counties may be lower.",
-   "ami_source_text_150": "For New Mexico, 150% of Area Median Income varies by county. In Bernalillo County (Albuquerque), 150% AMI for a family of four is approximately $104,900.",
+   "ami_source_text_80": "For New Mexico, 80% of Area Median Income varies by county. In Bernalillo County (Albuquerque), 80% AMI for a family of four is approximately $80,300. Rural counties may be lower.",
+   "ami_source_text_150": "For New Mexico, 150% of Area Median Income varies by county. In Bernalillo County (Albuquerque), 150% AMI for a family of four is approximately $150,600.",
    "state_programs": [
     {
      "name": "Weatherization Assistance Program",
@@ -3935,15 +3935,15 @@
    "ami_examples_family4": [
     {
      "area": "Clark County (Las Vegas)",
-     "ami80_family4": 60100
+     "ami80_family4": 84400
     },
     {
      "area": "Washoe County (Reno)",
-     "ami80_family4": 65500
+     "ami80_family4": 93450
     }
    ],
-   "ami_source_text_80": "For Nevada, 80% of Area Median Income varies by county. In Clark County (Las Vegas), 80% AMI for a family of four is approximately $60,100. In Washoe County (Reno), it is approximately $65,500.",
-   "ami_source_text_150": "For Nevada, 150% of Area Median Income varies by county. In Clark County (Las Vegas), 150% AMI for a family of four is approximately $112,700. In Washoe County (Reno), it is approximately $122,800.",
+   "ami_source_text_80": "For Nevada, 80% of Area Median Income varies by county. In Clark County (Las Vegas), 80% AMI for a family of four is approximately $84,400. In Washoe County (Reno), it is approximately $93,450.",
+   "ami_source_text_150": "For Nevada, 150% of Area Median Income varies by county. In Clark County (Las Vegas), 150% AMI for a family of four is approximately $147,300. In Washoe County (Reno), it is approximately $175,200.",
    "state_programs": [
     {
      "name": "Home Energy Retrofit Opportunities for Seniors (HEROS)",
@@ -4014,15 +4014,15 @@
    "ami_examples_family4": [
     {
      "area": "New York City (all five boroughs)",
-     "ami80_family4": 90850
+     "ami80_family4": 135700
     },
     {
      "area": "Monroe County (Rochester)",
-     "ami80_family4": 63900
+     "ami80_family4": 85600
     }
    ],
-   "ami_source_text_80": "For New York, 80% of Area Median Income varies significantly by county. In New York City (all five boroughs), 80% AMI for a family of four is approximately $90,850. Upstate in Monroe County (Rochester), it is approximately $63,900.",
-   "ami_source_text_150": "For New York, 150% of Area Median Income varies significantly by county. In New York City, 150% AMI for a family of four is approximately $170,350. In Monroe County (Rochester), it is approximately $119,800.",
+   "ami_source_text_80": "For New York, 80% of Area Median Income varies significantly by county. In New York City (all five boroughs), 80% AMI for a family of four is approximately $135,700. Upstate in Monroe County (Rochester), it is approximately $85,600.",
+   "ami_source_text_150": "For New York, 150% of Area Median Income varies significantly by county. In New York City, 150% AMI for a family of four is approximately $156,450. In Monroe County (Rochester), it is approximately $160,500.",
    "state_programs": [
     {
      "name": "NYSERDA EmPower+ Program",
@@ -4111,15 +4111,15 @@
    "ami_examples_family4": [
     {
      "area": "Franklin County (Columbus)",
-     "ami80_family4": 65200
+     "ami80_family4": 89200
     },
     {
      "area": "Cuyahoga County (Cleveland)",
-     "ami80_family4": 59700
+     "ami80_family4": 84000
     }
    ],
-   "ami_source_text_80": "For Ohio, 80% of Area Median Income varies by county. In Franklin County (Columbus), 80% AMI for a family of four is approximately $65,200. In Cuyahoga County (Cleveland), it is approximately $59,700.",
-   "ami_source_text_150": "For Ohio, 150% of Area Median Income varies by county. In Franklin County (Columbus), 150% AMI for a family of four is approximately $122,250. In Cuyahoga County (Cleveland), it is approximately $111,900.",
+   "ami_source_text_80": "For Ohio, 80% of Area Median Income varies by county. In Franklin County (Columbus), 80% AMI for a family of four is approximately $89,200. In Cuyahoga County (Cleveland), it is approximately $84,000.",
+   "ami_source_text_150": "For Ohio, 150% of Area Median Income varies by county. In Franklin County (Columbus), 150% AMI for a family of four is approximately $167,250. In Cuyahoga County (Cleveland), it is approximately $157,500.",
    "state_programs": [
     {
      "name": "Home Weatherization Assistance Program (HWAP)",
@@ -4195,15 +4195,15 @@
    "ami_examples_family4": [
     {
      "area": "Oklahoma County (Oklahoma City)",
-     "ami80_family4": 58150
+     "ami80_family4": 77850
     },
     {
      "area": "Tulsa County",
-     "ami80_family4": 57900
+     "ami80_family4": 76000
     }
    ],
-   "ami_source_text_80": "For Oklahoma, 80% of Area Median Income varies by county. In Oklahoma County (Oklahoma City), 80% AMI for a family of four is approximately $58,150. In Tulsa County, it is approximately $57,900.",
-   "ami_source_text_150": "For Oklahoma, 150% of Area Median Income varies by county. In Oklahoma County (Oklahoma City), 150% AMI for a family of four is approximately $109,050. In Tulsa County, it is approximately $108,600.",
+   "ami_source_text_80": "For Oklahoma, 80% of Area Median Income varies by county. In Oklahoma County (Oklahoma City), 80% AMI for a family of four is approximately $77,850. In Tulsa County, it is approximately $76,000.",
+   "ami_source_text_150": "For Oklahoma, 150% of Area Median Income varies by county. In Oklahoma County (Oklahoma City), 150% AMI for a family of four is approximately $145,950. In Tulsa County, it is approximately $142,500.",
    "state_programs": [
     {
      "name": "Weatherization Assistance Program",
@@ -4272,15 +4272,15 @@
    "ami_examples_family4": [
     {
      "area": "Multnomah County (Portland)",
-     "ami80_family4": 71600
+     "ami80_family4": 102650
     },
     {
      "area": "Lane County (Eugene)",
-     "ami80_family4": 58150
+     "ami80_family4": 78700
     }
    ],
-   "ami_source_text_80": "For Oregon, 80% of Area Median Income varies by county. In Multnomah County (Portland), 80% AMI for a family of four is approximately $71,600. In Lane County (Eugene), it is approximately $58,150.",
-   "ami_source_text_150": "For Oregon, 150% of Area Median Income varies by county. In Multnomah County (Portland), 150% AMI for a family of four is approximately $134,250. In Lane County (Eugene), it is approximately $109,050.",
+   "ami_source_text_80": "For Oregon, 80% of Area Median Income varies by county. In Multnomah County (Portland), 80% AMI for a family of four is approximately $102,650. In Lane County (Eugene), it is approximately $78,700.",
+   "ami_source_text_150": "For Oregon, 150% of Area Median Income varies by county. In Multnomah County (Portland), 150% AMI for a family of four is approximately $192,450. In Lane County (Eugene), it is approximately $145,350.",
    "state_programs": [
     {
      "name": "Energy Trust of Oregon Residential Programs",
@@ -4363,15 +4363,15 @@
    "ami_examples_family4": [
     {
      "area": "Philadelphia County",
-     "ami80_family4": 65400
+     "ami80_family4": 98150
     },
     {
      "area": "Allegheny County (Pittsburgh)",
-     "ami80_family4": 64150
+     "ami80_family4": 88300
     }
    ],
-   "ami_source_text_80": "For Pennsylvania, 80% of Area Median Income varies by county. In Philadelphia County, 80% AMI for a family of four is approximately $65,400. In Allegheny County (Pittsburgh), it is approximately $64,150.",
-   "ami_source_text_150": "For Pennsylvania, 150% of Area Median Income varies by county. In Philadelphia County, 150% AMI for a family of four is approximately $122,650. In Allegheny County (Pittsburgh), it is approximately $120,300.",
+   "ami_source_text_80": "For Pennsylvania, 80% of Area Median Income varies by county. In Philadelphia County, 80% AMI for a family of four is approximately $98,150. In Allegheny County (Pittsburgh), it is approximately $88,300.",
+   "ami_source_text_150": "For Pennsylvania, 150% of Area Median Income varies by county. In Philadelphia County, 150% AMI for a family of four is approximately $184,050. In Allegheny County (Pittsburgh), it is approximately $165,600.",
    "state_programs": [
     {
      "name": "Pennsylvania Whole Home Rebate Program (HOMES)",
@@ -4447,11 +4447,11 @@
    "ami_examples_family4": [
     {
      "area": "Providence-Warwick metro area",
-     "ami80_family4": 72650
+     "ami80_family4": 89700
     }
    ],
-   "ami_source_text_80": "For Rhode Island, 80% of Area Median Income is based on the Providence-Warwick metropolitan area. 80% AMI for a family of four is approximately $72,650.",
-   "ami_source_text_150": "For Rhode Island, 150% of Area Median Income for a family of four is approximately $136,200 based on the Providence-Warwick metropolitan area.",
+   "ami_source_text_80": "For Rhode Island, 80% of Area Median Income is based on the Providence-Warwick metropolitan area. 80% AMI for a family of four is approximately $89,700.",
+   "ami_source_text_150": "For Rhode Island, 150% of Area Median Income for a family of four is approximately $168,150 based on the Providence-Warwick metropolitan area.",
    "state_programs": [
     {
      "name": "RI Energy (formerly National Grid) Residential Energy Efficiency Programs",
@@ -4529,15 +4529,15 @@
    "ami_examples_family4": [
     {
      "area": "Richland County (Columbia)",
-     "ami80_family4": 59500
+     "ami80_family4": 73900
     },
     {
      "area": "Charleston County",
-     "ami80_family4": 64750
+     "ami80_family4": 94000
     }
    ],
-   "ami_source_text_80": "For South Carolina, 80% of Area Median Income varies by county. In Richland County (Columbia), 80% AMI for a family of four is approximately $59,500. In Charleston County, it is approximately $64,750.",
-   "ami_source_text_150": "For South Carolina, 150% of Area Median Income varies by county. In Richland County (Columbia), 150% AMI for a family of four is approximately $111,600. In Charleston County, it is approximately $121,400.",
+   "ami_source_text_80": "For South Carolina, 80% of Area Median Income varies by county. In Richland County (Columbia), 80% AMI for a family of four is approximately $73,900. In Charleston County, it is approximately $94,000.",
+   "ami_source_text_150": "For South Carolina, 150% of Area Median Income varies by county. In Richland County (Columbia), 150% AMI for a family of four is approximately $138,600. In Charleston County, it is approximately $176,250.",
    "state_programs": [
     {
      "name": "Weatherization Assistance Program",
@@ -4606,15 +4606,15 @@
    "ami_examples_family4": [
     {
      "area": "Minnehaha County (Sioux Falls)",
-     "ami80_family4": 66300
+     "ami80_family4": 94950
     },
     {
      "area": "Pennington County (Rapid City)",
-     "ami80_family4": 59050
+     "ami80_family4": 81050
     }
    ],
-   "ami_source_text_80": "For South Dakota, 80% of Area Median Income varies by county. In Minnehaha County (Sioux Falls), 80% AMI for a family of four is approximately $66,300. In Pennington County (Rapid City), it is approximately $59,050.",
-   "ami_source_text_150": "For South Dakota, 150% of Area Median Income varies by county. In Minnehaha County (Sioux Falls), 150% AMI for a family of four is approximately $124,350. In Pennington County (Rapid City), it is approximately $110,700.",
+   "ami_source_text_80": "For South Dakota, 80% of Area Median Income varies by county. In Minnehaha County (Sioux Falls), 80% AMI for a family of four is approximately $94,950. In Pennington County (Rapid City), it is approximately $81,050.",
+   "ami_source_text_150": "For South Dakota, 150% of Area Median Income varies by county. In Minnehaha County (Sioux Falls), 150% AMI for a family of four is approximately $178,050. In Pennington County (Rapid City), it is approximately $151,950.",
    "state_programs": [
     {
      "name": "Weatherization Assistance Program",
@@ -4683,15 +4683,15 @@
    "ami_examples_family4": [
     {
      "area": "Davidson County (Nashville)",
-     "ami80_family4": 64750
+     "ami80_family4": 92900
     },
     {
      "area": "Shelby County (Memphis)",
-     "ami80_family4": 56200
+     "ami80_family4": 74150
     }
    ],
-   "ami_source_text_80": "For Tennessee, 80% of Area Median Income varies by county. In Davidson County (Nashville), 80% AMI for a family of four is approximately $64,750. In Shelby County (Memphis), it is approximately $56,200.",
-   "ami_source_text_150": "For Tennessee, 150% of Area Median Income varies by county. In Davidson County (Nashville), 150% AMI for a family of four is approximately $121,400. In Shelby County (Memphis), it is approximately $105,350.",
+   "ami_source_text_80": "For Tennessee, 80% of Area Median Income varies by county. In Davidson County (Nashville), 80% AMI for a family of four is approximately $92,900. In Shelby County (Memphis), it is approximately $74,150.",
+   "ami_source_text_150": "For Tennessee, 150% of Area Median Income varies by county. In Davidson County (Nashville), 150% AMI for a family of four is approximately $174,150. In Shelby County (Memphis), it is approximately $139,050.",
    "state_programs": [
     {
      "name": "TVA EnergyRight Residential Services",
@@ -4767,19 +4767,19 @@
    "ami_examples_family4": [
     {
      "area": "Harris County (Houston)",
-     "ami80_family4": 66250
+     "ami80_family4": 83200
     },
     {
      "area": "Travis County (Austin)",
-     "ami80_family4": 72750
+     "ami80_family4": 106800
     },
     {
      "area": "Dallas County",
-     "ami80_family4": 67500
+     "ami80_family4": 96900
     }
    ],
-   "ami_source_text_80": "For Texas, 80% of Area Median Income varies significantly by county. In Harris County (Houston), 80% AMI for a family of four is approximately $66,250. In Travis County (Austin), it is approximately $72,750. In Dallas County, it is approximately $67,500.",
-   "ami_source_text_150": "For Texas, 150% of Area Median Income varies significantly by county. In Harris County (Houston), 150% AMI for a family of four is approximately $124,200. In Travis County (Austin), it is approximately $136,400. In Dallas County, it is approximately $126,550.",
+   "ami_source_text_80": "For Texas, 80% of Area Median Income varies significantly by county. In Harris County (Houston), 80% AMI for a family of four is approximately $83,200. In Travis County (Austin), it is approximately $106,800. In Dallas County, it is approximately $96,900.",
+   "ami_source_text_150": "For Texas, 150% of Area Median Income varies significantly by county. In Harris County (Houston), 150% AMI for a family of four is approximately $156,000. In Travis County (Austin), it is approximately $201,600. In Dallas County, it is approximately $181,650.",
    "state_programs": [
     {
      "name": "Weatherization Assistance Program",
@@ -4860,15 +4860,15 @@
    "ami_examples_family4": [
     {
      "area": "Salt Lake County",
-     "ami80_family4": 68100
+     "ami80_family4": 100900
     },
     {
      "area": "Utah County (Provo)",
-     "ami80_family4": 63300
+     "ami80_family4": 95350
     }
    ],
-   "ami_source_text_80": "For Utah, 80% of Area Median Income varies by county. In Salt Lake County, 80% AMI for a family of four is approximately $68,100. In Utah County (Provo), it is approximately $63,300.",
-   "ami_source_text_150": "For Utah, 150% of Area Median Income varies by county. In Salt Lake County, 150% AMI for a family of four is approximately $127,700. In Utah County (Provo), it is approximately $118,700.",
+   "ami_source_text_80": "For Utah, 80% of Area Median Income varies by county. In Salt Lake County, 80% AMI for a family of four is approximately $100,900. In Utah County (Provo), it is approximately $95,350.",
+   "ami_source_text_150": "For Utah, 150% of Area Median Income varies by county. In Salt Lake County, 150% AMI for a family of four is approximately $189,150. In Utah County (Provo), it is approximately $178,800.",
    "state_programs": [
     {
      "name": "Weatherization Assistance Program",
@@ -4943,15 +4943,15 @@
    "ami_examples_family4": [
     {
      "area": "Fairfax County (Northern Virginia)",
-     "ami80_family4": 92800
+     "ami80_family4": 106800
     },
     {
      "area": "Richmond City",
-     "ami80_family4": 64700
+     "ami80_family4": 90800
     }
    ],
-   "ami_source_text_80": "For Virginia, 80% of Area Median Income varies significantly by locality. In Fairfax County (Northern Virginia), 80% AMI for a family of four is approximately $92,800. In Richmond City, it is approximately $64,700.",
-   "ami_source_text_150": "For Virginia, 150% of Area Median Income varies significantly by locality. In Fairfax County (Northern Virginia), 150% AMI for a family of four is approximately $174,000. In Richmond City, it is approximately $121,300.",
+   "ami_source_text_80": "For Virginia, 80% of Area Median Income varies significantly by locality. In Fairfax County (Northern Virginia), 80% AMI for a family of four is approximately $106,800. In Richmond City, it is approximately $90,800.",
+   "ami_source_text_150": "For Virginia, 150% of Area Median Income varies significantly by locality. In Fairfax County (Northern Virginia), 150% AMI for a family of four is approximately $249,150. In Richmond City, it is approximately $170,250.",
    "state_programs": [
     {
      "name": "Weatherization Assistance Program",
@@ -5026,15 +5026,15 @@
    "ami_examples_family4": [
     {
      "area": "Chittenden County (Burlington)",
-     "ami80_family4": 73200
+     "ami80_family4": 99750
     },
     {
      "area": "Rutland County",
-     "ami80_family4": 60400
+     "ami80_family4": 83750
     }
    ],
-   "ami_source_text_80": "For Vermont, 80% of Area Median Income varies by county. In Chittenden County (Burlington), 80% AMI for a family of four is approximately $73,200. In Rutland County, it is approximately $60,400.",
-   "ami_source_text_150": "For Vermont, 150% of Area Median Income varies by county. In Chittenden County (Burlington), 150% AMI for a family of four is approximately $137,250. In Rutland County, it is approximately $113,250.",
+   "ami_source_text_80": "For Vermont, 80% of Area Median Income varies by county. In Chittenden County (Burlington), 80% AMI for a family of four is approximately $99,750. In Rutland County, it is approximately $83,750.",
+   "ami_source_text_150": "For Vermont, 150% of Area Median Income varies by county. In Chittenden County (Burlington), 150% AMI for a family of four is approximately $185,100. In Rutland County, it is approximately $147,750.",
    "state_programs": [
     {
      "name": "Efficiency Vermont Residential Programs",
@@ -5116,15 +5116,15 @@
    "ami_examples_family4": [
     {
      "area": "King County (Seattle)",
-     "ami80_family4": 89600
+     "ami80_family4": 116650
     },
     {
      "area": "Spokane County",
-     "ami80_family4": 61200
+     "ami80_family4": 88400
     }
    ],
-   "ami_source_text_80": "For Washington, 80% of Area Median Income varies by county. In King County (Seattle), 80% AMI for a family of four is approximately $89,600. In Spokane County, it is approximately $61,200.",
-   "ami_source_text_150": "For Washington, 150% of Area Median Income varies by county. In King County (Seattle), 150% AMI for a family of four is approximately $168,000. In Spokane County, it is approximately $114,800.",
+   "ami_source_text_80": "For Washington, 80% of Area Median Income varies by county. In King County (Seattle), 80% AMI for a family of four is approximately $116,650. In Spokane County, it is approximately $88,400.",
+   "ami_source_text_150": "For Washington, 150% of Area Median Income varies by county. In King County (Seattle), 150% AMI for a family of four is approximately $246,600. In Spokane County, it is approximately $165,750.",
    "state_programs": [
     {
      "name": "Weatherization Assistance Program",
@@ -5206,15 +5206,15 @@
    "ami_examples_family4": [
     {
      "area": "Milwaukee County",
-     "ami80_family4": 60600
+     "ami80_family4": 86700
     },
     {
      "area": "Dane County (Madison)",
-     "ami80_family4": 72650
+     "ami80_family4": 106800
     }
    ],
-   "ami_source_text_80": "For Wisconsin, 80% of Area Median Income varies by county. In Milwaukee County, 80% AMI for a family of four is approximately $60,600. In Dane County (Madison), it is approximately $72,650.",
-   "ami_source_text_150": "For Wisconsin, 150% of Area Median Income varies by county. In Milwaukee County, 150% AMI for a family of four is approximately $113,600. In Dane County (Madison), it is approximately $136,200.",
+   "ami_source_text_80": "For Wisconsin, 80% of Area Median Income varies by county. In Milwaukee County, 80% AMI for a family of four is approximately $86,700. In Dane County (Madison), it is approximately $106,800.",
+   "ami_source_text_150": "For Wisconsin, 150% of Area Median Income varies by county. In Milwaukee County, 150% AMI for a family of four is approximately $162,600. In Dane County (Madison), it is approximately $202,950.",
    "state_programs": [
     {
      "name": "Focus on Energy Residential Programs",
@@ -5303,15 +5303,15 @@
    "ami_examples_family4": [
     {
      "area": "Kanawha County (Charleston)",
-     "ami80_family4": 52400
+     "ami80_family4": 64650
     },
     {
      "area": "Monongalia County (Morgantown)",
-     "ami80_family4": 60550
+     "ami80_family4": 82400
     }
    ],
-   "ami_source_text_80": "For West Virginia, 80% of Area Median Income varies by county. In Kanawha County (Charleston), 80% AMI for a family of four is approximately $52,400. In Monongalia County (Morgantown), it is approximately $60,550.",
-   "ami_source_text_150": "For West Virginia, 150% of Area Median Income varies by county. In Kanawha County (Charleston), 150% AMI for a family of four is approximately $98,250. In Monongalia County (Morgantown), it is approximately $113,550.",
+   "ami_source_text_80": "For West Virginia, 80% of Area Median Income varies by county. In Kanawha County (Charleston), 80% AMI for a family of four is approximately $64,650. In Monongalia County (Morgantown), it is approximately $82,400.",
+   "ami_source_text_150": "For West Virginia, 150% of Area Median Income varies by county. In Kanawha County (Charleston), 150% AMI for a family of four is approximately $121,200. In Monongalia County (Morgantown), it is approximately $154,500.",
    "state_programs": [
     {
      "name": "Weatherization Assistance Program",
@@ -5380,15 +5380,15 @@
    "ami_examples_family4": [
     {
      "area": "Laramie County (Cheyenne)",
-     "ami80_family4": 61600
+     "ami80_family4": 83500
     },
     {
      "area": "Natrona County (Casper)",
-     "ami80_family4": 62800
+     "ami80_family4": 79600
     }
    ],
-   "ami_source_text_80": "For Wyoming, 80% of Area Median Income varies by county. In Laramie County (Cheyenne), 80% AMI for a family of four is approximately $61,600. In Natrona County (Casper), it is approximately $62,800.",
-   "ami_source_text_150": "For Wyoming, 150% of Area Median Income varies by county. In Laramie County (Cheyenne), 150% AMI for a family of four is approximately $115,500. In Natrona County (Casper), it is approximately $117,800.",
+   "ami_source_text_80": "For Wyoming, 80% of Area Median Income varies by county. In Laramie County (Cheyenne), 80% AMI for a family of four is approximately $83,500. In Natrona County (Casper), it is approximately $79,600.",
+   "ami_source_text_150": "For Wyoming, 150% of Area Median Income varies by county. In Laramie County (Cheyenne), 150% AMI for a family of four is approximately $156,600. In Natrona County (Casper), it is approximately $149,250.",
    "state_programs": [
     {
      "name": "Weatherization Assistance Program",

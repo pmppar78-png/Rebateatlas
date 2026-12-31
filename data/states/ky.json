@@ -6,8 +6,8 @@
  "state_energy_office": "Kentucky Energy and Environment Cabinet - Department for Energy Development and Independence",
  "state_energy_office_url": "https://eec.ky.gov/Energy/",
  "income_thresholds": {
-  "low_income_80_ami": "For a family of four in Louisville, 80% AMI is approximately $58,800. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
-  "moderate_income_150_ami": "For a family of four in Louisville, 150% AMI is approximately $110,250. Moderate-income households will qualify for partial rebates under HOMES when the program launches."
+  "low_income_80_ami": "For a family of four in Louisville, 80% AMI is approximately $79,200. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
+  "moderate_income_150_ami": "For a family of four in Louisville, 150% AMI is approximately $148,500. Moderate-income households will qualify for partial rebates under HOMES when the program launches."
  },
  "net_metering": "Kentucky offers net metering for systems up to 45 kW. Under SB 100 (2019), the compensation rate for new net metering customers was changed from full retail rate to a rate set by the Public Service Commission based on the avoided cost of energy plus a solar rate adder. Existing net metering customers are grandfathered at retail rate for 25 years.",
  "state_tax_credits": [
@@ -26,7 +26,7 @@
    "amount": "Average of $7,000+ per home",
    "eligible_items": "Insulation, air sealing, furnace repair and replacement, duct sealing, window and door repairs, water heater replacement",
    "details": "Available to households at or below 200% of the federal poverty level. Administered by local community action agencies across the state.",
-   "url": "https://www.kyhousing.org/Programs/Pages/Weatherization.aspx"
+   "url": "https://www.kyhousing.org/"
   },
   {
    "name": "TVA EnergyRight Residential Solutions (for TVA-served areas)",
@@ -45,13 +45,13 @@
      "name": "LG&E/KU WeCare Home Energy Assistance",
      "amount": "Free energy efficiency improvements for income-qualified customers",
      "eligible_items": "Insulation, air sealing, LED lighting, smart thermostats, HVAC tune-ups for qualifying low-income households",
-     "url": "https://lge-ku.com/residential/wecare"
+     "url": "https://lge-ku.com/"
     },
     {
      "name": "LG&E/KU Demand Conservation Program",
      "amount": "Monthly bill credits for participation",
      "eligible_items": "Smart thermostat demand response program for central air conditioning and heat pump customers",
-     "url": "https://lge-ku.com/residential/save-energy-money"
+     "url": "https://lge-ku.com/"
     }
    ]
   },

@@ -6,8 +6,8 @@
  "state_energy_office": "Idaho Office of Energy and Mineral Resources",
  "state_energy_office_url": "https://oemr.idaho.gov/",
  "income_thresholds": {
-  "low_income_80_ami": "For a family of four in Boise, 80% AMI is approximately $58,250. Low-income households will qualify for the highest rebate levels under HOMES when launched.",
-  "moderate_income_150_ami": "For a family of four in Boise, 150% AMI is approximately $109,200. Moderate-income households will qualify for partial rebates under HOMES when launched."
+  "low_income_80_ami": "For a family of four in Boise, 80% AMI is approximately $88,550. Low-income households will qualify for the highest rebate levels under HOMES when launched.",
+  "moderate_income_150_ami": "For a family of four in Boise, 150% AMI is approximately $166,050. Moderate-income households will qualify for partial rebates under HOMES when launched."
  },
  "net_metering": "Idaho offers net metering for systems up to 100 kW for residential customers. Customers receive a credit at the utility's avoided cost rate for excess generation, which is lower than the retail rate. Credits carry over monthly and are reconciled annually.",
  "state_tax_credits": [

@@ -6,8 +6,8 @@
  "state_energy_office": "Mississippi Development Authority - Energy Division",
  "state_energy_office_url": "https://www.mississippi.org/energy/",
  "income_thresholds": {
-  "low_income_80_ami": "For a family of four in Jackson, 80% AMI is approximately $49,900. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
-  "moderate_income_150_ami": "For a family of four in Jackson, 150% AMI is approximately $93,600. Moderate-income households will qualify for partial rebates under HOMES when the program launches."
+  "low_income_80_ami": "For a family of four in Jackson, 80% AMI is approximately $73,100. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
+  "moderate_income_150_ami": "For a family of four in Jackson, 150% AMI is approximately $137,100. Moderate-income households will qualify for partial rebates under HOMES when the program launches."
  },
  "net_metering": "Mississippi established net metering rules in 2015 through the Mississippi Public Service Commission. Systems up to 2 MW qualify for net metering with investor-owned utilities. Excess generation is credited at the avoided cost rate. The rules apply to Entergy Mississippi and Mississippi Power. Rural electric cooperatives and municipal utilities may have separate policies.",
  "state_tax_credits": [
@@ -26,7 +26,7 @@
    "amount": "Average of $7,000+ per home",
    "eligible_items": "Insulation, air sealing, HVAC repair and replacement, duct sealing, window and door repairs",
    "details": "Available to households at or below 200% of the federal poverty level. Administered by local community action agencies throughout Mississippi.",
-   "url": "https://www.mdhs.ms.gov/community-services/weatherization/"
+   "url": "https://www.mdhs.ms.gov/community-services/"
   }
  ],
  "top_utilities": [
@@ -54,7 +54,7 @@
      "name": "Mississippi Power Residential Energy Efficiency Programs",
      "amount": "$25-$400 depending on measure",
      "eligible_items": "HVAC tune-ups, duct sealing, insulation, LED lighting, smart thermostats",
-     "url": "https://www.mississippipower.com/residential/save-money-energy/"
+     "url": "https://www.mississippipower.com/"
     }
    ]
   },

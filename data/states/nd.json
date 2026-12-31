@@ -6,8 +6,8 @@
  "state_energy_office": "North Dakota Division of Community Services",
  "state_energy_office_url": "https://www.commerce.nd.gov/",
  "income_thresholds": {
-  "low_income_80_ami": "For North Dakota, 80% of Area Median Income varies by county. In Cass County (Fargo), 80% AMI for a family of four is approximately $68,100. In Burleigh County (Bismarck), it is approximately $65,700.",
-  "moderate_income_150_ami": "For North Dakota, 150% of Area Median Income varies by county. In Cass County (Fargo), 150% AMI for a family of four is approximately $127,700. In Burleigh County (Bismarck), it is approximately $123,200."
+  "low_income_80_ami": "For North Dakota, 80% of Area Median Income varies by county. In Cass County (Fargo), 80% AMI for a family of four is approximately $92,150. In Burleigh County (Bismarck), it is approximately $90,400.",
+  "moderate_income_150_ami": "For North Dakota, 150% of Area Median Income varies by county. In Cass County (Fargo), 150% AMI for a family of four is approximately $172,800. In Burleigh County (Bismarck), it is approximately $169,500."
  },
  "net_metering": "North Dakota has a net metering law that applies to investor-owned utilities for systems up to 100 kW. Customers receive credit at the retail rate for excess generation. However, implementation varies by utility.",
  "state_tax_credits": [
@@ -54,7 +54,7 @@
      "name": "MDU Residential Energy Efficiency Rebates",
      "amount": "Up to $500 for high-efficiency furnaces, $200 for water heaters, $50 for smart thermostats",
      "eligible_items": "High-efficiency natural gas furnaces, water heaters, smart thermostats, insulation",
-     "url": "https://www.montana-dakota.com/save-energy-money"
+     "url": "https://www.montana-dakota.com/"
     }
    ]
   },

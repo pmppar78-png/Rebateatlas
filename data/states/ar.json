@@ -6,8 +6,8 @@
  "state_energy_office": "Arkansas Energy Office, Department of Energy and Environment",
  "state_energy_office_url": "https://www.adeq.state.ar.us/energy/",
  "income_thresholds": {
-  "low_income_80_ami": "For Arkansas, 80% of Area Median Income varies by county. In Pulaski County (Little Rock), 80% AMI for a family of four is approximately $52,650.",
-  "moderate_income_150_ami": "For Arkansas, 150% of Area Median Income in Pulaski County for a family of four is approximately $98,700."
+  "low_income_80_ami": "For Arkansas, 80% of Area Median Income varies by county. In Pulaski County (Little Rock), 80% AMI for a family of four is approximately $74,950.",
+  "moderate_income_150_ami": "For Arkansas, 150% of Area Median Income in Pulaski County for a family of four is approximately $140,550."
  },
  "net_metering": "Arkansas has net metering rules established by the Arkansas Public Service Commission. Residential systems up to 25 kW qualify. Customers receive a credit at the full retail rate for excess generation. The 2-to-1 ratio (net metering capacity cannot exceed twice peak demand) requirement applies. Net metering was affirmed and modified under Act 464 of 2019.",
  "state_tax_credits": [],
@@ -29,19 +29,19 @@
      "name": "Entergy Solutions - HVAC Rebates",
      "amount": "Up to $500 for qualifying central AC or heat pump",
      "eligible_items": "High-efficiency central air conditioners, heat pumps, and ductless mini-splits meeting minimum efficiency requirements",
-     "url": "https://www.entergy-arkansas.com/your_home/save_money/"
+     "url": "https://www.adeq.state.ar.us/energy/"
     },
     {
      "name": "Entergy Solutions - Home Weatherization",
      "amount": "Up to $1,000 for qualifying improvements",
      "eligible_items": "Insulation, duct sealing, air sealing",
-     "url": "https://www.entergy-arkansas.com/your_home/save_money/"
+     "url": "https://www.adeq.state.ar.us/energy/"
     },
     {
      "name": "Low-Income Weatherization Program",
      "amount": "Free weatherization for qualifying customers",
      "eligible_items": "Comprehensive weatherization including insulation, air sealing, HVAC repair",
-     "url": "https://www.entergy-arkansas.com/your_home/save_money/"
+     "url": "https://www.adeq.state.ar.us/energy/"
     }
    ]
   },
@@ -52,7 +52,7 @@
      "name": "Residential Energy Efficiency Rebates",
      "amount": "Varies by measure; up to $400 for heat pumps",
      "eligible_items": "Central air conditioners, heat pumps, heat pump water heaters, smart thermostats",
-     "url": "https://www.swepco.com/save-money/"
+     "url": "https://www.swepco.com/savings/"
     }
    ]
   },

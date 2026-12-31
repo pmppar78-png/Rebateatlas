@@ -6,8 +6,8 @@
  "state_energy_office": "Connecticut Department of Energy and Environmental Protection (DEEP)",
  "state_energy_office_url": "https://portal.ct.gov/deep",
  "income_thresholds": {
-  "low_income_80_ami": "For Connecticut, 80% of Area Median Income varies by county. In Hartford County, 80% AMI for a family of four is approximately $72,800. Fairfield County (near NYC) has higher thresholds.",
-  "moderate_income_150_ami": "For Connecticut, 150% of Area Median Income in Hartford County for a family of four is approximately $136,500."
+  "low_income_80_ami": "For Connecticut, 80% of Area Median Income varies by county. In Hartford County, 80% AMI for a family of four is approximately $103,350. Fairfield County (near NYC) has higher thresholds.",
+  "moderate_income_150_ami": "For Connecticut, 150% of Area Median Income in Hartford County for a family of four is approximately $193,800."
  },
  "net_metering": "Connecticut has net metering for residential systems up to 25 kW. Under Public Act 18-50, the state transitioned to a tariff-based structure. Residential customers receive a net metering credit at the retail rate for projects up to 25 kW. The program has a statewide cap that is periodically reviewed and adjusted by the Public Utilities Regulatory Authority (PURA).",
  "state_tax_credits": [],
@@ -18,7 +18,7 @@
    "amount": "Subsidized home energy audit for $50 (or free for income-qualifying households); includes free LED bulbs, water-saving devices, and air sealing",
    "eligible_items": "Home energy assessment, air sealing, duct sealing, LED lighting, pipe insulation, smart power strips, programmable thermostats",
    "details": "This is the core residential energy efficiency program in Connecticut. The audit identifies opportunities for deeper retrofits with additional rebates. Income-qualifying households (up to 60% of state median income) receive the assessment and measures at no cost.",
-   "url": "https://energizect.com/your-home/solutions-list/home-energy-solutions"
+   "url": "https://www.energizect.com/your-home"
   },
   {
    "name": "Energize CT Heating and Cooling Rebates",
@@ -26,7 +26,7 @@
    "amount": "Up to $15,000 for ground source heat pumps; up to $3,000 for air source heat pumps; up to $750 for heat pump water heaters",
    "eligible_items": "Air source heat pumps, ductless mini-splits, ground source heat pumps, heat pump water heaters, high-efficiency boilers and furnaces",
    "details": "Connecticut has been aggressively promoting heat pump adoption. Rebate amounts vary by system type and efficiency. Additional incentives may be available for income-qualifying households.",
-   "url": "https://energizect.com/your-home/solutions-list/heat-pumps"
+   "url": "https://www.energizect.com/your-home"
   },
   {
    "name": "Connecticut Green Bank Residential Programs",

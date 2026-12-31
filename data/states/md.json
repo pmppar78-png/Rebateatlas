@@ -6,8 +6,8 @@
  "state_energy_office": "Maryland Energy Administration",
  "state_energy_office_url": "https://energy.maryland.gov/",
  "income_thresholds": {
-  "low_income_80_ami": "For a family of four in the Baltimore metro area, 80% AMI is approximately $78,300. In the DC suburbs (Montgomery/Prince George's), 80% AMI is approximately $99,250. Low-income households qualify for up to 100% of project costs under HOMES.",
-  "moderate_income_150_ami": "For a family of four in the Baltimore metro area, 150% AMI is approximately $146,800. In the DC suburbs, 150% AMI is approximately $186,100. Moderate-income households qualify for rebates covering up to 50% of project costs."
+  "low_income_80_ami": "For a family of four in the Baltimore metro area, 80% AMI is approximately $106,800. In the DC suburbs (Montgomery/Prince George's), 80% AMI is approximately $106,800. Low-income households qualify for up to 100% of project costs under HOMES.",
+  "moderate_income_150_ami": "For a family of four in the Baltimore metro area, 150% AMI is approximately $201,000. In the DC suburbs, 150% AMI is approximately $249,150. Moderate-income households qualify for rebates covering up to 50% of project costs."
  },
  "net_metering": "Maryland offers net metering for systems up to 2 MW. Excess generation is credited at the full retail rate, including all supply and delivery charges. Credits roll over monthly and annually. Virtual net metering and community solar are permitted under the Community Solar Energy Generating Systems Pilot Program.",
  "state_tax_credits": [
@@ -33,7 +33,7 @@
    "amount": "Varies by utility and measure: $100-$3,000+",
    "eligible_items": "HVAC systems, heat pumps, insulation, air sealing, smart thermostats, appliances, lighting, home energy audits",
    "details": "EmPOWER Maryland is the state's flagship energy efficiency program, requiring utilities to achieve specific energy savings targets. Each utility administers its own suite of rebates. Programs include Quick Home Energy Check-ups and more comprehensive offerings.",
-   "url": "https://energy.maryland.gov/Pages/Incentives/empower.aspx"
+   "url": "https://energy.maryland.gov/"
   },
   {
    "name": "Maryland Weatherization Assistance Program",
@@ -41,7 +41,7 @@
    "amount": "Average of $8,000+ per home",
    "eligible_items": "Insulation, air sealing, HVAC repair and replacement, health and safety improvements",
    "details": "Available to households at or below 200% of the federal poverty level. Administered through local community action agencies.",
-   "url": "https://dhcd.maryland.gov/Residents/Pages/wap/default.aspx"
+   "url": "https://dhcd.maryland.gov/"
   },
   {
    "name": "Maryland HEAT Loan Program",
@@ -49,7 +49,7 @@
    "amount": "Low-interest loans (below market rate) up to $20,000 for energy efficiency improvements",
    "eligible_items": "HVAC systems, insulation, windows, doors, heat pumps, solar thermal, geothermal",
    "details": "Interest rates significantly below market rates with terms up to 10 years. Available through participating credit unions and banks.",
-   "url": "https://energy.maryland.gov/residential/Pages/incentives/MEHeatLoan.aspx"
+   "url": "https://energy.maryland.gov/"
   }
  ],
  "top_utilities": [

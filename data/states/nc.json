@@ -6,8 +6,8 @@
  "state_energy_office": "North Carolina Department of Environmental Quality - State Energy Office",
  "state_energy_office_url": "https://www.deq.nc.gov/energy-climate/state-energy-office",
  "income_thresholds": {
-  "low_income_80_ami": "For North Carolina, 80% of Area Median Income varies by county. In Mecklenburg County (Charlotte), 80% AMI for a family of four is approximately $64,650. In Wake County (Raleigh), it is approximately $68,400.",
-  "moderate_income_150_ami": "For North Carolina, 150% of Area Median Income varies by county. In Mecklenburg County (Charlotte), 150% AMI for a family of four is approximately $121,200. In Wake County (Raleigh), it is approximately $128,250."
+  "low_income_80_ami": "For North Carolina, 80% of Area Median Income varies by county. In Mecklenburg County (Charlotte), 80% AMI for a family of four is approximately $93,900. In Wake County (Raleigh), it is approximately $105,850.",
+  "moderate_income_150_ami": "For North Carolina, 150% of Area Median Income varies by county. In Mecklenburg County (Charlotte), 150% AMI for a family of four is approximately $176,100. In Wake County (Raleigh), it is approximately $198,450."
  },
  "net_metering": "North Carolina does not have a traditional statewide net metering law. Duke Energy offers net metering for systems up to 1 MW under their Rider NM tariff, where customers receive a credit at the utility's avoided cost rate for excess generation, which is lower than the retail rate.",
  "state_tax_credits": [],

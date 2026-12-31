@@ -6,8 +6,8 @@
  "state_energy_office": "Louisiana Department of Natural Resources - Technology Assessment Division",
  "state_energy_office_url": "https://www.dnr.louisiana.gov/index.cfm/page/889",
  "income_thresholds": {
-  "low_income_80_ami": "For a family of four in New Orleans, 80% AMI is approximately $55,900. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
-  "moderate_income_150_ami": "For a family of four in New Orleans, 150% AMI is approximately $104,850. Moderate-income households will qualify for partial rebates under HOMES when the program launches."
+  "low_income_80_ami": "For a family of four in New Orleans, 80% AMI is approximately $70,900. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
+  "moderate_income_150_ami": "For a family of four in New Orleans, 150% AMI is approximately $132,900. Moderate-income households will qualify for partial rebates under HOMES when the program launches."
  },
  "net_metering": "Louisiana requires investor-owned utilities to offer net metering for solar systems up to 300 kW. Under Act 147 (2019), the Louisiana Public Service Commission established new rules where net metering customers receive credits at a rate that may be lower than full retail, based on avoided cost methodology plus additional value factors. Grandfathered customers retain previous rates.",
  "state_tax_credits": [

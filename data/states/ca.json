@@ -6,8 +6,8 @@
  "state_energy_office": "California Energy Commission (CEC)",
  "state_energy_office_url": "https://www.energy.ca.gov/",
  "income_thresholds": {
-  "low_income_80_ami": "For California, 80% of Area Median Income varies significantly by county due to high cost of living. In Los Angeles County, 80% AMI for a family of four is approximately $76,100. In the San Francisco Bay Area, it can exceed $100,000.",
-  "moderate_income_150_ami": "For California, 150% of Area Median Income in Los Angeles County for a family of four is approximately $142,700. In the San Francisco Bay Area, 150% AMI can exceed $190,000."
+  "low_income_80_ami": "For California, 80% of Area Median Income varies significantly by county due to high cost of living. In Los Angeles County, 80% AMI for a family of four is approximately $133,250. In the San Francisco Bay Area, it can exceed $168,100.",
+  "moderate_income_150_ami": "For California, 150% of Area Median Income in Los Angeles County for a family of four is approximately $162,150. In the San Francisco Bay Area, 150% AMI can exceed $301,200."
  },
  "net_metering": "California transitioned from NEM 2.0 to Net Billing (NEM 3.0) in April 2023. Under NEM 3.0, export compensation rates are based on the avoided cost calculator and vary by time of day, significantly reducing the value of exported solar energy compared to NEM 2.0. This change strongly incentivizes battery storage paired with solar. Existing NEM 1.0 and 2.0 customers are grandfathered for 20 years from their interconnection date.",
  "state_tax_credits": [],
@@ -34,7 +34,7 @@
    "amount": "Free energy efficiency upgrades for qualifying households",
    "eligible_items": "Weatherization (insulation, weatherstripping), lighting, refrigerators, HVAC maintenance, smart thermostats, and other energy-saving measures",
    "details": "Available to income-qualifying customers at or below 200% of federal poverty level. No cost to the customer for qualifying measures.",
-   "url": "https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/demand-side-management/energy-savings-assistance"
+   "url": "https://www.cpuc.ca.gov/consumer-support/financial-assistance-savings-and-discounts"
   },
   {
    "name": "CaliforniaFIRST / PACE Programs",
@@ -115,7 +115,7 @@
      "name": "Power Your Drive (EV Charging)",
      "amount": "Reduced installation costs for EV charging in multi-family housing",
      "eligible_items": "EV charging infrastructure for multi-family residential properties",
-     "url": "https://www.sdge.com/residential/electric-vehicles"
+     "url": "https://www.sdge.com/residential/electric-vehicles/ev-incentives"
     }
    ]
   },
@@ -126,7 +126,7 @@
      "name": "Residential Rebates",
      "amount": "Varies; up to $1,000 for qualifying equipment",
      "eligible_items": "High-efficiency furnaces, tankless water heaters, smart thermostats, clothes washers",
-     "url": "https://www.socalgas.com/save-money-and-energy/rebates"
+     "url": "https://www.socalgas.com/savings/rebates-and-incentives"
     }
    ]
   }

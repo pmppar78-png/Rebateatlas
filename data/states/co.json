@@ -6,8 +6,8 @@
  "state_energy_office": "Colorado Energy Office (CEO)",
  "state_energy_office_url": "https://energyoffice.colorado.gov/",
  "income_thresholds": {
-  "low_income_80_ami": "For Colorado, 80% of Area Median Income varies by county. In Denver County, 80% AMI for a family of four is approximately $72,250. Mountain resort communities may have higher AMI thresholds.",
-  "moderate_income_150_ami": "For Colorado, 150% of Area Median Income in Denver County for a family of four is approximately $135,450."
+  "low_income_80_ami": "For Colorado, 80% of Area Median Income varies by county. In Denver County, 80% AMI for a family of four is approximately $106,800. Mountain resort communities may have higher AMI thresholds.",
+  "moderate_income_150_ami": "For Colorado, 150% of Area Median Income in Denver County for a family of four is approximately $216,000."
  },
  "net_metering": "Colorado requires net metering for investor-owned utilities and most cooperative utilities under Colorado Revised Statutes 40-2-124. Residential systems up to 25 kW qualify. Customers receive credits at the full retail rate. Excess credits roll over monthly and are trued up annually. Some co-ops have adopted different compensation structures.",
  "state_tax_credits": [
@@ -66,7 +66,7 @@
      "name": "Home Insulation Rebate",
      "amount": "Up to $700 for attic insulation; up to $2,000 for comprehensive improvements",
      "eligible_items": "Attic insulation, wall insulation, air sealing, duct sealing",
-     "url": "https://co.my.xcelenergy.com/s/residential/home-insulation"
+     "url": "https://co.my.xcelenergy.com/s/residential"
     },
     {
      "name": "Refrigerator and Freezer Recycling",
@@ -89,7 +89,7 @@
      "name": "Residential Rebate Program",
      "amount": "Up to $1,000 for heat pumps; varies for other measures",
      "eligible_items": "Heat pumps, high-efficiency water heaters, smart thermostats, insulation",
-     "url": "https://www.csu.org/Pages/Residential-Rebates.aspx"
+     "url": "https://www.csu.org/rebates-incentives/"
     }
    ]
   },

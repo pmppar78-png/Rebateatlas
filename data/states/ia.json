@@ -6,8 +6,8 @@
  "state_energy_office": "Iowa Economic Development Authority - Energy Office",
  "state_energy_office_url": "https://www.iowaeda.com/energy/",
  "income_thresholds": {
-  "low_income_80_ami": "For a family of four in Des Moines, 80% AMI is approximately $62,400. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
-  "moderate_income_150_ami": "For a family of four in Des Moines, 150% AMI is approximately $117,000. Moderate-income households will qualify for partial rebates under HOMES when the program launches."
+  "low_income_80_ami": "For a family of four in Des Moines, 80% AMI is approximately $93,100. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
+  "moderate_income_150_ami": "For a family of four in Des Moines, 150% AMI is approximately $174,600. Moderate-income households will qualify for partial rebates under HOMES when the program launches."
  },
  "net_metering": "Iowa requires investor-owned utilities to offer net metering under the state's alternate energy production (AEP) facility rules. Systems up to 500 kW qualify. Excess generation is credited at the utility's avoided cost rate. Municipal and cooperative utilities may have different policies.",
  "state_tax_credits": [
@@ -43,7 +43,7 @@
      "name": "MidAmerican Energy HVAC Rebates",
      "amount": "$200-$1,200 depending on equipment type and efficiency",
      "eligible_items": "High-efficiency furnaces, central air conditioners, heat pumps, ductless mini-splits",
-     "url": "https://www.midamericanenergy.com/saving-at-home"
+     "url": "https://www.midamericanenergy.com/homecheck"
     }
    ]
   },

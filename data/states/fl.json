@@ -6,8 +6,8 @@
  "state_energy_office": "Florida Department of Agriculture and Consumer Services, Office of Energy",
  "state_energy_office_url": "https://www.fdacs.gov/Energy",
  "income_thresholds": {
-  "low_income_80_ami": "For Florida, 80% of Area Median Income varies significantly by county. In Miami-Dade County, 80% AMI for a family of four is approximately $58,600. In Orange County (Orlando), it is approximately $57,500.",
-  "moderate_income_150_ami": "For Florida, 150% of Area Median Income in Miami-Dade County for a family of four is approximately $109,900. In Orange County (Orlando), it is approximately $107,800."
+  "low_income_80_ami": "For Florida, 80% of Area Median Income varies significantly by county. In Miami-Dade County, 80% AMI for a family of four is approximately $109,000. In Orange County (Orlando), it is approximately $91,900.",
+  "moderate_income_150_ami": "For Florida, 150% of Area Median Income in Miami-Dade County for a family of four is approximately $134,700. In Orange County (Orlando), it is approximately $146,400."
  },
  "net_metering": "Florida has net metering under Florida Administrative Code 25-6.065. Residential systems up to 2 MW qualify. Customers receive credits at the full retail rate for excess generation. Credits roll forward monthly. Multiple attempts to weaken or eliminate net metering (e.g., HB 741 in 2022, vetoed by the governor) have been made but net metering remains in place as of early 2026.",
  "state_tax_credits": [],
@@ -34,7 +34,7 @@
    "amount": "Average of approximately $5,000-$7,000 per home",
    "eligible_items": "Insulation, air sealing, HVAC repair/replacement, duct sealing, window film, solar screens, attic ventilation",
    "details": "Federally funded program for income-qualifying households. Florida's program emphasizes cooling load reduction including duct repair, insulation, and solar shading.",
-   "url": "https://floridajobs.org/community-planning-and-development/community-services/weatherization-assistance-program"
+   "url": "https://floridajobs.org/"
   }
  ],
  "top_utilities": [
@@ -68,19 +68,19 @@
      "name": "Home Energy House Call",
      "amount": "Free in-home energy assessment with installation of free efficiency measures",
      "eligible_items": "Energy assessment plus free LED lighting, water heater wrap, faucet aerators, showerheads",
-     "url": "https://www.duke-energy.com/home/savings/florida"
+     "url": "https://www.duke-energy.com/"
     },
     {
      "name": "Residential HVAC Rebates",
      "amount": "Up to $467 for qualifying systems",
      "eligible_items": "High-efficiency central air conditioning systems and heat pumps",
-     "url": "https://www.duke-energy.com/home/savings/florida"
+     "url": "https://www.duke-energy.com/"
     },
     {
      "name": "Ceiling Insulation Rebate",
      "amount": "Up to $862 for qualifying improvements",
      "eligible_items": "Ceiling/attic insulation meeting minimum R-value requirements",
-     "url": "https://www.duke-energy.com/home/savings/florida"
+     "url": "https://www.duke-energy.com/"
     }
    ]
   },
@@ -91,13 +91,13 @@
      "name": "Conservation Rebate Programs",
      "amount": "Varies by measure; up to $477 for qualifying HVAC",
      "eligible_items": "High-efficiency air conditioning, ceiling insulation, duct repair, heat pump water heaters",
-     "url": "https://www.tampaelectric.com/save-energy/"
+     "url": "https://www.tampaelectric.com/"
     },
     {
      "name": "Free Energy Audit",
      "amount": "Free in-home energy assessment",
      "eligible_items": "Comprehensive home energy assessment with efficiency recommendations",
-     "url": "https://www.tampaelectric.com/save-energy/"
+     "url": "https://www.tampaelectric.com/"
     }
    ]
   },

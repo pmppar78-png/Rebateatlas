@@ -6,8 +6,8 @@
  "state_energy_office": "Kansas Energy Office",
  "state_energy_office_url": "https://www.kcc.ks.gov/",
  "income_thresholds": {
-  "low_income_80_ami": "For a family of four in the Kansas City metro area (Kansas side), 80% AMI is approximately $62,000. Low-income households will qualify for the highest rebate levels under HOMES when launched.",
-  "moderate_income_150_ami": "For a family of four in the Kansas City metro area (Kansas side), 150% AMI is approximately $116,250. Moderate-income households will qualify for partial rebates under HOMES when launched."
+  "low_income_80_ami": "For a family of four in the Kansas City metro area (Kansas side), 80% AMI is approximately $90,700. Low-income households will qualify for the highest rebate levels under HOMES when launched.",
+  "moderate_income_150_ami": "For a family of four in the Kansas City metro area (Kansas side), 150% AMI is approximately $170,100. Moderate-income households will qualify for partial rebates under HOMES when launched."
  },
  "net_metering": "Kansas requires investor-owned utilities to offer net metering for systems up to 200 kW. Excess generation is credited at the retail rate on a monthly basis. Annual excess is purchased at the utility's avoided cost rate. Net metering policies for cooperatives and municipals may vary.",
  "state_tax_credits": [
@@ -54,7 +54,7 @@
      "name": "Kansas Gas Service Energy Efficiency Rebates",
      "amount": "$50-$400 depending on measure",
      "eligible_items": "High-efficiency furnaces, water heaters, smart thermostats, insulation",
-     "url": "https://www.kansasgasservice.com/savings-tips/"
+     "url": "https://www.kansasgasservice.com/"
     }
    ]
   },
