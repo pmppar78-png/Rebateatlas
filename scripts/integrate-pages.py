@@ -217,7 +217,9 @@ for f in metro_files:
  links += [(u['url'],u['name']+' rebate guide') for u in us]
  for h in hs:
   hp=BeautifulSoup(Path(h).read_text(),'html.parser')
-  links.append((url(h),hp.h1.get_text(' ',strip=True)))
+  labels={'heat-pump-rebates':'Heat pump rebates','insulation-rebates':'Insulation rebates','solar-rebates':'Solar rebates','water-heater-rebates':'Water heater rebates'}
+  labels_state=st['name'] if len(st['name'].split())<3 else st['code']
+  links.append((url(h),labels_state+' '+labels.get(h.split('/')[0], 'rebate guide').lower()))
  content='<section class="explainer"><h2>More rebate guides for '+esc(name)+'</h2><ul>'+''.join(
  '<li><a class="inline-link" href="'+esc(l)+'">'+esc(t)+'</a></li>' for l,t in links)+'</ul></section>'
  # Keep related links before the official sources when possible.
@@ -263,6 +265,38 @@ for f in metro_files:
 
 for m in metros:
  pass
+
+# Link every state page to its published technology hubs.
+hub_labels={
+ 'heat-pump-rebates':('Heat pumps','categories/heat-pumps.html'),
+ 'insulation-rebates':('Insulation','categories/insulation-weatherization.html'),
+ 'solar-rebates':('Solar','categories/solar-panels.html'),
+ 'water-heater-rebates':('Water heaters','categories/water-heaters.html'),
+ 'battery-rebates':('Batteries','categories/battery-storage.html'),
+ 'ev-charger-rebates':('EV chargers','categories/ev-chargers.html'),
+}
+for st in states:
+ hs=sorted(h for h,code in hubs if code==st['code'])
+ if not hs:continue
+ f='states/'+st['slug']+'/index.html'
+ items=[]
+ for h in hs:
+  label=hub_labels.get(h.split('/')[0],('Rebate guide',''))[0]
+  items.append('<li><a class="inline-link" href="'+url(h)+'">'+esc(label)+'</a></li>')
+ content='<section class="explainer"><h2>'+esc(sname(st))+' rebates by upgrade</h2><ul>'+''.join(items)+'</ul></section>'
+ write(f,block(Path(f).read_text(),'state-hubs',content,'</main>'))
+
+# Each technology category lists the state-specific guides for that upgrade.
+for d,(label,cat) in hub_labels.items():
+ if not Path(cat).exists():continue
+ items=[]
+ for st in states:
+  h=d+'/'+st['slug']+'/index.html'
+  if Path(h).exists():
+   items.append('<li><a class="inline-link" href="'+url(h)+'">'+esc(sname(st))+'</a></li>')
+ if items:
+  content='<section class="explainer"><h2>'+esc(label)+' rebate guides by state</h2><ul>'+''.join(items)+'</ul></section>'
+  write(cat,block(Path(cat).read_text(),'category-hubs',content,'</main>'))
 
 # Link each state and utility to its metro guides.
 for st in states:
@@ -392,6 +426,11 @@ for idx,patterns,heading in [
   if robots and 'noindex' in robots.get('content',''):continue
   if url(f) in linked:continue
   h,d=meta_info(f)
+  if idx=='states/index.html' and f.split('/')[0] in hub_labels:
+   st=next((x for x in states if x['slug']==Path(f).parent.name),None)
+   if st:
+    h=sname(st)+': '+hub_labels[f.split('/')[0]][0].lower()
+    d=''
   lines.append('<li><a class="inline-link" href="'+url(f)+'">'+esc(h)+'</a>'+(' — '+esc(d) if d else '')+'</li>')
  if lines:
   s=block(s,name,'<section class="explainer"><h2>'+heading+'</h2>\n<ul>\n'+'\n'.join(lines)+'\n</ul></section>','</main>')
@@ -544,6 +583,8 @@ for f in files():
                      '<span class="status-label">Verified December 31, 2026</span>')
    body=body.replace('U.S. Energy Information Administration (EIA), Form EIA-861 (2024 Residential Customer Data) &amp; American Gas Association (AGA) 2024 Statistics Database',
                      'Customer data for '+name+': EIA-861 and American Gas Association (2024)')
+   body=body.replace('Checked December 31, 2026 against the official utility and program pages linked in the table.','Checked December 31, 2026.')
+   body=body.replace('<span class="status-label">Checked December 31, 2026</span> against the official utility and program pages linked in the table.</p>','<span class="status-label">Checked December 31, 2026</span></p>')
    if f=='utilities/duke-energy-progress/index.html':
     body=body.replace('State overview:','Duke Energy Progress customers, see:')
   content=content[:start]+body+content[end:]
