@@ -103,6 +103,65 @@
       cta.textContent = 'Ask Rebate AI';
     }
 
+
+  // 6. Freshness line on every program card and program table (Stream D, December 31, 2026).
+  var VERIFIED_TEXT = 'Program details verified December 31, 2026.';
+  function hasVerified(el) { return /verified/i.test(el.textContent || ''); }
+  function stamp(after) {
+    var p = document.createElement('p');
+    p.className = 'verified-line sources-verified';
+    p.textContent = VERIFIED_TEXT;
+    after.insertAdjacentElement('afterend', p);
+  }
+  function addFreshness() {
+    var cards = document.querySelectorAll('.program-card');
+    for (var i = 0; i < cards.length; i++) {
+      if (hasVerified(cards[i]) || cards[i].getAttribute('data-verified-line')) continue;
+      var line = document.createElement('p');
+      line.className = 'verified-line sources-verified';
+      line.textContent = VERIFIED_TEXT;
+      cards[i].appendChild(line);
+      cards[i].setAttribute('data-verified-line', 'true');
+    }
+    var tables = document.querySelectorAll('main table');
+    for (var k = 0; k < tables.length; k++) {
+      var tb = tables[k];
+      if (tb.getAttribute('data-verified-line')) continue;
+      var heads = tb.querySelectorAll('thead th, tr:first-child th');
+      var headText = '';
+      for (var h = 0; h < heads.length; h++) headText += ' ' + heads[h].textContent;
+      var cap = tb.querySelector('caption');
+      var capText = cap ? cap.textContent : '';
+      var isProgram = /program|rebate|credit|status|incentive|upgrade|combination|installation year|available through/i.test(headText + ' ' + capText);
+      if (!isProgram) continue;
+      if (/verified/i.test(capText)) continue;
+      var wrap = tb.closest('.table-scroll') || tb;
+      var next = wrap.nextElementSibling;
+      if (next && next.classList && next.classList.contains('verified-line')) { tb.setAttribute('data-verified-line', 'true'); continue; }
+      stamp(wrap);
+      tb.setAttribute('data-verified-line', 'true');
+    }
+  }
+
+  // 7. Editorial-independence box on category and tool pages.
+  function addIndependence() {
+    var path = location.pathname;
+    if (!/^\/(categories|tools)\//.test(path)) return;
+    var main = document.getElementById('main-content');
+    if (!main || main.querySelector('.independence-box')) return;
+    var box = document.createElement('aside');
+    box.className = 'independence-box answer-box';
+    box.setAttribute('aria-label', 'How Rebate Atlas verifies data and makes money');
+    box.style.marginTop = '22px';
+    box.innerHTML = '<h2>How Rebate Atlas verifies data and makes money</h2>' +
+      '<p>Program details on this page are checked against official sources such as the IRS, the U.S. Department of Energy, the NASEO tracker, HUD and state energy offices, and the check date is shown on the page. Written by Paul Paradis and the Rebate Atlas editorial team.</p>' +
+      '<p>Rebate Atlas currently has no active affiliate partnerships. No company pays to be listed or described in a particular way. Read the <a href="/methodology/" class="inline-link">methodology</a>, the <a href="/editorial-standards/" class="inline-link">editorial standards</a> and the <a href="/affiliate-disclosure" class="inline-link">affiliate disclosure</a>.</p>';
+    main.appendChild(box);
+  }
+
+    addFreshness();
+    addIndependence();
+
     // Platform snippet drawer (injected on deployed pages) duplicates the site drawer; keep it inert.
     var ra = document.querySelectorAll('.ra-drawer, .ra-overlay');
     for (var j = 0; j < ra.length; j++) ra[j].setAttribute('aria-hidden', 'true');

@@ -1,0 +1,54 @@
+{
+  "note": "Manifest of published /utilities/<slug>/ pages. The /zip/ lookup links an EIA utility name to /utilities/<slug>/ only when the name (or an alias) matches and, if 'states' is set, the county's state is listed. Otherwise it links the state page. Utility streams: add an entry when a /utilities/<slug>/ page is published.",
+  "updated": "2026-12-31",
+  "pages": [
+    {
+      "slug": "appalachian-power-va",
+      "name": "Appalachian Power Co",
+      "states": [
+        "VA"
+      ]
+    },
+    {
+      "slug": "appalachian-power-wv",
+      "name": "Appalachian Power Co",
+      "states": [
+        "WV"
+      ]
+    },
+    {
+      "slug": "atlantic-city-electric",
+      "name": "Atlantic City Electric Co"
+    },
+    {
+      "slug": "bge",
+      "name": "Baltimore Gas & Electric Co"
+    },
+    {
+      "slug": "central-maine-power",
+      "name": "Central Maine Power Co"
+    },
+    {
+      "slug": "con-edison",
+      "name": "Consolidated Edison Co-NY Inc"
+    },
+    {
+      "slug": "delmarva-power-de",
+      "name": "Delmarva Power",
+      "states": [
+        "DE"
+      ]
+    },
+    {
+      "slug": "dominion-energy-sc",
+      "name": "Dominion Energy South Carolina, Inc"
+    },
+    {
+      "slug": "dominion-energy-va",
+      "name": "Virginia Electric & Power Co",
+      "states": [
+        "VA"
+      ]
+    }
+  ]
+}
