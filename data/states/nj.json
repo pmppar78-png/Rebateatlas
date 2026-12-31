@@ -6,8 +6,8 @@
  "state_energy_office": "New Jersey Board of Public Utilities (NJBPU)",
  "state_energy_office_url": "https://www.nj.gov/bpu/",
  "income_thresholds": {
-  "low_income_80_ami": "For New Jersey, 80% of Area Median Income varies by county. In Essex County (Newark), 80% AMI for a family of four is approximately $79,900. In Bergen County, it is approximately $88,650.",
-  "moderate_income_150_ami": "For New Jersey, 150% of Area Median Income varies by county. In Essex County (Newark), 150% AMI for a family of four is approximately $149,800. In Bergen County, it is approximately $166,200."
+  "low_income_80_ami": "For New Jersey, 80% of Area Median Income varies by county. In Essex County (Newark), 80% AMI for a family of four is approximately $106,800. In Bergen County, it is approximately $108,400.",
+  "moderate_income_150_ami": "For New Jersey, 150% of Area Median Income varies by county. In Essex County (Newark), 150% AMI for a family of four is approximately $207,600. In Bergen County, it is approximately $208,650."
  },
  "net_metering": "New Jersey has strong net metering rules. Residential customers can net meter systems up to 10 MW. Customers receive a full retail rate credit for excess generation, carried forward monthly and trued up annually. New Jersey also has a successor solar incentive program (SREC-II/ADI) that provides additional compensation.",
  "state_tax_credits": [
@@ -33,7 +33,7 @@
    "amount": "Up to $1,000 for heat pumps, $500-$1,000 for HVAC upgrades, $250-$500 for insulation",
    "eligible_items": "High-efficiency HVAC systems, heat pumps, insulation, air sealing, duct sealing, ENERGY STAR windows",
    "details": "The NJ Clean Energy Program provides rebates for residential energy efficiency improvements funded through the Societal Benefits Charge on utility bills.",
-   "url": "https://njcleanenergy.com/residential/programs/programs"
+   "url": "https://njcleanenergy.com/"
   },
   {
    "name": "Successor Solar Incentive Program (SuSI) / ADI",
@@ -41,7 +41,7 @@
    "amount": "Fixed incentive payments per kWh of solar generation for 15 years (Administratively Determined Incentive)",
    "eligible_items": "Residential rooftop solar photovoltaic systems",
    "details": "The ADI program replaced the legacy SREC program and SREC-II transitional program. It provides a fixed, long-term incentive payment for solar energy generation.",
-   "url": "https://njcleanenergy.com/renewable-energy/programs/susi-program"
+   "url": "https://njcleanenergy.com/"
   },
   {
    "name": "Whole-House Pilot Program",

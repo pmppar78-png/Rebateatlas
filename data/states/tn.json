@@ -6,8 +6,8 @@
  "state_energy_office": "Tennessee Department of Environment and Conservation (TDEC) - Office of Energy Programs",
  "state_energy_office_url": "https://www.tn.gov/environment/program-areas/energy.html",
  "income_thresholds": {
-  "low_income_80_ami": "For Tennessee, 80% of Area Median Income varies by county. In Davidson County (Nashville), 80% AMI for a family of four is approximately $64,750. In Shelby County (Memphis), it is approximately $56,200.",
-  "moderate_income_150_ami": "For Tennessee, 150% of Area Median Income varies by county. In Davidson County (Nashville), 150% AMI for a family of four is approximately $121,400. In Shelby County (Memphis), it is approximately $105,350."
+  "low_income_80_ami": "For Tennessee, 80% of Area Median Income varies by county. In Davidson County (Nashville), 80% AMI for a family of four is approximately $92,900. In Shelby County (Memphis), it is approximately $74,150.",
+  "moderate_income_150_ami": "For Tennessee, 150% of Area Median Income varies by county. In Davidson County (Nashville), 150% AMI for a family of four is approximately $174,150. In Shelby County (Memphis), it is approximately $139,050."
  },
  "net_metering": "Tennessee does not have a statewide net metering mandate. The Tennessee Valley Authority (TVA) sets distributed generation policies for its local power companies. TVA's current program offers credits for excess solar generation at a rate that varies but is generally below the retail rate.",
  "state_tax_credits": [],
@@ -65,7 +65,7 @@
      "name": "TVA EnergyRight Rebates",
      "amount": "Up to $1,500 for heat pumps, $500 for insulation",
      "eligible_items": "Heat pumps, insulation, air sealing, duct sealing, smart thermostats, ENERGY STAR appliances",
-     "url": "https://www.kub.org/save-energy-and-money"
+     "url": "https://www.kub.org/"
     }
    ]
   }

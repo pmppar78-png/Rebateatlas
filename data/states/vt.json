@@ -6,8 +6,8 @@
  "state_energy_office": "Vermont Department of Public Service",
  "state_energy_office_url": "https://publicservice.vermont.gov/",
  "income_thresholds": {
-  "low_income_80_ami": "For Vermont, 80% of Area Median Income varies by county. In Chittenden County (Burlington), 80% AMI for a family of four is approximately $73,200. In Rutland County, it is approximately $60,400.",
-  "moderate_income_150_ami": "For Vermont, 150% of Area Median Income varies by county. In Chittenden County (Burlington), 150% AMI for a family of four is approximately $137,250. In Rutland County, it is approximately $113,250."
+  "low_income_80_ami": "For Vermont, 80% of Area Median Income varies by county. In Chittenden County (Burlington), 80% AMI for a family of four is approximately $99,750. In Rutland County, it is approximately $83,750.",
+  "moderate_income_150_ami": "For Vermont, 150% of Area Median Income varies by county. In Chittenden County (Burlington), 150% AMI for a family of four is approximately $185,100. In Rutland County, it is approximately $147,750."
  },
  "net_metering": "Vermont has a robust net metering program for systems up to 500 kW. Residential customers receive credit for excess generation at a rate that includes an adjustor based on siting and technology. Credits can be carried forward indefinitely. Vermont's net metering rules are among the most favorable in the country.",
  "state_tax_credits": [
@@ -68,7 +68,7 @@
      "name": "Residential Efficiency Programs",
      "amount": "Varies; coordinates with Efficiency Vermont rebates",
      "eligible_items": "Heat pumps, insulation, ENERGY STAR appliances, heat pump water heaters",
-     "url": "https://vermontelectric.coop/programs-services"
+     "url": "https://vermontelectric.coop/"
     }
    ]
   },
@@ -79,7 +79,7 @@
      "name": "BED Residential Rebates",
      "amount": "Additional incentives beyond Efficiency Vermont, varies by measure",
      "eligible_items": "Heat pumps, heat pump water heaters, insulation, weatherization, EV chargers",
-     "url": "https://www.burlingtonelectric.com/save-energy"
+     "url": "https://www.burlingtonelectric.com/"
     }
    ]
   }

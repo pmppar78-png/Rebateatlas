@@ -6,8 +6,8 @@
  "state_energy_office": "West Virginia Division of Energy",
  "state_energy_office_url": "https://energywv.org/",
  "income_thresholds": {
-  "low_income_80_ami": "For West Virginia, 80% of Area Median Income varies by county. In Kanawha County (Charleston), 80% AMI for a family of four is approximately $52,400. In Monongalia County (Morgantown), it is approximately $60,550.",
-  "moderate_income_150_ami": "For West Virginia, 150% of Area Median Income varies by county. In Kanawha County (Charleston), 150% AMI for a family of four is approximately $98,250. In Monongalia County (Morgantown), it is approximately $113,550."
+  "low_income_80_ami": "For West Virginia, 80% of Area Median Income varies by county. In Kanawha County (Charleston), 80% AMI for a family of four is approximately $64,650. In Monongalia County (Morgantown), it is approximately $82,400.",
+  "moderate_income_150_ami": "For West Virginia, 150% of Area Median Income varies by county. In Kanawha County (Charleston), 150% AMI for a family of four is approximately $121,200. In Monongalia County (Morgantown), it is approximately $154,500."
  },
  "net_metering": "West Virginia has a net metering law for systems up to 50 kW for residential customers. Customers receive credit at the retail rate for excess generation. However, the state has considered legislation to modify net metering compensation, and rules may vary by utility service territory.",
  "state_tax_credits": [],
@@ -18,7 +18,7 @@
    "amount": "Average expenditure of approximately $7,000 per home",
    "eligible_items": "Insulation, air sealing, heating system repair or replacement, windows, doors, health and safety improvements",
    "details": "Federally funded program for income-qualifying households at or below 200% of federal poverty level. Administered through community action agencies across West Virginia.",
-   "url": "https://oeo.wv.gov/Pages/weatherization.aspx"
+   "url": "https://energywv.org/"
   }
  ],
  "top_utilities": [

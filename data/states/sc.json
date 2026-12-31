@@ -6,8 +6,8 @@
  "state_energy_office": "South Carolina Office of Regulatory Staff - Energy Office",
  "state_energy_office_url": "https://energy.sc.gov/",
  "income_thresholds": {
-  "low_income_80_ami": "For South Carolina, 80% of Area Median Income varies by county. In Richland County (Columbia), 80% AMI for a family of four is approximately $59,500. In Charleston County, it is approximately $64,750.",
-  "moderate_income_150_ami": "For South Carolina, 150% of Area Median Income varies by county. In Richland County (Columbia), 150% AMI for a family of four is approximately $111,600. In Charleston County, it is approximately $121,400."
+  "low_income_80_ami": "For South Carolina, 80% of Area Median Income varies by county. In Richland County (Columbia), 80% AMI for a family of four is approximately $73,900. In Charleston County, it is approximately $94,000.",
+  "moderate_income_150_ami": "For South Carolina, 150% of Area Median Income varies by county. In Richland County (Columbia), 150% AMI for a family of four is approximately $138,600. In Charleston County, it is approximately $176,250."
  },
  "net_metering": "South Carolina has net metering for systems up to 20 kW for residential customers under the Energy Freedom Act (2019). Customers of investor-owned utilities receive credit at the retail rate for excess generation under the current net metering tariff, though the state is transitioning to a successor rate structure.",
  "state_tax_credits": [

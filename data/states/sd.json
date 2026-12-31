@@ -6,8 +6,8 @@
  "state_energy_office": "South Dakota Governor's Office of Economic Development",
  "state_energy_office_url": "https://sdgoed.com/",
  "income_thresholds": {
-  "low_income_80_ami": "For South Dakota, 80% of Area Median Income varies by county. In Minnehaha County (Sioux Falls), 80% AMI for a family of four is approximately $66,300. In Pennington County (Rapid City), it is approximately $59,050.",
-  "moderate_income_150_ami": "For South Dakota, 150% of Area Median Income varies by county. In Minnehaha County (Sioux Falls), 150% AMI for a family of four is approximately $124,350. In Pennington County (Rapid City), it is approximately $110,700."
+  "low_income_80_ami": "For South Dakota, 80% of Area Median Income varies by county. In Minnehaha County (Sioux Falls), 80% AMI for a family of four is approximately $94,950. In Pennington County (Rapid City), it is approximately $81,050.",
+  "moderate_income_150_ami": "For South Dakota, 150% of Area Median Income varies by county. In Minnehaha County (Sioux Falls), 150% AMI for a family of four is approximately $178,050. In Pennington County (Rapid City), it is approximately $151,950."
  },
  "net_metering": "South Dakota has a net metering policy for systems up to 100 kW. Investor-owned utilities are required to offer net metering, with customers receiving credit at the retail rate for excess generation. Credits carry forward monthly with an annual true-up.",
  "state_tax_credits": [],
@@ -57,7 +57,7 @@
      "name": "Residential Energy Efficiency Rebates",
      "amount": "Varies by measure",
      "eligible_items": "High-efficiency HVAC, insulation, ENERGY STAR appliances",
-     "url": "https://www.midamericanenergy.com/savings-and-efficiency"
+     "url": "https://www.midamericanenergy.com/"
     }
    ]
   }

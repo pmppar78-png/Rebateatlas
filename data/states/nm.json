@@ -6,8 +6,8 @@
  "state_energy_office": "New Mexico Energy, Minerals and Natural Resources Department (EMNRD)",
  "state_energy_office_url": "https://www.emnrd.nm.gov/ecmd/",
  "income_thresholds": {
-  "low_income_80_ami": "For New Mexico, 80% of Area Median Income varies by county. In Bernalillo County (Albuquerque), 80% AMI for a family of four is approximately $55,950. Rural counties may be lower.",
-  "moderate_income_150_ami": "For New Mexico, 150% of Area Median Income varies by county. In Bernalillo County (Albuquerque), 150% AMI for a family of four is approximately $104,900."
+  "low_income_80_ami": "For New Mexico, 80% of Area Median Income varies by county. In Bernalillo County (Albuquerque), 80% AMI for a family of four is approximately $80,300. Rural counties may be lower.",
+  "moderate_income_150_ami": "For New Mexico, 150% of Area Median Income varies by county. In Bernalillo County (Albuquerque), 150% AMI for a family of four is approximately $150,600."
  },
  "net_metering": "New Mexico has net metering rules for systems up to 80 MW. Residential customers receive full retail rate credit for excess generation. Credits carry forward month to month with an annual true-up, and any remaining credits are granted to the utility.",
  "state_tax_credits": [
@@ -33,7 +33,7 @@
    "amount": "Average expenditure of approximately $7,000 per home",
    "eligible_items": "Insulation, air sealing, heating system repair or replacement, windows, doors",
    "details": "Federally funded program for income-qualifying households at or below 200% of federal poverty level. Administered through community action agencies and non-profit organizations.",
-   "url": "https://housingnm.org/find-housing/weatherization"
+   "url": "https://housingnm.org/"
   }
  ],
  "top_utilities": [
@@ -61,7 +61,7 @@
      "name": "Residential Energy Efficiency Rebates",
      "amount": "Up to $600 for HVAC, $300 for insulation, $75 for smart thermostats",
      "eligible_items": "High-efficiency HVAC systems, insulation, duct sealing, smart thermostats",
-     "url": "https://www.epelectric.com/save-energy-money/new-mexico"
+     "url": "https://www.epelectric.com/"
     }
    ]
   },

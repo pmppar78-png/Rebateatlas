@@ -6,8 +6,8 @@
  "state_energy_office": "Ohio Development Services Agency - Office of Community Development",
  "state_energy_office_url": "https://www.energy.gov/cmei/scep/wap/weatherization-assistance-program",
  "income_thresholds": {
-  "low_income_80_ami": "For Ohio, 80% of Area Median Income varies by county. In Franklin County (Columbus), 80% AMI for a family of four is approximately $65,200. In Cuyahoga County (Cleveland), it is approximately $59,700.",
-  "moderate_income_150_ami": "For Ohio, 150% of Area Median Income varies by county. In Franklin County (Columbus), 150% AMI for a family of four is approximately $122,250. In Cuyahoga County (Cleveland), it is approximately $111,900."
+  "low_income_80_ami": "For Ohio, 80% of Area Median Income varies by county. In Franklin County (Columbus), 80% AMI for a family of four is approximately $89,200. In Cuyahoga County (Cleveland), it is approximately $84,000.",
+  "moderate_income_150_ami": "For Ohio, 150% of Area Median Income varies by county. In Franklin County (Columbus), 150% AMI for a family of four is approximately $167,250. In Cuyahoga County (Cleveland), it is approximately $157,500."
  },
  "net_metering": "Ohio has net metering rules for customer-owned generating facilities up to the customer's load. Customers receive credit at the retail rate for excess generation, carried forward to subsequent billing periods. Ohio law requires all electric distribution utilities to offer net metering.",
  "state_tax_credits": [],
@@ -18,7 +18,7 @@
    "amount": "Average expenditure of approximately $7,200 per home",
    "eligible_items": "Insulation, air sealing, heating system repair or replacement, windows, doors, health and safety improvements",
    "details": "Federally funded program for income-qualifying households at or below 200% of federal poverty level. Administered through local community action agencies across Ohio.",
-   "url": "https://development.ohio.gov/individual/energy-assistance/home-weatherization-assistance-program"
+   "url": "https://www.energy.gov/cmei/scep/wap/weatherization-assistance-program"
   },
   {
    "name": "Home Energy Assistance Program (HEAP)",
@@ -26,7 +26,7 @@
    "amount": "One-time assistance payment varies by household size and income",
    "eligible_items": "Heating and cooling bill assistance for income-qualifying households",
    "details": "Provides assistance with energy bills for eligible low-income Ohio residents. Eligibility is based on income at or below 175% of the federal poverty level.",
-   "url": "https://development.ohio.gov/individual/energy-assistance/heap"
+   "url": "https://www.energy.gov/cmei/scep/wap/weatherization-assistance-program"
   }
  ],
  "top_utilities": [

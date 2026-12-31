@@ -6,8 +6,8 @@
  "state_energy_office": "New York State Energy Research and Development Authority (NYSERDA)",
  "state_energy_office_url": "https://www.nyserda.ny.gov/",
  "income_thresholds": {
-  "low_income_80_ami": "For New York, 80% of Area Median Income varies significantly by county. In New York City (all five boroughs), 80% AMI for a family of four is approximately $90,850. Upstate in Monroe County (Rochester), it is approximately $63,900.",
-  "moderate_income_150_ami": "For New York, 150% of Area Median Income varies significantly by county. In New York City, 150% AMI for a family of four is approximately $170,350. In Monroe County (Rochester), it is approximately $119,800."
+  "low_income_80_ami": "For New York, 80% of Area Median Income varies significantly by county. In New York City (all five boroughs), 80% AMI for a family of four is approximately $135,700. Upstate in Monroe County (Rochester), it is approximately $85,600.",
+  "moderate_income_150_ami": "For New York, 150% of Area Median Income varies significantly by county. In New York City, 150% AMI for a family of four is approximately $156,450. In Monroe County (Rochester), it is approximately $160,500."
  },
  "net_metering": "New York transitioned from traditional net metering to the Value of Distributed Energy Resources (VDER) or Value Stack compensation for new solar installations. Under VDER, solar customers are compensated based on when and where they generate energy, including energy value, capacity value, environmental value, and demand reduction value. Legacy net metering customers retain retail-rate credits.",
  "state_tax_credits": [

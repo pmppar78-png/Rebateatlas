@@ -6,8 +6,8 @@
  "state_energy_office": "Washington State Department of Commerce - State Energy Office",
  "state_energy_office_url": "https://www.commerce.wa.gov/growing-the-economy/energy/",
  "income_thresholds": {
-  "low_income_80_ami": "For Washington, 80% of Area Median Income varies by county. In King County (Seattle), 80% AMI for a family of four is approximately $89,600. In Spokane County, it is approximately $61,200.",
-  "moderate_income_150_ami": "For Washington, 150% of Area Median Income varies by county. In King County (Seattle), 150% AMI for a family of four is approximately $168,000. In Spokane County, it is approximately $114,800."
+  "low_income_80_ami": "For Washington, 80% of Area Median Income varies by county. In King County (Seattle), 80% AMI for a family of four is approximately $116,650. In Spokane County, it is approximately $88,400.",
+  "moderate_income_150_ami": "For Washington, 150% of Area Median Income varies by county. In King County (Seattle), 150% AMI for a family of four is approximately $246,600. In Spokane County, it is approximately $165,750."
  },
  "net_metering": "Washington has net metering for systems up to 100 kW under state law (RCW 80.60). Customers receive credit at the retail rate for excess generation. Credits carry forward monthly, with an annual true-up in April where excess credits are granted to the utility. Washington does not have a state sales tax on solar installations (tax exemption for solar energy systems).",
  "state_tax_credits": [
@@ -62,7 +62,7 @@
      "name": "Seattle City Light HomeWise Weatherization",
      "amount": "Free weatherization improvements for income-qualifying customers (up to full cost of improvements)",
      "eligible_items": "Insulation, air sealing, duct sealing, lighting upgrades, and other energy efficiency measures for income-qualifying households",
-     "url": "https://www.seattle.gov/city-light/residential-services/home-energy-solutions/homewise-weatherization"
+     "url": "https://www.seattle.gov/city-light/residential-services/home-energy-solutions"
     },
     {
      "name": "Seattle City Light Rebates",
@@ -79,7 +79,7 @@
      "name": "Tacoma Power Residential Rebates",
      "amount": "Up to $1,500 for heat pumps, $500 for insulation, $100 for smart thermostats",
      "eligible_items": "Heat pumps, insulation, air sealing, duct sealing, heat pump water heaters, smart thermostats",
-     "url": "https://www.mytpu.org/save-money-energy/"
+     "url": "https://www.mytpu.org/"
     }
    ]
   }

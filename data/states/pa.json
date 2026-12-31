@@ -6,8 +6,8 @@
  "state_energy_office": "Pennsylvania Department of Environmental Protection - Energy Programs Office",
  "state_energy_office_url": "https://www.dep.pa.gov/Citizens/Energy/Pages/default.aspx",
  "income_thresholds": {
-  "low_income_80_ami": "For Pennsylvania, 80% of Area Median Income varies by county. In Philadelphia County, 80% AMI for a family of four is approximately $65,400. In Allegheny County (Pittsburgh), it is approximately $64,150.",
-  "moderate_income_150_ami": "For Pennsylvania, 150% of Area Median Income varies by county. In Philadelphia County, 150% AMI for a family of four is approximately $122,650. In Allegheny County (Pittsburgh), it is approximately $120,300."
+  "low_income_80_ami": "For Pennsylvania, 80% of Area Median Income varies by county. In Philadelphia County, 80% AMI for a family of four is approximately $98,150. In Allegheny County (Pittsburgh), it is approximately $88,300.",
+  "moderate_income_150_ami": "For Pennsylvania, 150% of Area Median Income varies by county. In Philadelphia County, 150% AMI for a family of four is approximately $184,050. In Allegheny County (Pittsburgh), it is approximately $165,600."
  },
  "net_metering": "Pennsylvania has net metering rules for systems up to 50 kW for residential customers. Customers receive credit at the full retail rate for excess generation. Credits carry forward at the price-to-compare rate and any annual excess is compensated at the price-to-compare rate.",
  "state_tax_credits": [],
@@ -54,7 +54,7 @@
      "name": "PPL Residential Rebate Programs",
      "amount": "Up to $500 for heat pumps, $300 for insulation, $100 for smart thermostats",
      "eligible_items": "High-efficiency HVAC, heat pumps, heat pump water heaters, smart thermostats, insulation",
-     "url": "https://www.pplelectric.com/save-energy-and-money/for-your-home.aspx"
+     "url": "https://www.pplelectric.com/"
     }
    ]
   },

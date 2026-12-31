@@ -6,8 +6,8 @@
  "state_energy_office": "Wyoming Energy Authority",
  "state_energy_office_url": "https://wyoenergy.org/",
  "income_thresholds": {
-  "low_income_80_ami": "For Wyoming, 80% of Area Median Income varies by county. In Laramie County (Cheyenne), 80% AMI for a family of four is approximately $61,600. In Natrona County (Casper), it is approximately $62,800.",
-  "moderate_income_150_ami": "For Wyoming, 150% of Area Median Income varies by county. In Laramie County (Cheyenne), 150% AMI for a family of four is approximately $115,500. In Natrona County (Casper), it is approximately $117,800."
+  "low_income_80_ami": "For Wyoming, 80% of Area Median Income varies by county. In Laramie County (Cheyenne), 80% AMI for a family of four is approximately $83,500. In Natrona County (Casper), it is approximately $79,600.",
+  "moderate_income_150_ami": "For Wyoming, 150% of Area Median Income varies by county. In Laramie County (Cheyenne), 150% AMI for a family of four is approximately $156,600. In Natrona County (Casper), it is approximately $149,250."
  },
  "net_metering": "Wyoming has a net metering law for systems up to 25 kW for residential customers. Investor-owned utilities must offer net metering. Customers receive credit at the retail rate for excess generation. However, Wyoming is one of the few states that has also imposed a fee on distributed generation systems.",
  "state_tax_credits": [],
@@ -29,13 +29,13 @@
      "name": "Wattsmart Residential Rebates",
      "amount": "Up to $1,000 for heat pumps, $300 for insulation, $100 for smart thermostats",
      "eligible_items": "High-efficiency heat pumps, central air conditioners, insulation, smart thermostats, heat pump water heaters",
-     "url": "https://www.rockymountainpower.net/savings-energy-choices/home/wyoming.html"
+     "url": "https://www.rockymountainpower.net/savings-energy-choices/home.html"
     },
     {
      "name": "Home Energy Savings",
      "amount": "Free online home energy assessment",
      "eligible_items": "Home energy evaluation with personalized recommendations",
-     "url": "https://www.rockymountainpower.net/savings-energy-choices/home/wyoming.html"
+     "url": "https://www.rockymountainpower.net/savings-energy-choices/home.html"
     }
    ]
   },

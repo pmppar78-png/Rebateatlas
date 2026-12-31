@@ -6,8 +6,8 @@
  "state_energy_office": "Virginia Department of Energy (Virginia Energy)",
  "state_energy_office_url": "https://energy.virginia.gov/",
  "income_thresholds": {
-  "low_income_80_ami": "For Virginia, 80% of Area Median Income varies significantly by locality. In Fairfax County (Northern Virginia), 80% AMI for a family of four is approximately $92,800. In Richmond City, it is approximately $64,700.",
-  "moderate_income_150_ami": "For Virginia, 150% of Area Median Income varies significantly by locality. In Fairfax County (Northern Virginia), 150% AMI for a family of four is approximately $174,000. In Richmond City, it is approximately $121,300."
+  "low_income_80_ami": "For Virginia, 80% of Area Median Income varies significantly by locality. In Fairfax County (Northern Virginia), 80% AMI for a family of four is approximately $106,800. In Richmond City, it is approximately $90,800.",
+  "moderate_income_150_ami": "For Virginia, 150% of Area Median Income varies significantly by locality. In Fairfax County (Northern Virginia), 150% AMI for a family of four is approximately $249,150. In Richmond City, it is approximately $170,250."
  },
  "net_metering": "Virginia has net metering for residential systems up to 25 kW under the Virginia Clean Economy Act framework. Customers receive credit at the retail rate for excess generation. Credits carry forward for up to 12 months. The state expanded net metering access and added provisions for shared solar programs.",
  "state_tax_credits": [
@@ -43,7 +43,7 @@
      "name": "Dominion Energy Home Energy Assessment",
      "amount": "Free in-home or online energy assessment",
      "eligible_items": "Comprehensive home energy evaluation with recommendations and free direct-install measures (LEDs, water-saving devices)",
-     "url": "https://www.dominionenergy.com/virginia/save-energy/home-energy-assessment"
+     "url": "https://www.dominionenergy.com/virginia/save-energy"
     },
     {
      "name": "Dominion Energy Income-Qualified Programs",
@@ -71,7 +71,7 @@
      "name": "Residential Rebate Programs",
      "amount": "Up to $300 for high-efficiency furnaces, $200 for water heaters, $50 for smart thermostats",
      "eligible_items": "High-efficiency natural gas furnaces, tankless water heaters, smart thermostats",
-     "url": "https://www.washingtongas.com/save-energy-money"
+     "url": "https://www.washingtongas.com/"
     }
    ]
   }
