@@ -1,96 +1,96 @@
 {
- "state_code": "GA",
- "state_name": "Georgia",
- "homes_hear_status": "HOMES: Open Now; HEAR: Open Now",
- "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Open Now. HEAR: Open Now. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
- "state_energy_office": "Georgia Environmental Finance Authority (GEFA)",
- "state_energy_office_url": "https://gefa.georgia.gov/",
- "income_thresholds": {
-  "low_income_80_ami": "For Georgia, 80% of Area Median Income varies by county. In Fulton County (Atlanta), 80% AMI for a family of four is approximately $94,250.",
-  "moderate_income_150_ami": "For Georgia, 150% of Area Median Income in Fulton County (Atlanta) for a family of four is approximately $176,700."
- },
- "net_metering": "Georgia does not have a statewide net metering mandate. Georgia Power offers a renewable and nonrenewable resource program for customers with solar (up to 10 kW for residential). Under the Georgia Power tariff, excess generation is credited at an avoided cost rate, which is significantly below retail. Some electric membership cooperatives (EMCs) offer their own distributed generation policies.",
- "state_tax_credits": [],
- "state_rebate_programs": [
-  {
-   "name": "Georgia Sales Tax Exemption for Solar Energy Equipment",
-   "administrator": "Georgia Department of Revenue",
-   "amount": "Exemption from state sales tax on solar energy equipment (state portion only)",
-   "eligible_items": "Solar photovoltaic panels and equipment",
-   "details": "Georgia provides a sales tax exemption for solar energy equipment purchased for residential use. Local sales taxes may still apply depending on the jurisdiction.",
-   "url": "https://dor.georgia.gov/"
+  "state_code": "GA",
+  "state_name": "Georgia",
+  "homes_hear_status": "HOMES: Open Now; HEAR: limited single-family reopening for electrical wiring and panel upgrades done with a HOMES project",
+  "homes_hear_details": "Georgia's Home Efficiency Rebates (HOMES) program is open for whole-home projects. Georgia's HEAR program has reopened for single-family homes only for electrical wiring and panel upgrades done with a HOMES project. The earlier $8,000 heat pump and $1,750 heat pump water heater amounts are not offered on their own. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
+  "state_energy_office": "Georgia Environmental Finance Authority (GEFA)",
+  "state_energy_office_url": "https://gefa.georgia.gov/",
+  "income_thresholds": {
+    "low_income_80_ami": "For Georgia, 80% of Area Median Income varies by county. In Fulton County (Atlanta), 80% AMI for a family of four is approximately $94,250.",
+    "moderate_income_150_ami": "For Georgia, 150% of Area Median Income in Fulton County (Atlanta) for a family of four is approximately $176,700."
   },
-  {
-   "name": "Weatherization Assistance Program",
-   "administrator": "Georgia Environmental Finance Authority (GEFA), through community action agencies",
-   "amount": "Average of approximately $5,000-$7,500 per home",
-   "eligible_items": "Insulation, air sealing, HVAC repair/replacement, duct sealing, window repair, lighting upgrades",
-   "details": "Federally funded program for income-qualifying households at or below 200% of federal poverty level.",
-   "url": "https://gefa.georgia.gov/"
-  }
- ],
- "top_utilities": [
-  {
-   "name": "Georgia Power (Southern Company)",
-   "programs": [
+  "net_metering": "Georgia Power does not credit exported solar at the retail rate. Under its RNR Instantaneous Netting program, excess solar sent to the grid is credited at the annual Solar Avoided Energy Cost rate, which was 3.2188 cents per kWh for 2026, plus an additional 4 cents per kWh approved by the Georgia Public Service Commission. Residential systems in that program can be up to 10 kW AC.",
+  "state_tax_credits": [],
+  "state_rebate_programs": [
     {
-     "name": "Home Energy Improvement Program (HEIP)",
-     "amount": "Free home energy assessment; rebates up to $2,000 for qualifying improvements",
-     "eligible_items": "Insulation, HVAC upgrades, duct sealing, air sealing, windows (requires home energy audit)",
-     "url": "https://www.georgiapower.com/residential/save-money-and-energy.html"
+      "name": "Georgia Sales Tax Exemption for Solar Energy Equipment",
+      "administrator": "Georgia Department of Revenue",
+      "amount": "Exemption from state sales tax on solar energy equipment (state portion only)",
+      "eligible_items": "Solar photovoltaic panels and equipment",
+      "details": "Georgia provides a sales tax exemption for solar energy equipment purchased for residential use. Local sales taxes may still apply depending on the jurisdiction.",
+      "url": "https://dor.georgia.gov/"
     },
     {
-     "name": "Residential Thermostat Rebate",
-     "amount": "Up to $50 for qualifying smart thermostats",
-     "eligible_items": "ENERGY STAR certified smart thermostats",
-     "url": "https://www.georgiapower.com/residential/save-money-and-energy.html"
+      "name": "Weatherization Assistance Program",
+      "administrator": "Georgia Environmental Finance Authority (GEFA), through community action agencies",
+      "amount": "Average of approximately $5,000-$7,500 per home",
+      "eligible_items": "Insulation, air sealing, HVAC repair/replacement, duct sealing, window repair, lighting upgrades",
+      "details": "Federally funded program for income-qualifying households at or below 200% of federal poverty level.",
+      "url": "https://gefa.georgia.gov/"
+    }
+  ],
+  "top_utilities": [
+    {
+      "name": "Georgia Power (Southern Company)",
+      "programs": [
+        {
+          "name": "Home Energy Improvement Program (HEIP)",
+          "amount": "Free home energy assessment; rebates up to $2,000 for qualifying improvements",
+          "eligible_items": "Insulation, HVAC upgrades, duct sealing, air sealing, windows (requires home energy audit)",
+          "url": "https://www.georgiapower.com/residential/save-money-and-energy.html"
+        },
+        {
+          "name": "Residential Thermostat Rebate",
+          "amount": "Up to $50 for qualifying smart thermostats",
+          "eligible_items": "ENERGY STAR certified smart thermostats",
+          "url": "https://www.georgiapower.com/residential/save-money-and-energy.html"
+        },
+        {
+          "name": "Appliance Recycling Program",
+          "amount": "$50 per qualifying unit picked up",
+          "eligible_items": "Old, working refrigerators and freezers",
+          "url": "https://www.georgiapower.com/residential/save-money-and-energy.html"
+        },
+        {
+          "name": "Residential Energy Efficiency Rebates",
+          "amount": "Varies by measure; up to $250 for HVAC tune-up, up to $500 for heat pump",
+          "eligible_items": "ENERGY STAR rated HVAC systems, heat pumps, water heaters, duct sealing",
+          "url": "https://www.georgiapower.com/residential/save-money-and-energy.html"
+        }
+      ]
     },
     {
-     "name": "Appliance Recycling Program",
-     "amount": "$50 per qualifying unit picked up",
-     "eligible_items": "Old, working refrigerators and freezers",
-     "url": "https://www.georgiapower.com/residential/save-money-and-energy.html"
+      "name": "Jackson EMC",
+      "programs": [
+        {
+          "name": "Right Choice Rebate Program",
+          "amount": "Varies; up to $600 for qualifying heat pumps",
+          "eligible_items": "Heat pumps, heat pump water heaters, smart thermostats, whole-house efficiency improvements",
+          "url": "https://www.jacksonemc.com/save-energy-money"
+        }
+      ]
     },
     {
-     "name": "Residential Energy Efficiency Rebates",
-     "amount": "Varies by measure; up to $250 for HVAC tune-up, up to $500 for heat pump",
-     "eligible_items": "ENERGY STAR rated HVAC systems, heat pumps, water heaters, duct sealing",
-     "url": "https://www.georgiapower.com/residential/save-money-and-energy.html"
-    }
-   ]
-  },
-  {
-   "name": "Jackson EMC",
-   "programs": [
+      "name": "Cobb EMC",
+      "programs": [
+        {
+          "name": "Residential Rebate Program",
+          "amount": "Varies by measure",
+          "eligible_items": "Heat pumps, ENERGY STAR appliances, smart thermostats, water heaters",
+          "url": "https://www.cobbemc.com/"
+        }
+      ]
+    },
     {
-     "name": "Right Choice Rebate Program",
-     "amount": "Varies; up to $600 for qualifying heat pumps",
-     "eligible_items": "Heat pumps, heat pump water heaters, smart thermostats, whole-house efficiency improvements",
-     "url": "https://www.jacksonemc.com/save-energy-money"
+      "name": "Walton EMC",
+      "programs": [
+        {
+          "name": "Energy Efficiency Rebates",
+          "amount": "Varies; up to $500 for heat pumps",
+          "eligible_items": "Heat pumps, heat pump water heaters, smart thermostats",
+          "url": "https://www.waltonemc.com/"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "name": "Cobb EMC",
-   "programs": [
-    {
-     "name": "Residential Rebate Program",
-     "amount": "Varies by measure",
-     "eligible_items": "Heat pumps, ENERGY STAR appliances, smart thermostats, water heaters",
-     "url": "https://www.cobbemc.com/"
-    }
-   ]
-  },
-  {
-   "name": "Walton EMC",
-   "programs": [
-    {
-     "name": "Energy Efficiency Rebates",
-     "amount": "Varies; up to $500 for heat pumps",
-     "eligible_items": "Heat pumps, heat pump water heaters, smart thermostats",
-     "url": "https://www.waltonemc.com/"
-    }
-   ]
-  }
- ]
+  ]
 }
