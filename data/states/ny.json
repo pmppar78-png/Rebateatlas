@@ -23,7 +23,7 @@
    "amount": "15-year exemption from any increase in property tax due to the installation of a solar or wind energy system",
    "eligible_items": "Solar photovoltaic systems, solar thermal systems, wind energy systems",
    "details": "Municipalities in New York may opt into this exemption. Most municipalities have adopted it, though some may opt out or impose a different exemption level.",
-   "url": "https://www.nyserda.ny.gov/All-Programs/NY-Sun/Solar-for-Your-Home/Financial-Support"
+   "url": "https://www.tax.ny.gov/research/property/assess/manuals/vol4/pt1/sec4_01/sec487.htm"
   }
  ],
  "state_rebate_programs": [
@@ -49,7 +49,7 @@
    "amount": "Up to $1,000-$15,000+ per home depending on system type and income",
    "eligible_items": "Air-source heat pumps, ground-source heat pumps, heat pump water heaters",
    "details": "NYSERDA provides incentives for the installation of clean heating and cooling systems as part of New York's Climate Act goals. Higher incentives are available for income-qualifying households.",
-   "url": "https://www.nyserda.ny.gov/All-Programs/Clean-Heat"
+   "url": "https://cleanheat.ny.gov/"
   }
  ],
  "top_utilities": [
