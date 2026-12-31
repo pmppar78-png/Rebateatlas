@@ -144,35 +144,50 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
   // Safe chat formatting: escape all text and rebuild only supported links and Markdown.
+  const decodeChatEntities = value => {
+    let text = String(value == null ? '' : value);
+    const map = { amp: '&', quot: '"', lt: '<', gt: '>', apos: "'", nbsp: ' ', ndash: '–', mdash: '—', lsquo: '‘', rsquo: '’', ldquo: '“', rdquo: '”', hellip: '…', middot: '·', sect: '§', copy: '©', reg: '®', trade: '™' };
+    for (let i = 0; i < 3; i++) {
+      const next = text.replace(/&(#x[0-9a-f]+|#\d+|[a-z][a-z0-9]*);/gi, (all, key) => {
+        if (key[0] === '#') {
+          const n = key[1].toLowerCase() === 'x' ? parseInt(key.slice(2), 16) : parseInt(key.slice(1), 10);
+          return n > 0 && n <= 0x10ffff && !(n >= 0xd800 && n <= 0xdfff) ? String.fromCodePoint(n) : all;
+        }
+        const k = key.toLowerCase();
+        return Object.prototype.hasOwnProperty.call(map, k) ? map[k] : all;
+      });
+      if (next === text) break;
+      text = next;
+    }
+    return text;
+  };
+
   const sanitizeAIContent = (text, options = {}) => {
     const source = String(text == null ? '' : text);
-    const decode = value => {
-      const map = { amp: '&', quot: '"', lt: '<', gt: '>', apos: "'", '#39': "'" };
-      return value.replace(/&(amp|quot|lt|gt|apos|#39);/g, (_, key) => map[key]);
-    };
+    const decode = value => decodeChatEntities(value);
     const makeLink = (href, label, rel = 'noopener noreferrer') => {
       let url;
       try {
         const value = decode(href).trim();
         if (/^\/(?!\/)/.test(value)) url = new URL(value, 'https://rebateatlas.org');
         else if (/^https:\/\//i.test(value)) url = new URL(value);
-        else return escapeHtml(label);
-      } catch (e) { return escapeHtml(label); }
-      if (url.protocol !== 'https:' || url.username || url.password) return escapeHtml(label);
-      if (/mosaic|sunpower|gumroad|weedmaps|leafly|dutchie/i.test(url.href)) return escapeHtml(label);
+        else return escapeHtml(decode(label));
+      } catch (e) { return escapeHtml(decode(label)); }
+      if (url.protocol !== 'https:' || url.username || url.password) return escapeHtml(decode(label));
+      if (/mosaic|sunpower|gumroad|weedmaps|leafly|dutchie/i.test(url.href)) return escapeHtml(decode(label));
       const tokens = rel.toLowerCase().trim().split(/\s+/).filter(Boolean);
       const whitelist = new Set(['noopener', 'noreferrer', 'nofollow', 'sponsored']);
-      if (tokens.some(token => !whitelist.has(token))) return escapeHtml(label);
+      if (tokens.some(token => !whitelist.has(token))) return escapeHtml(decode(label));
       // Sponsored links are rendered only by the shared provider helper.
-      if (tokens.includes('sponsored')) return escapeHtml(label);
+      if (tokens.includes('sponsored')) return escapeHtml(decode(label));
       if (options.allowedLinks) {
         const candidates = [url.href, url.pathname + url.search + url.hash];
-        if (!candidates.some(c => options.allowedLinks.has(c))) return escapeHtml(label);
+        if (!candidates.some(c => options.allowedLinks.has(c))) return escapeHtml(decode(label));
       }
       const internal = url.hostname === 'rebateatlas.org' || url.hostname === 'www.rebateatlas.org';
       const target = internal ? url.pathname + url.search + url.hash : url.href;
       const attrs = internal ? '' : ' target="_blank" rel="' + [...new Set([...tokens, 'noopener'])].join(' ') + '"';
-      return '<a href="' + escapeHtml(target) + '"' + attrs + '>' + inline(label) + '</a>';
+      return '<a href="' + escapeHtml(target) + '"' + attrs + '>' + inline(decode(label)) + '</a>';
     };
     const inline = value => escapeHtml(value)
       .replace(/\*\*([^*\n]+)\*\*/g, '<strong>$1</strong>')
@@ -192,7 +207,7 @@ document.addEventListener('DOMContentLoaded', () => {
       });
       if (rest.trim() || Object.keys(values).some(k => !['href','rel','target'].includes(k))) valid = false;
       const plain = label.replace(/<[^>]*>/g, '');
-      if (!valid || !values.href) return hold(escapeHtml(plain));
+      if (!valid || !values.href) return hold(escapeHtml(decode(plain)));
       return hold(makeLink(values.href, plain, values.rel === undefined ? 'noopener noreferrer' : values.rel));
     });
     cleanText = cleanText.replace(/\[([^\]\n]+)\]\(([^\s)]+)\)/g, (_, label, href) => hold(makeLink(href, label)));
@@ -236,7 +251,7 @@ document.addEventListener('DOMContentLoaded', () => {
           if (i) related.appendChild(document.createTextNode(' · '));
           const a = document.createElement('a');
           a.href = new URL(link.url).pathname;
-          a.textContent = link.title;
+          a.textContent = decodeChatEntities(link.title);
           related.appendChild(a);
         });
         messageEl.appendChild(related);
