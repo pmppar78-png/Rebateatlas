@@ -1,5 +1,8 @@
 import OpenAI from 'openai';
 import { createRequire } from 'module';
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
 const require = createRequire(import.meta.url);
 const ZIP_LOOKUP = require('../../data/zip-lookup.json');
 
@@ -78,82 +81,392 @@ function getStateFromZip(zip) {
   return result ? result.state : null;
 }
 
-// Build a state-level data prompt for AI fallback when ZIP data is unavailable
-function buildStatePrompt(stateData) {
-  const stateName = String(stateData.state_name || '');
-  const stateCode = String(stateData.state_code || '');
-  let prompt = `\nSTATE-LEVEL REBATE DATA FOR ${stateName.toUpperCase()} (${stateCode}):\n`;
 
-  // HOMES/HEAR status
-  const status = String(stateData.homes_hear_status || 'unknown');
-  prompt += `\nHOMES/HEAR Program Status: ${status}\n`;
-  if (stateData.homes_hear_details) {
-    prompt += `Details: ${String(stateData.homes_hear_details)}\n`;
-  }
+// --- Verified rebate data ---
+const dataCache = new Map();
+const DATA_TTL = 5 * 60 * 1000;
 
-  // State energy office
-  if (stateData.state_energy_office) {
-    prompt += `\nState Energy Office: ${String(stateData.state_energy_office)}`;
-    if (stateData.state_energy_office_url) prompt += ` (${String(stateData.state_energy_office_url)})`;
-    prompt += '\n';
-  }
+function dataRoots() {
+  const roots = [
+    path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../data'),
+    path.resolve(process.cwd(), 'data')
+  ];
+  if (process.env.LAMBDA_TASK_ROOT) roots.push(path.resolve(process.env.LAMBDA_TASK_ROOT, 'data'));
+  return [...new Set(roots)];
+}
 
-  // Income thresholds
-  if (stateData.income_thresholds) {
-    prompt += `\nIncome Thresholds:\n`;
-    if (stateData.income_thresholds.low_income_80_ami) {
-      prompt += `- Low Income (80% AMI): ${String(stateData.income_thresholds.low_income_80_ami)}\n`;
-    }
-    if (stateData.income_thresholds.moderate_income_150_ami) {
-      prompt += `- Moderate Income (150% AMI): ${String(stateData.income_thresholds.moderate_income_150_ami)}\n`;
-    }
-  }
+function dataOrigin(req) {
+  try {
+    const u = new URL(req.url);
+    if (u.origin === 'https://rebateatlas.org' || u.origin === 'https://www.rebateatlas.org' ||
+        /^https:\/\/[a-z0-9-]+--rebateatlas\.netlify\.app$/.test(u.origin)) return u.origin;
+  } catch (e) { /* use production */ }
+  return 'https://rebateatlas.org';
+}
 
-  // Net metering
-  if (stateData.net_metering) {
-    prompt += `\nNet Metering: ${String(stateData.net_metering)}\n`;
-  }
-
-  // State tax credits
-  if (stateData.state_tax_credits && Array.isArray(stateData.state_tax_credits) && stateData.state_tax_credits.length > 0) {
-    prompt += `\nState Tax Credits:\n`;
-    for (const credit of stateData.state_tax_credits) {
-      prompt += `- ${String(credit.name || '')}: ${String(credit.amount || '')}`;
-      if (credit.eligible_items) prompt += ` | Items: ${String(credit.eligible_items)}`;
-      if (credit.details) prompt += ` | ${String(credit.details)}`;
-      prompt += '\n';
+async function loadData(file, origin) {
+  const key = origin + '/' + file;
+  const hit = dataCache.get(key);
+  if (hit && hit.expires > Date.now()) return hit.value;
+  let value = null;
+  for (const root of dataRoots()) {
+    try {
+      value = JSON.parse(await fs.promises.readFile(path.join(root, file), 'utf8'));
+      break;
+    } catch (e) {
+      if (e.code !== 'ENOENT') console.warn('Could not read data file:', file, e.message);
     }
   }
-
-  // State rebate programs
-  if (stateData.state_rebate_programs && Array.isArray(stateData.state_rebate_programs) && stateData.state_rebate_programs.length > 0) {
-    prompt += `\nState Rebate Programs:\n`;
-    for (const prog of stateData.state_rebate_programs) {
-      prompt += `- ${String(prog.name || '')}: ${String(prog.amount || '')}`;
-      if (prog.administrator) prompt += ` | Admin: ${String(prog.administrator)}`;
-      if (prog.eligible_items) prompt += ` | Items: ${String(prog.eligible_items)}`;
-      if (prog.url) prompt += ` | Official page: ${String(prog.url)}`;
-      prompt += '\n';
+  if (value === null) {
+    try {
+      const res = await fetch(origin + '/data/' + file, { signal: AbortSignal.timeout(3000) });
+      if (res.ok) value = await res.json();
+    } catch (e) {
+      console.warn('Could not fetch data file:', file, e.message);
     }
   }
+  if (value !== null) dataCache.set(key, { value, expires: Date.now() + DATA_TTL });
+  return value;
+}
 
-  // Top utilities
-  if (stateData.top_utilities && Array.isArray(stateData.top_utilities) && stateData.top_utilities.length > 0) {
-    prompt += `\nTop Utility Programs:\n`;
-    for (const util of stateData.top_utilities) {
-      prompt += `${String(util.name || '')}:\n`;
-      if (util.programs && Array.isArray(util.programs)) {
-        for (const prog of util.programs) {
-          prompt += `  - ${String(prog.name || '')}: ${String(prog.amount || '')}`;
-          if (prog.eligible_items) prompt += ` | Items: ${String(prog.eligible_items)}`;
-          if (prog.url) prompt += ` | Official page: ${String(prog.url)}`;
-          prompt += '\n';
+async function loadUtilities(origin) {
+  for (const root of dataRoots()) {
+    try {
+      const dir = path.join(root, 'utilities');
+      const names = (await fs.promises.readdir(dir)).filter(n => /^[a-z0-9._-]+\.json$/i.test(n)).sort();
+      const out = [];
+      for (const name of names) {
+        try {
+          out.push({ file: name, value: JSON.parse(await fs.promises.readFile(path.join(dir, name), 'utf8')) });
+        } catch (e) {
+          console.warn('Could not read utility file:', name, e.message);
+        }
+      }
+      return out;
+    } catch (e) {
+      if (e.code !== 'ENOENT') console.warn('Could not read utility directory:', e.message);
+    }
+  }
+  // Fallback for deployments where the optional directory was not bundled:
+  // discover utility pages through the published sitemap.
+  const key = origin + '/utility-fallback';
+  const hit = dataCache.get(key);
+  if (hit && hit.expires > Date.now()) return hit.value;
+  const out = [];
+  try {
+    const res = await fetch(origin + '/sitemap.xml', { signal: AbortSignal.timeout(3000) });
+    if (res.ok) {
+      const xml = await res.text();
+      const slugs = [...new Set([...xml.matchAll(/<loc>https:\/\/rebateatlas\.org\/utilities\/([a-z0-9-]+)\/<\/loc>/g)].map(m => m[1]))];
+      for (let i = 0; i < slugs.length; i += 20) {
+        const batch = await Promise.all(slugs.slice(i, i + 20).map(async slug => {
+          const value = await loadData('utilities/' + slug + '.json', origin);
+          return value ? { file: slug + '.json', value } : null;
+        }));
+        out.push(...batch.filter(Boolean));
+      }
+    }
+  } catch (e) {
+    console.warn('Could not discover utility data:', e.message);
+  }
+  dataCache.set(key, { value: out, expires: Date.now() + DATA_TTL });
+  return out;
+}
+
+function escapeRegex(s) {
+  return s.replace(/[.*+?^$()|[\]\\]/g, '\\$&');
+}
+
+function normalizeZip(value) {
+  if (typeof value !== 'string' && typeof value !== 'number') return '';
+  const m = String(value).trim().match(/^(\d{5})(?:-\d{4})?$/);
+  return m ? m[1] : '';
+}
+
+function locateInText(text, states) {
+  const found = [];
+  const zipRe = /(^|[^\w$.,#-])(\d{5})(?:-\d{4})?(?!\w|,\d|\.\d)/g;
+  let m;
+  while ((m = zipRe.exec(text)) !== null) {
+    const index = m.index + m[1].length;
+    const tail = text.slice(index + m[0].length - m[1].length);
+    // Ignore amounts such as "14000 dollars" or "10000 kWh".
+    if (/^\s*(?:dollars|usd|kwh|kw|watts|btu|sq\.?\s*f(?:ee)?t|square|people|homes|%)\b/i.test(tail)) continue;
+    found.push({ index, end: index + 5, zip: m[2] });
+  }
+  const aliases = [];
+  for (const s of states) {
+    aliases.push([s.name, s.code]);
+    if (s.code === 'DC') {
+      for (const n of ['Washington, D.C.', 'Washington D.C.', 'Washington DC', 'District of Columbia', 'Washington, DC', 'D.C.']) aliases.push([n, 'DC']);
+    }
+  }
+  aliases.sort((a, b) => b[0].length - a[0].length);
+  const used = [];
+  for (const [name, code] of aliases) {
+    const re = new RegExp('(?<![A-Za-z])' + escapeRegex(name).replace(/\\ /g, '\\s+') + '(?![A-Za-z])', 'gi');
+    while ((m = re.exec(text)) !== null) {
+      const start = m.index, end = start + m[0].length;
+      if (used.some(u => start < u.end && end > u.start)) continue;
+      used.push({ start, end });
+      found.push({ index: start, end, state: code });
+    }
+  }
+  const dc = /(?<![A-Za-z])DC(?![A-Za-z])/g;
+  while ((m = dc.exec(text)) !== null) {
+    if (!used.some(u => m.index >= u.start && m.index < u.end)) found.push({ index: m.index, end: m.index + 2, state: 'DC' });
+  }
+  for (const s of states) {
+    if (s.code === 'DC') continue;
+    // Uppercase postal abbreviations, only when used as a location.
+    const re = new RegExp('(?:\\b(?:in|from|near|across|for)\\s+|,\\s*|\\bstate\\s*[:=]?\\s*)(' + s.code + ')(?![A-Za-z])|^\\s*(' + s.code + ')\\s*[?.!]?\\s*$', 'g');
+    while ((m = re.exec(text)) !== null) {
+      const index = m.index + m[0].lastIndexOf(s.code);
+      if (used.some(u => index >= u.start && index < u.end)) continue;
+      // "HEAR" etc. are excluded by word boundaries; avoid HEAR/HOMES.
+      found.push({ index, end: index + 2, state: s.code });
+    }
+  }
+  found.sort((a, b) => a.index - b.index);
+  if (!found.length) return null;
+  const last = found[found.length - 1];
+  // Prefer a ZIP within the same message when it accompanies a state name.
+  const zips = found.filter(f => f.zip);
+  if (zips.length && !last.zip) {
+    const z = zips[zips.length - 1];
+    const zs = lookupZip(z.zip);
+    if (zs && states.some(s => s.code === last.state && (s.name.toUpperCase() === zs.state.toUpperCase() || s.code === zs.state.toUpperCase()))) return z;
+  }
+  return last;
+}
+
+function stateCodeFromParam(value, states) {
+  if (typeof value !== 'string' || !value.trim()) return '';
+  const v = value.trim().toLowerCase();
+  if (['washington, d.c.', 'washington d.c.', 'washington dc', 'washington-d-c'].includes(v)) return 'DC';
+  const s = states.find(x => x.code.toLowerCase() === v || x.name.toLowerCase() === v || x.slug === v);
+  return s ? s.code : '';
+}
+
+function utilityMatchesState(record, state, depth = 0) {
+  if (!record || typeof record !== 'object' || depth > 2) return false;
+  if (Array.isArray(record)) return record.some(r => {
+    if (typeof r === 'string') return r.toLowerCase() === state.code.toLowerCase() || r.toLowerCase() === state.name.toLowerCase() || r.toLowerCase() === state.slug;
+    return utilityMatchesState(r, state, depth + 1);
+  });
+  for (const k of ['state', 'states', 'state_code', 'stateCode', 'state_codes', 'stateCodes', 'abbr', 'abbreviation', 'primaryState', 'primary_state', 'state_name', 'stateName', 'state_slug', 'stateSlug', 'statesServed', 'states_served', 'serviceStates', 'service_states', 'territory_states']) {
+    if (!(k in record)) continue;
+    const v = record[k];
+    if (typeof v === 'string') {
+      if (v.toLowerCase() === state.code.toLowerCase() || v.toLowerCase() === state.name.toLowerCase() || v.toLowerCase() === state.slug) return true;
+    } else if (v && typeof v === 'object') {
+      if (utilityMatchesState(v, state, depth + 1)) return true;
+      if (!Array.isArray(v)) {
+        for (const x of [v.code, v.name, v.slug]) {
+          if (typeof x === 'string' && [state.code, state.name, state.slug].some(y => y && y.toLowerCase() === x.toLowerCase())) return true;
         }
       }
     }
   }
+  if (record.utility && typeof record.utility === 'object') return utilityMatchesState(record.utility, state, depth + 1);
+  return false;
+}
 
-  return prompt;
+function mentioned(text, value) {
+  if (typeof value !== 'string' || value.trim().length < 2) return false;
+  return new RegExp('(?<![A-Za-z0-9])' + escapeRegex(value.trim()) + '(?![A-Za-z0-9])', 'i').test(text);
+}
+
+function namedUtility(text, record, file = '') {
+  if (!record || typeof record !== 'object') return false;
+  const names = [record.name, record.utility_name, record.utilityName, record.shortName, record.short_name];
+  if (typeof record.utility === 'string') names.push(record.utility);
+  else if (record.utility && typeof record.utility === 'object') names.push(record.utility.name);
+  if (Array.isArray(record.aliases)) names.push(...record.aliases);
+  if (typeof record.name === 'string') {
+    names.push(record.name.replace(/\s*\(.*?\)\s*/g, ' ').trim());
+    const p = record.name.match(/\((.*?)\)/);
+    if (p && p[1].length <= 20 && !/territory/i.test(p[1])) names.push(p[1]);
+  }
+  return names.some(n => mentioned(text, n));
+}
+
+function buildAmi(ami, state, zip) {
+  if (!ami) return { available: false };
+  const factors = ami.household_size_factors || [0.7, 0.8, 0.9, 1, 1.08, 1.16, 1.24, 1.32];
+  const round50 = n => Math.round(n / 50) * 50;
+  const base = {
+    fiscal_year: ami.fiscal_year,
+    effective: ami.effective,
+    source: ami.sources && ami.sources.hud_page,
+    note: '80% and 150% AMI are calculated from HUD median family income, as in the Rebate Atlas AMI calculator. HUD published low-income limits may differ because HUD caps those limits.'
+  };
+  const areaRecord = (a, full) => {
+    const lines = size => {
+      const mfi = a[3] * factors[size - 1];
+      return {
+        household_size: size,
+        median_family_income: round50(mfi),
+        ami_80: round50(mfi * 0.8),
+        ami_150: round50(mfi * 1.5),
+        hud_low_income_limit: a[3 + size]
+      };
+    };
+    return {
+      state: a[0], area: a[1], hud_area: a[2],
+      income_lines: (full ? [1, 2, 3, 4, 5, 6, 7, 8] : [1, 4]).map(lines)
+    };
+  };
+  if (zip && ami.zip && Array.isArray(ami.zip[zip])) {
+    return { ...base, mapping: 'exact ZIP code', areas: ami.zip[zip].map(i => ami.areas[i]).filter(Boolean).map(a => areaRecord(a, true)) };
+  }
+  const indices = (ami.states && ami.states[state.code]) || [];
+  const areas = indices.map(i => ami.areas[i]).filter(Boolean);
+  const examples = new Set((state.ami_examples_family4 || []).map(a => a.area));
+  let selected = areas.filter(a => examples.has(a[1]));
+  if (!selected.length) selected = areas.slice(0, 3);
+  return {
+    ...base,
+    mapping: zip ? 'ZIP code is not in the exact ZIP crosswalk; state examples only' : 'state examples; give a ZIP code for county-specific income lines',
+    area_count_in_state: areas.length,
+    median_family_income_4person_range: areas.length ? [Math.min(...areas.map(a => a[3])), Math.max(...areas.map(a => a[3]))] : null,
+    areas: selected.map(a => areaRecord(a, false))
+  };
+}
+
+async function buildLocationContext(req, body, messages) {
+  const origin = dataOrigin(req);
+  const [rebates, ami, utilityFiles] = await Promise.all([
+    loadData('rebates-2027.json', origin),
+    loadData('tools/ami-fy2026.json', origin),
+    loadUtilities(origin)
+  ]);
+  if (!rebates || !Array.isArray(rebates.states)) {
+    return '\nNOTE: Verified local rebate data could not be loaded. Do not invent state, utility or income figures.\n';
+  }
+  const states = rebates.states;
+  const general = {
+    dataset: rebates.dataset,
+    last_verified: rebates.last_verified,
+    federal: rebates.federal,
+    sources: rebates.sources ? { homes_hear: rebates.sources.homes_hear, federal_credits: rebates.sources.federal_credits } : undefined
+  };
+  let zip = '';
+  let code = '';
+  const userMessages = messages.filter(m => m.role === 'user');
+  for (let i = userMessages.length - 1; i >= 0; i--) {
+    const loc = locateInText(userMessages[i].content, states);
+    if (loc) {
+      if (loc.zip) zip = loc.zip;
+      else code = loc.state;
+      break;
+    }
+  }
+  if (!zip && !code) {
+    zip = normalizeZip(body.zip);
+    if (!zip) code = stateCodeFromParam(body.state, states);
+  }
+
+  const latest = userMessages.length ? userMessages[userMessages.length - 1].content : '';
+  const flattenUtilities = utilityFiles.flatMap(({ file, value }) => {
+    const list = Array.isArray(value) ? value : (value && Array.isArray(value.utilities) ? value.utilities : [value]);
+    return list.filter(v => v && typeof v === 'object').map(value => ({ file, value }));
+  });
+
+  // A named utility can identify a state when only one state has that utility.
+  if (!zip && !code && latest) {
+    const candidates = states.filter(s =>
+      (s.utilities || []).some(u => namedUtility(latest, u)) ||
+      flattenUtilities.some(u => utilityMatchesState(u.value, s) && namedUtility(latest, u.value, u.file))
+    );
+    if (candidates.length === 1) code = candidates[0].code;
+  }
+
+  let zipInfo = null;
+  if (zip) {
+    zipInfo = lookupZip(zip);
+    const exact = ami && ami.zip && Array.isArray(ami.zip[zip]) ? ami.zip[zip].map(i => ami.areas[i]).filter(Boolean) : [];
+    const prefix = rebates.zip3_to_state && rebates.zip3_to_state[zip.slice(0, 3)];
+    code = (exact.length && exact[0][0]) || (typeof prefix === 'string' ? prefix : '') || (zipInfo && zipInfo.state) || '';
+    code = stateCodeFromParam(code, states) || code;
+  }
+  const state = states.find(s => s.code === code);
+  if (!state) {
+    const note = zip ? '\nNOTE: The user provided ZIP ' + zip + ', but no matching state record is available. Ask for a valid U.S. ZIP code or state and do not invent local programs.\n' : '';
+    return safeSerializeForPrompt(general, 'REBATE ATLAS FEDERAL') + note;
+  }
+
+  const stateFile = await loadData('states/' + state.code.toLowerCase() + '.json', origin);
+  const conversationText = userMessages.slice().reverse().map(m => m.content);
+  let searchText = latest;
+  const dedicatedAll = flattenUtilities.filter(u => utilityMatchesState(u.value, state));
+  const hasNamed = text => (state.utilities || []).some(u => namedUtility(text, u)) || dedicatedAll.some(u => utilityMatchesState(u.value, state) && namedUtility(text, u.value, u.file));
+  if (!hasNamed(searchText)) {
+    for (const text of conversationText) {
+      if (hasNamed(text)) { searchText = text; break; }
+    }
+  }
+  const dedicated = dedicatedAll.map(u => ({ ...u, named: namedUtility(searchText, u.value, u.file) }));
+  dedicated.sort((a, b) => Number(b.named) - Number(a.named));
+
+  // Keep prompts bounded while giving named utilities priority.
+  const selectedDedicated = [];
+  let budget = 16000;
+  const otherUtilityPages = [];
+  for (const u of dedicated) {
+    const size = JSON.stringify(u.value).length;
+    if (size <= budget) {
+      selectedDedicated.push(u.value);
+      budget -= size;
+    } else {
+      otherUtilityPages.push({
+        name: u.value.name || u.value.utility_name || u.file.replace(/\.json$/, ''),
+        slug: u.value.slug || u.file.replace(/\.json$/, ''),
+        summary: u.value.answerBox || u.value.answer_box || u.value.summary || undefined
+      });
+    }
+  }
+
+  const utilities = [...(state.utilities || [])].sort((a, b) => Number(namedUtility(searchText, b)) - Number(namedUtility(searchText, a)));
+  const supplementary = {};
+  if (stateFile) {
+    for (const [k, v] of Object.entries(stateFile)) {
+      if (['state_code', 'state_name'].includes(k)) continue;
+      if (zip && k === 'income_thresholds') continue;
+      if (k === 'top_utilities' && JSON.stringify(v) === JSON.stringify(state.utilities)) continue;
+      if (k === 'state_rebate_programs' && JSON.stringify(v) === JSON.stringify(state.state_programs)) continue;
+      if (k === 'net_metering' && v === state.net_metering) continue;
+      supplementary[k] = v;
+    }
+  }
+  const electricity = rebates.residential_electricity_price_usd_per_kwh;
+  const context = {
+    ...general,
+    location: {
+      zip: zip || undefined,
+      city: zipInfo && zipInfo.city ? zipInfo.city : undefined,
+      state: state.name,
+      state_code: state.code,
+      note: zipInfo ? 'City is the representative city for this three-digit ZIP prefix; it may not be the exact ZIP city.' : undefined
+    },
+    hear_homes: {
+      HEAR: { status: state.hear_label || state.hear_status, note: state.hear_note || undefined },
+      HOMES: { status: state.homes_label || state.homes_status, note: state.homes_note || undefined }
+    },
+    state: { ...state, utilities },
+    state_details: supplementary,
+    dedicated_utility_records: selectedDedicated,
+    other_utility_records: otherUtilityPages.length ? otherUtilityPages : undefined,
+    ami: buildAmi(ami, state, zip),
+    electricity_price: electricity && electricity.by_state && electricity.by_state[state.code] != null ? {
+      usd_per_kwh: electricity.by_state[state.code], year: electricity.year, source: electricity.source
+    } : undefined
+  };
+  return safeSerializeForPrompt(context, 'MATCHED LOCATION') +
+    '\nIMPORTANT: Use the matched location data above for specific guidance. Cite actual program names, amounts and official URLs from this data. ' +
+    'A ZIP code does not by itself confirm which utility serves the home; ask the user to check their bill. ' +
+    'If a ZIP maps to more than one income area, explain that the applicable area depends on the county. ' +
+    'When dedicated utility records differ from general state records, prefer the dedicated utility record and its dates.\n';
 }
 
 // --- Conversation Summarization (rolling window with compression) ---
@@ -233,9 +546,7 @@ export default async (req, context) => {
     const openai = new OpenAI({ apiKey });
 
     const body = await req.json();
-    const userMessages = body.messages || [];
-    const zip = body.zip || '';
-    const stateParam = body.state || '';
+    const userMessages = (body && body.messages) || [];
 
     // Input validation: limit conversation length and message size
     const MAX_MESSAGES = 20;
@@ -266,54 +577,7 @@ export default async (req, context) => {
     // Compress conversation to reduce token usage
     const compressedMessages = compressConversation(sanitizedMessages);
 
-    // Resolve ZIP code location from consolidated lookup database (covers all US ZIPs)
-    let stateDataSection = '';
-    let stateDataFound = false;
-    let resolvedStateCode = '';
-    let resolvedCity = '';
-    let zipRecognized = false;
-
-    if (/^\d{5}$/.test(zip)) {
-      const zipInfo = lookupZip(zip);
-      if (zipInfo) {
-        resolvedCity = zipInfo.city;
-        resolvedStateCode = zipInfo.state;
-        zipRecognized = true;
-      }
-    }
-
-    // Fall back to client-provided state parameter if ZIP lookup didn't resolve
-    if (!resolvedStateCode && /^[A-Z]{2}$/i.test(stateParam)) {
-      resolvedStateCode = stateParam.toUpperCase();
-    }
-
-    // Fetch state-level data (the ground truth for rebate programs)
-    if (resolvedStateCode) {
-      try {
-        const stateRes = await fetch(`${siteUrl}/data/states/${resolvedStateCode.toLowerCase()}.json`);
-        if (stateRes.ok) {
-          const stateData = await stateRes.json();
-          stateDataSection = buildStatePrompt(stateData);
-          stateDataFound = true;
-        }
-      } catch (e) {
-        console.warn('Could not fetch state data:', e.message);
-      }
-    }
-
-    // Build ZIP context instruction
-    let zipInstruction = '';
-    if (zip && /^\d{5}$/.test(zip)) {
-      if (zipRecognized && stateDataFound) {
-        zipInstruction = `\nUSER LOCATION: ZIP ${zip} — ${resolvedCity}, ${resolvedStateCode}\n${stateDataSection}\nIMPORTANT: The user is located in ${resolvedCity}, ${resolvedStateCode} (ZIP ${zip}). Use the state-level rebate data above to provide specific, accurate guidance. Reference actual program names, amounts, and utility programs from the data. Personalize your response by mentioning their city (${resolvedCity}) when relevant. Also suggest they contact their local utility for additional city-specific programs.\n`;
-      } else if (stateDataFound) {
-        zipInstruction = `\n${stateDataSection}\nIMPORTANT: The user provided ZIP ${zip}. The state-level data above contains real programs, incentives, and utility rebates for their state. Use this data to provide state-specific guidance. Reference actual program names, amounts, and utility programs from the data. Also suggest they contact their local utility for additional local programs.\n`;
-      } else {
-        zipInstruction = `\nNOTE: The user provided ZIP code ${zip}, but we do not have specific local or state rebate data for this area. Provide general federal guidance (HOMES and HEAR where the state has launched them; 25C/25D only for work completed in 2025 or earlier) and suggest they check their state energy office and local utility website for state and utility-specific programs. Do NOT invent or hallucinate local program details.\nEXAMPLES:\n- WRONG: "Your area offers a $5,000 Solar Incentive Fund" (invented program)\n- CORRECT: "I don't have specific local rebate data for your ZIP code, but here are the federal programs you may qualify for."\n- WRONG: "The XYZ Utility Company offers a $2,000 heat pump rebate" (invented utility program)\n- CORRECT: "I recommend checking with your local utility company for any available rebates."\n`;
-      }
-    } else if (stateDataFound) {
-      zipInstruction = `\n${stateDataSection}\nIMPORTANT: The user is asking about their state. Use the state-level data above to provide specific guidance about their state's programs, incentives, and utility rebates. Reference actual program names and amounts from the data.\n`;
-    }
+    const zipInstruction = await buildLocationContext(req, body, sanitizedMessages);
 
     const systemPrompt = `You are Rebate Atlas AI, a friendly assistant helping US households understand energy-efficiency rebates, tax credits, and incentives.
 
@@ -321,7 +585,7 @@ CORE BEHAVIOR:
 1. Ask concise follow-up questions if needed (ZIP code, home type, ownership status).
 2. Explain federal, state, and utility incentives in plain English with realistic dollar ranges.
 CURRENT FEDERAL FACTS (checked December 31, 2026, for 2027 projects): Under the One Big Beautiful Bill Act, the 25C Energy Efficient Home Improvement Credit does not apply to property placed in service after Dec 31, 2025, and the 25D Residential Clean Energy Credit (solar, batteries, geothermal) does not apply to expenditures made after Dec 31, 2025. Work completed in 2025 or earlier can still be claimed on Form 5695 (amended returns for missed years). The 30C EV charger credit ended for property placed in service after June 30, 2026, and the 30D/25E EV credits ended for vehicles acquired after Sept 30, 2025. For 2026 and 2027 projects, focus on state and utility rebates and the state-run HEAR and HOMES rebates (launched only in some states; usually require approval before work starts).
-3. Recommend only official program sources: government, state energy office, utility and ENERGY STAR program pages, plus Rebate Atlas tools and guides. Rebate Atlas has no active affiliate partnerships or paid partners.
+3. Recommend only official program sources: government, state energy office, utility and ENERGY STAR program pages, plus Rebate Atlas tools and guides. Rebate Atlas currently has no active affiliate partnerships.
 ${zipInstruction}
 LINK RULES:
 - Link only to official program pages (federal, state, local government, utility, ENERGY STAR) and to Rebate Atlas pages and tools.

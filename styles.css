@@ -1578,3 +1578,30 @@ html body footer.site-footer nav.footer-nav a:hover,
 html body footer.site-footer nav.footer-nav a:focus {
   text-decoration: underline !important;
 }
+
+/* Readable links in amber update callouts, including every interaction state */
+html body .update-box a,
+html body .update-box a:link {
+  color: #7ee8ff !important;
+  background-color: transparent !important;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+html body .update-box a:visited {
+  color: #e0c3ff !important;
+  background-color: transparent !important;
+}
+html body .update-box a:hover,
+html body .update-box a:active {
+  color: #ffffff !important;
+  background-color: transparent !important;
+  text-decoration: underline;
+}
+html body .update-box a:focus,
+html body .update-box a:focus-visible {
+  color: #ffffff !important;
+  background-color: transparent !important;
+  text-decoration: underline;
+  outline: 2px solid #ffffff;
+  outline-offset: 3px;
+}

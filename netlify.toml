@@ -5,7 +5,7 @@
 
 [functions]
   node_bundler = "esbuild"
-  included_files = ["data/zip-lookup.json"]
+  included_files = ["data/zip-lookup.json", "data/rebates-2027.json", "data/states/*.json", "data/utilities/*.json", "data/tools/ami-fy2026.json"]
 
 # ─── Domain canonicalization (mandatory) ───
 # Every non-canonical variant → https://rebateatlas.org in ONE hop.
