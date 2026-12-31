@@ -10,6 +10,9 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://rebateatlas.org/tools/contractor-checklist" />
   <link rel="canonical" href="https://rebateatlas.org/tools/contractor-checklist" />
+  <link rel="alternate" hreflang="en" href="https://rebateatlas.org/tools/contractor-checklist" />
+  <link rel="alternate" hreflang="es" href="https://rebateatlas.org/es/tools/contractor-checklist" />
+  <link rel="alternate" hreflang="x-default" href="https://rebateatlas.org/tools/contractor-checklist" />
   <link rel="stylesheet" href="/styles.css" />
   <link rel="stylesheet" href="/assets/css/tools.css" />
   <link rel="manifest" href="/manifest.json" />
@@ -70,6 +73,7 @@
 }
   </script>
 <script data-grow-initializer="">!(function(){window.growMe||((window.growMe=function(e){window.growMe._.push(e);}),(window.growMe._=[]));var e=document.createElement("script");(e.type="text/javascript"),(e.src="https://faves.grow.me/main.js"),(e.defer=!0),e.setAttribute("data-grow-faves-site-id","U2l0ZTpmZTljYTU0Zi1hMmEzLTQyYzMtYTEwYS02ZTkzZjgxNjk1NmE=");var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t);})();</script>
+  <link rel="stylesheet" href="/assets/css/checklist-branch.css" />
 </head>
 <body class="page">
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -144,6 +148,18 @@
           <label><input type="checkbox" data-risk="The total after rebates or the payment schedule is missing. Ask for both in writing so you know what you owe and when." /> <span>The quote states the total price after rebates and the payment schedule.</span></label>
           <label><input type="checkbox" data-risk="It is not clear who files each rebate or when. Ask the contractor to write down who submits each claim and the deadline." /> <span>The contractor confirmed who submits each rebate and by what deadline.</span></label>
         </fieldset>
+        <div class="branch-picker">
+          <label class="field" for="cl-upgrade"><span class="field-label">What upgrade is the quote for?</span></label>
+          <select id="cl-upgrade" name="cl-upgrade">
+            <option value="">Choose an upgrade to add its checks</option>
+            <option value="heatpump">Heat pump for heating and cooling</option>
+            <option value="hpwh">Heat pump water heater</option>
+            <option value="insulation">Insulation and air sealing</option>
+            <option value="windows">Windows, doors or skylights</option>
+            <option value="panel">Electrical panel or wiring</option>
+          </select>
+        </div>
+        <div id="branch-checks" class="branch-checks" hidden></div>
         <div class="print-notes">
           <label class="field"><span class="field-label">Questions to ask this contractor</span><textarea id="cl-notes" rows="3"></textarea></label>
         </div>
@@ -177,6 +193,62 @@
         </tbody>
       </table></div>
       <p>Households under 80% of area median income can receive up to 100% of cost, and households from 80% to 150% AMI not more than 50%, within these caps. States may limit eligibility or technologies further (<a href="https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/hear-program" target="_blank" rel="noopener">ENERGY STAR HEAR program</a>).</p>
+      <h2 id="upgrade-thresholds">Efficiency minimums by upgrade type</h2>
+      <p>Choose an upgrade in the checklist above to see the checks for that upgrade. The figures below are the same ones the checklist uses, so you can compare them with the AHRI certificate or the product label on a quote. A rebate program can set a higher minimum than these, so follow the program rules when they differ.</p>
+      <h3>Heat pumps: ENERGY STAR and CEE tiers</h3>
+      <div class="table-scroll"><table>
+        <caption>Minimum heat pump ratings</caption>
+        <thead><tr><th scope="col">Standard</th><th scope="col">SEER2</th><th scope="col">EER2</th><th scope="col">HSPF2</th><th scope="col">Cold-weather test</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">ENERGY STAR, split system</th><td>15.2 or higher</td><td>11.0 or higher</td><td>7.8 or higher</td><td>Not required</td></tr>
+          <tr><th scope="row">ENERGY STAR, single package</th><td>15.2 or higher</td><td>10.0 or higher</td><td>7.2 or higher</td><td>Not required</td></tr>
+          <tr><th scope="row">ENERGY STAR Cold Climate, non-ducted split</th><td>15.2 or higher</td><td>Not listed</td><td>8.5 or higher</td><td>COP at 5&deg;F at least 1.75; heating capacity at 5&deg;F at least 70% of capacity at 47&deg;F</td></tr>
+          <tr><th scope="row">ENERGY STAR Cold Climate, ducted split or single package</th><td>15.2 or higher</td><td>Not listed</td><td>8.1 or higher</td><td>COP at 5&deg;F at least 1.75; heating capacity at 5&deg;F at least 70% of capacity at 47&deg;F</td></tr>
+          <tr><th scope="row">CEE Tier 1, split, Path A (heating-focused)</th><td>16.0 or higher</td><td>9.8 or higher</td><td>8.5 or higher</td><td>COP at 5&deg;F at least 1.75; capacity at 5&deg;F at least 65% of capacity at 47&deg;F; AHRI 1380</td></tr>
+          <tr><th scope="row">CEE Tier 1, split, Path B (cooling-focused or dual fuel)</th><td>16.0 or higher</td><td>11.0 or higher</td><td>8.0 or higher</td><td>COP at 5&deg;F at least 1.75; capacity at 5&deg;F at least 50% of capacity at 47&deg;F; AHRI 1380</td></tr>
+          <tr><th scope="row">CEE Tier 1, packaged</th><td>15.2 or higher</td><td>10.0 or higher</td><td>7.2 or higher</td><td>COP at 5&deg;F at least 1.75; capacity at 5&deg;F at least 45% of capacity at 47&deg;F; AHRI 1380</td></tr>
+        </tbody>
+      </table></div>
+      <p>The CEE figures are from the specification effective January 1, 2026. CEE's Advanced Tier refers to the DOE Cold Climate Heat Pump Challenge specification. Cold-climate ENERGY STAR units must also pass a controls verification procedure. Sources: <a href="https://www.energystar.gov/products/air_source_heat_pumps/key-product-criteria" target="_blank" rel="noopener">ENERGY STAR heat pump criteria</a> and the <a href="https://cee1.my.site.com/s/resources?id=a0V2R00000sUQby" target="_blank" rel="noopener">CEE residential electric HVAC specification</a>. Look up a matched system in the <a href="https://www.ahridirectory.org/" target="_blank" rel="noopener">AHRI Directory of Certified Product Performance</a>.</p>
+      <h3>Heat pump water heaters: UEF</h3>
+      <div class="table-scroll"><table>
+        <caption>Minimum Uniform Energy Factor (UEF) for heat pump water heaters</caption>
+        <thead><tr><th scope="col">Type</th><th scope="col">ENERGY STAR</th><th scope="col">CEE Tier 1</th><th scope="col">CEE Advanced Tier</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Integrated heat pump water heater</th><td>UEF 3.30 or higher</td><td>UEF 3.30 or higher</td><td>UEF 3.75 or higher</td></tr>
+          <tr><th scope="row">Integrated, 120 volt / 15 amp</th><td>UEF 2.20 or higher</td><td>UEF 2.20 or higher</td><td>UEF 3.30 or higher</td></tr>
+          <tr><th scope="row">Split-system heat pump water heater</th><td>UEF 2.20 or higher</td><td>UEF 2.20 or higher</td><td>UEF 3.30 or higher</td></tr>
+        </tbody>
+      </table></div>
+      <p>ENERGY STAR also requires a first-hour rating of at least 45 gallons per hour and a sealed-system warranty of at least 6 years. Sources: <a href="https://www.energystar.gov/products/water_heaters/residential_water_heaters_key_product_criteria" target="_blank" rel="noopener">ENERGY STAR water heater criteria</a> and the <a href="https://cee1.my.site.com/s/resources?id=a0V2R00000sUQd1" target="_blank" rel="noopener">CEE residential electric water heating specification, effective January 1, 2025</a>.</p>
+      <h3>Insulation: R-values by IECC climate zone</h3>
+      <div class="table-scroll"><table>
+        <caption>ENERGY STAR recommended insulation for retrofitting existing wood-framed buildings</caption>
+        <thead><tr><th scope="col">Climate zone</th><th scope="col">Attic, if uninsulated</th><th scope="col">Attic, if it already has 3&ndash;4 inches</th><th scope="col">Floor</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">1</th><td>R30</td><td>R25</td><td>R13</td></tr>
+          <tr><th scope="row">2</th><td>R49</td><td>R38</td><td>R13</td></tr>
+          <tr><th scope="row">3</th><td>R49</td><td>R38</td><td>R19</td></tr>
+          <tr><th scope="row">4A and 4B</th><td>R60</td><td>R49</td><td>R19</td></tr>
+          <tr><th scope="row">4C, 5 and 6</th><td>R60</td><td>R49</td><td>R30</td></tr>
+          <tr><th scope="row">7 and 8</th><td>R60</td><td>R49</td><td>R38</td></tr>
+        </tbody>
+      </table></div>
+      <p>For walls, ENERGY STAR says that when siding is removed from an uninsulated wood-frame wall, blow insulation into the cavity and add R5 insulating sheathing in zone 3, or R5 to R10 in zones 4 to 8. For basement or crawlspace walls, it lists R5 sheathing or R13 batts in zone 3, R10 sheathing or R13 batts in zones 4A and 4B, and R15 sheathing or R19 batts in zones 4C and 5 to 8. Sources: <a href="https://www.energystar.gov/saveathome/seal_insulate/identify-problems-you-want-fix/diy-checks-inspections/insulation-r-values" target="_blank" rel="noopener">ENERGY STAR recommended insulation R-values</a> and the <a href="https://www.energy.gov/cmei/buildings/articles/energy-efficient-home-improvement-credit-insulation-and-air-sealing" target="_blank" rel="noopener">DOE table of 2021 IECC insulation levels</a>, which lists the same attic levels: R30 in zone 1, R49 in zones 2 and 3, and R60 in zones 4 to 8.</p>
+      <h3>Windows: U-factor and SHGC by ENERGY STAR zone</h3>
+      <div class="table-scroll"><table>
+        <caption>ENERGY STAR certification criteria for residential windows</caption>
+        <thead><tr><th scope="col">ENERGY STAR zone</th><th scope="col">U-factor</th><th scope="col">SHGC</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Northern</th><td>0.22 or lower</td><td>0.17 or higher</td></tr>
+          <tr><th scope="row">Northern, equivalent energy performance</th><td>0.23, 0.24 or 0.25</td><td>0.35 or higher</td></tr>
+          <tr><th scope="row">Northern, equivalent energy performance</th><td>0.26</td><td>0.40 or higher</td></tr>
+          <tr><th scope="row">North-Central</th><td>0.25 or lower</td><td>0.40 or lower</td></tr>
+          <tr><th scope="row">South-Central</th><td>0.28 or lower</td><td>0.23 or lower</td></tr>
+          <tr><th scope="row">Southern</th><td>0.32 or lower</td><td>0.23 or lower</td></tr>
+        </tbody>
+      </table></div>
+      <p>Air leakage must be 0.3 cfm/ft&sup2; or lower. U-factor is measured in Btu/h&middot;ft&sup2;&middot;&deg;F, and SHGC is the solar heat gain coefficient. Ratings come from the National Fenestration Rating Council (NFRC) label. Source: <a href="https://www.energystar.gov/sites/default/files/asset/document/ES_Windows_Table_Oct2023.pdf" target="_blank" rel="noopener">ENERGY STAR residential window criteria, October 2023 table</a>. All figures on this page were checked December 31, 2026.</p>
       <h2>Where to verify equipment</h2>
       <ul>
         <li><a href="https://www.ahridirectory.org/" target="_blank" rel="noopener">AHRI Directory of Certified Product Performance</a>, for matched system ratings.</li>
@@ -214,6 +286,7 @@
   <script src="/injectors.js"></script>
   <script src="/assets/js/layout.js"></script>
 <script src="/assets/js/tools.js" defer></script>
+<script src="/assets/js/checklist-branch.js" defer></script>
 <script src="/assets/js/monetize-slots.js" defer></script>
 </body>
 </html>

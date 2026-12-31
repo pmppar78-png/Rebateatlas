@@ -1,0 +1,9 @@
+/* Contractor checklist branching (Stream B). */
+.checklist-page .branch-picker { display: grid; gap: 4px; }
+.checklist-page .branch-checks { display: grid; gap: 10px; padding: 10px; border-left: 3px solid #20d36b; }
+.checklist-page .branch-thresholds { font-size: 0.95rem; }
+@media print {
+  .checklist-page .branch-checks, .checklist-page .branch-checks * { color: #000 !important; background: #fff !important; }
+  .checklist-page .branch-thresholds { display: none !important; }
+  .checklist-page .branch-set label { font-size: 9.5pt; }
+}

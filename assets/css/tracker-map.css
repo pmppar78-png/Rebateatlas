@@ -1,0 +1,37 @@
+/* HEAR/HOMES status map (Stream B). Loaded only by /tracker/map/. */
+.map-page .map-toggle { border: 0; padding: 0; margin: 14px 0 6px; display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.map-page .map-toggle legend { font-weight: 600; margin-bottom: 6px; padding: 0; }
+.map-page .map-toggle label { display: inline-flex; gap: 6px; align-items: center; }
+.map-page .map-toggle input { width: 20px; height: 20px; }
+.map-page .map-live { margin: 4px 0 8px; font-weight: 600; }
+.map-figure { margin: 8px 0; }
+.map-figure .us-map { display: block; width: 100%; height: auto; max-width: 959px; background: rgba(255,255,255,0.02); border-radius: 12px; }
+.map-figure figcaption { font-size: 0.85rem; opacity: 0.85; margin-top: 4px; }
+.us-map .map-state path, .us-map .map-state circle { stroke: #0b1220; stroke-width: 1; cursor: pointer; transition: opacity 0.1s; }
+.us-map .borders path { stroke: #0b1220; stroke-width: 1; }
+.us-map .separator1 { stroke: #94a3b8; stroke-width: 2; }
+.us-map .map-state:hover path, .us-map .map-state:hover circle { opacity: 0.8; stroke: #ffffff; stroke-width: 2; }
+.us-map .map-state:focus { outline: none; }
+.us-map .map-state:focus path, .us-map .map-state:focus circle { stroke: #ffffff; stroke-width: 3.5; }
+.us-map .map-state:focus-visible path, .us-map .map-state:focus-visible circle { stroke: #fde047; stroke-width: 4; }
+
+/* Status colors. Patterns add a second cue for color-blind readers. */
+.st-open, .us-map[data-program="hear"] .map-state[data-hear="open"] path, .us-map[data-program="hear"] .map-state[data-hear="open"] circle,
+.us-map[data-program="homes"] .map-state[data-homes="open"] path, .us-map[data-program="homes"] .map-state[data-homes="open"] circle { fill: #22c55e; background: #22c55e; }
+.st-limited, .us-map[data-program="hear"] .map-state[data-hear="limited"] path, .us-map[data-program="hear"] .map-state[data-hear="limited"] circle,
+.us-map[data-program="homes"] .map-state[data-homes="limited"] path, .us-map[data-program="homes"] .map-state[data-homes="limited"] circle { fill: #facc15; background: #facc15; }
+.st-launching2027, .us-map[data-program="hear"] .map-state[data-hear="launching2027"] path, .us-map[data-program="hear"] .map-state[data-hear="launching2027"] circle,
+.us-map[data-program="homes"] .map-state[data-homes="launching2027"] path, .us-map[data-program="homes"] .map-state[data-homes="launching2027"] circle { fill: #60a5fa; background: #60a5fa; }
+.st-exhausted, .us-map[data-program="hear"] .map-state[data-hear="exhausted"] path, .us-map[data-program="hear"] .map-state[data-hear="exhausted"] circle,
+.us-map[data-program="homes"] .map-state[data-homes="exhausted"] path, .us-map[data-program="homes"] .map-state[data-homes="exhausted"] circle { fill: #fb923c; background: #fb923c; }
+.st-notlisted, .us-map[data-program="hear"] .map-state[data-hear="notlisted"] path, .us-map[data-program="hear"] .map-state[data-hear="notlisted"] circle,
+.us-map[data-program="homes"] .map-state[data-homes="notlisted"] path, .us-map[data-program="homes"] .map-state[data-homes="notlisted"] circle { fill: #94a3b8; background: #94a3b8; }
+.st-notparticipating, .us-map[data-program="hear"] .map-state[data-hear="notparticipating"] path, .us-map[data-program="hear"] .map-state[data-hear="notparticipating"] circle,
+.us-map[data-program="homes"] .map-state[data-homes="notparticipating"] path, .us-map[data-program="homes"] .map-state[data-homes="notparticipating"] circle { fill: #475569; background: #475569; }
+
+.map-legend { list-style: none; padding: 0; margin: 8px 0; display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.map-legend li { display: inline-flex; align-items: center; gap: 6px; }
+.swatch { display: inline-block; width: 14px; height: 14px; border-radius: 3px; border: 1px solid rgba(255,255,255,0.5); margin-right: 6px; vertical-align: -2px; flex: 0 0 auto; }
+.map-legend .swatch { margin-right: 0; }
+.legend-count { opacity: 0.85; }
+.map-table td .swatch { margin-right: 6px; }

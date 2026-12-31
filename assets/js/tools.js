@@ -165,7 +165,12 @@
     target.innerHTML = '<p>Looking up ' + esc(zip) + '&hellip;</p>';
     Promise.all([loadJSON('/data/rebates-2027.json'), loadDead(), loadJSON('/data/tools/ami-fy2026.json').catch(function () { return null; })]).then(function (res) {
       var data = res[0], dead = res[1], ami = res[2];
+      if (ami && !ami.zip[zip]) {
+        target.innerHTML = '<p role="alert">ZIP not found: ' + esc(zip) + ' is not a ZIP code in our list. Check the five digits, or <a href="/states/">browse all states</a>.</p>';
+        return;
+      }
       var code = data.zip3_to_state[zip.slice(0, 3)];
+      if (!code && ami && ami.zip[zip] && ami.areas[ami.zip[zip][0]]) code = ami.areas[ami.zip[zip][0]][0];
       var st = code ? stateByCode(data, code) : null;
       if (!st) {
         target.innerHTML = '<p role="alert">We could not match ZIP code ' + esc(zip) + ' to a state. Check the five digits, or <a href="/states/">browse all states</a>.</p>';
@@ -309,6 +314,7 @@
     if (!form) return;
     var zipEl = $('ami-zip'), stateEl = $('ami-state'), areaEl = $('ami-area');
     var amiData = null;
+    var zipNotFound = '';
 
     function fillStates() {
       var codes = Object.keys(amiData.states).sort(function (a, b) {
@@ -333,12 +339,16 @@
     function lookupZip() {
       var zip = zipEl.value.trim();
       var note = $('ami-zip-note');
-      if (!/^\d{5}$/.test(zip)) { note.textContent = ''; return; }
+      if (!/^\d{5}$/.test(zip)) { note.textContent = ''; zipNotFound = ''; if (!areaEl.options.length) fillAreas(stateEl.value); return; }
       var ids = amiData.zip[zip];
       if (!ids || !ids.length) {
-        note.textContent = 'This ZIP code is not in the Census ZIP-area list (some PO Box ZIP codes are). Choose your state and county below.';
+        note.textContent = 'ZIP not found: ' + zip + ' is not in the HUD income-limit ZIP list (some PO Box ZIP codes are not). Choose your state and county below, or check the ZIP code.';
+        areaEl.innerHTML = '<option value="">Choose a county or area</option>';
+        $('ami-results').innerHTML = '';
+        zipNotFound = zip;
         return;
       }
+      zipNotFound = '';
       var a = amiData.areas[ids[0]];
       stateEl.value = a[0];
       fillAreas(a[0], ids[0]);
@@ -354,7 +364,8 @@
       fillStates();
       stateEl.value = 'PA';
       fillAreas('PA');
-      stateEl.addEventListener('change', function () { fillAreas(stateEl.value); });
+      stateEl.addEventListener('change', function () { fillAreas(stateEl.value); zipNotFound = ''; });
+      areaEl.addEventListener('change', function () { if (areaEl.value) zipNotFound = ''; });
       zipEl.addEventListener('change', lookupZip);
       var params = new URLSearchParams(window.location.search);
       if (/^\d{5}$/.test(params.get('zip') || '')) { zipEl.value = params.get('zip'); lookupZip(); }
@@ -365,6 +376,15 @@
         var income = num($('ami-income'));
         var size = parseInt($('ami-size').value, 10) || 4;
         var id = parseInt(areaEl.value, 10);
+        var typedZip = zipEl.value.trim();
+        if (/^\d{5}$/.test(typedZip) && (!amiData.zip[typedZip] || !amiData.zip[typedZip].length) && (!areaEl.value || typedZip === zipNotFound)) {
+          out.innerHTML = '<p role="alert">ZIP not found: ' + esc(typedZip) + ' is not in the HUD income-limit ZIP list. Check the ZIP code, or clear it and choose your state and county.</p>';
+          return;
+        }
+        if (typedZip && !/^\d{5}$/.test(typedZip)) {
+          out.innerHTML = '<p role="alert">ZIP not found: enter a 5-digit ZIP code, or clear the ZIP field and choose your state and county.</p>';
+          return;
+        }
         if (income === null || income < 0 || !isFinite(id) || !amiData.areas[id]) {
           out.innerHTML = '<p role="alert">Choose an area and enter your annual household income.</p>';
           return;
