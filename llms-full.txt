@@ -39,8 +39,8 @@ Please cite "Rebate Atlas" and link the specific page you used, for example http
 - Alabama: https://rebateatlas.org/states/alabama/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
 - Arkansas: https://rebateatlas.org/states/arkansas/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
 - Arizona: https://rebateatlas.org/states/arizona/ (HOMES: Not listed as launched; HEAR: Open Now)
-- California: https://rebateatlas.org/states/california/ (HOMES: Not listed as launched; HEAR: Waitlist / Funds Exhausted)
-- Colorado: https://rebateatlas.org/states/colorado/ (HOMES: Open Now (limited eligibility); HEAR: Open Now)
+- California: https://rebateatlas.org/states/california/ (HOMES: Not listed as launched; HEAR: Launched; Phase I funds reserved)
+- Colorado: https://rebateatlas.org/states/colorado/ (HOMES: Open Now (limited eligibility); HEAR: Listed open by NASEO; single-family closed)
 - Connecticut: https://rebateatlas.org/states/connecticut/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
 - District of Columbia: https://rebateatlas.org/states/washington-d-c/ (HOMES: Open Now (limited eligibility); HEAR: Open Now)
 - Delaware: https://rebateatlas.org/states/delaware/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
@@ -95,7 +95,7 @@ Please cite "Rebate Atlas" and link the specific page you used, for example http
 | Alabama | Not listed as launched | Not listed as launched |
 | Arkansas | Not listed as launched | Not listed as launched |
 | Arizona | Not listed as launched | Open Now |
-| California | Not listed as launched | Waitlist / Funds Exhausted |
+| California | Not listed as launched | Launched; Phase I funds reserved |
 | Colorado | Open Now (limited eligibility; launched December 2026 for manufactured/mobile homes and large multifamily buildings) | Open Now |
 | Connecticut | Not listed as launched | Not listed as launched |
 | District of Columbia | Open Now (limited eligibility; affordable multifamily buildings) | Open Now (households below 80% AMI until 2027) |
