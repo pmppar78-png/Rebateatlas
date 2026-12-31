@@ -65,6 +65,13 @@
       ]
     },
     {
+      "slug": "aps",
+      "name": "Arizona Public Service",
+      "states": [
+        "AZ"
+      ]
+    },
+    {
       "slug": "atlantic-city-electric",
       "name": "Atlantic City Electric",
       "states": [
@@ -111,6 +118,20 @@
       "name": "Central Maine Power (CMP)",
       "states": [
         "ME"
+      ]
+    },
+    {
+      "slug": "chugach-electric",
+      "name": "Chugach Electric Association",
+      "states": [
+        "AK"
+      ]
+    },
+    {
+      "slug": "colorado-springs-utilities",
+      "name": "Colorado Springs Utilities",
+      "states": [
+        "CO"
       ]
     },
     {
@@ -207,6 +228,13 @@
       ]
     },
     {
+      "slug": "enbridge-gas-utah",
+      "name": "Enbridge Gas Utah",
+      "states": [
+        "UT"
+      ]
+    },
+    {
       "slug": "entergy-arkansas",
       "name": "Entergy Arkansas",
       "states": [
@@ -292,10 +320,24 @@
       ]
     },
     {
+      "slug": "hawaiian-electric",
+      "name": "Hawaiian Electric",
+      "states": [
+        "HI"
+      ]
+    },
+    {
       "slug": "huntsville-utilities",
       "name": "Huntsville Utilities",
       "states": [
         "AL"
+      ]
+    },
+    {
+      "slug": "idaho-power",
+      "name": "Idaho Power",
+      "states": [
+        "ID"
       ]
     },
     {
@@ -310,6 +352,13 @@
       "name": "JEA",
       "states": [
         "FL"
+      ]
+    },
+    {
+      "slug": "ladwp",
+      "name": "Los Angeles Department of Water & Power",
+      "states": [
+        "CA"
       ]
     },
     {
@@ -386,6 +435,28 @@
       ]
     },
     {
+      "slug": "northwestern-energy-montana",
+      "name": "NorthWestern Energy (Montana)",
+      "states": [
+        "MT"
+      ]
+    },
+    {
+      "slug": "nv-energy",
+      "name": "NV Energy",
+      "states": [
+        "NV"
+      ]
+    },
+    {
+      "slug": "nw-natural",
+      "name": "NW Natural",
+      "states": [
+        "OR",
+        "WA"
+      ]
+    },
+    {
       "slug": "nyseg",
       "name": "NYSEG",
       "states": [
@@ -431,6 +502,13 @@
       ]
     },
     {
+      "slug": "pacific-power-oregon",
+      "name": "Pacific Power (Oregon)",
+      "states": [
+        "OR"
+      ]
+    },
+    {
       "slug": "peco",
       "name": "PECO Energy",
       "states": [
@@ -449,6 +527,27 @@
       "name": "Pepco Maryland",
       "states": [
         "MD"
+      ]
+    },
+    {
+      "slug": "pge",
+      "name": "Pacific Gas & Electric",
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "slug": "pnm",
+      "name": "Public Service Company of New Mexico",
+      "states": [
+        "NM"
+      ]
+    },
+    {
+      "slug": "portland-general-electric",
+      "name": "Portland General Electric",
+      "states": [
+        "OR"
       ]
     },
     {
@@ -480,10 +579,31 @@
       ]
     },
     {
+      "slug": "puget-sound-energy",
+      "name": "Puget Sound Energy",
+      "states": [
+        "WA"
+      ]
+    },
+    {
       "slug": "rhode-island-energy",
       "name": "Rhode Island Energy",
       "states": [
         "RI"
+      ]
+    },
+    {
+      "slug": "rocky-mountain-power-utah",
+      "name": "Rocky Mountain Power (Utah)",
+      "states": [
+        "UT"
+      ]
+    },
+    {
+      "slug": "rocky-mountain-power-wyoming",
+      "name": "Rocky Mountain Power (Wyoming)",
+      "states": [
+        "WY"
       ]
     },
     {
@@ -494,10 +614,59 @@
       ]
     },
     {
+      "slug": "sce",
+      "name": "Southern California Edison",
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "slug": "sdge",
+      "name": "San Diego Gas & Electric",
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "slug": "seattle-city-light",
+      "name": "Seattle City Light",
+      "states": [
+        "WA"
+      ]
+    },
+    {
+      "slug": "smud",
+      "name": "Sacramento Municipal Utility District",
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "slug": "socalgas",
+      "name": "Southern California Gas",
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "slug": "southwest-gas-arizona",
+      "name": "Southwest Gas (Arizona)",
+      "states": [
+        "AZ"
+      ]
+    },
+    {
       "slug": "spire-missouri",
       "name": "Spire Missouri",
       "states": [
         "MO"
+      ]
+    },
+    {
+      "slug": "srp",
+      "name": "Salt River Project",
+      "states": [
+        "AZ"
       ]
     },
     {
@@ -514,6 +683,13 @@
       "name": "Tampa Electric (TECO)",
       "states": [
         "FL"
+      ]
+    },
+    {
+      "slug": "tep",
+      "name": "Tucson Electric Power",
+      "states": [
+        "AZ"
       ]
     },
     {
@@ -544,6 +720,13 @@
       "name": "We Energies",
       "states": [
         "WI"
+      ]
+    },
+    {
+      "slug": "xcel-energy-colorado",
+      "name": "Xcel Energy (Colorado)",
+      "states": [
+        "CO"
       ]
     },
     {
