@@ -16,14 +16,14 @@
    "amount": "$1,000 for residential solar PV systems",
    "eligible_items": "Solar PV systems installed on residential properties in Maryland",
    "details": "Administered by the Maryland Energy Administration. This is a grant (not a tax credit) and is available on a first-come, first-served basis with annual funding caps. Must be installed by a licensed Maryland electrician.",
-   "url": "https://energy.maryland.gov/residential/Pages/incentives/CleanEnergyGrants.aspx"
+   "url": "https://energy.maryland.gov/"
   },
   {
    "name": "Maryland Solar Renewable Energy Certificates (SRECs)",
    "amount": "Market-based; historically $50-$80 per SREC (1 SREC = 1 MWh)",
    "eligible_items": "Solar PV systems generating electricity in Maryland",
    "details": "Maryland's Renewable Portfolio Standard requires utilities to procure SRECs from in-state solar generation. Residential solar owners can sell SRECs on the open market or through aggregators for additional income.",
-   "url": "https://energy.maryland.gov/residential/Pages/incentives/solarenergygranttaxcredit.aspx"
+   "url": "https://energy.maryland.gov/"
   }
  ],
  "state_rebate_programs": [
