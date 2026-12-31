@@ -1,15 +1,15 @@
 {
   "state_code": "NY",
   "state_name": "New York",
-  "homes_hear_status": "launched",
-  "homes_hear_details": "New York has launched its HOMES and HEAR rebate programs under the Inflation Reduction Act. NYSERDA (New York State Energy Research and Development Authority) is administering the programs, building on its existing robust energy efficiency infrastructure and EmPower+ program to deliver rebates for whole-home energy efficiency and high-efficiency electric equipment.",
+  "homes_hear_status": "HOMES: Open Now (limited eligibility) (NYC multifamily buildings); HEAR: Open Now",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Open Now (limited eligibility) (NYC multifamily buildings). HEAR: Open Now. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
   "state_energy_office": "New York State Energy Research and Development Authority (NYSERDA)",
   "state_energy_office_url": "https://www.nyserda.ny.gov/",
   "income_thresholds": {
-    "low_income_80_ami": "For New York, 80% of Area Median Income varies significantly by county. In New York City (all five boroughs), 80% AMI for a family of four is approximately $90,850. Upstate in Monroe County (Rochester), it is approximately $63,900.",
-    "moderate_income_150_ami": "For New York, 150% of Area Median Income varies significantly by county. In New York City, 150% AMI for a family of four is approximately $170,350. In Monroe County (Rochester), it is approximately $119,800."
+    "low_income_80_ami": "For New York, 80% of Area Median Income varies significantly by county. In New York City (all five boroughs), 80% AMI for a family of four is approximately $135,700. Upstate in Monroe County (Rochester), it is approximately $85,600.",
+    "moderate_income_150_ami": "For New York, 150% of Area Median Income varies significantly by county. In New York City, 150% AMI for a family of four is approximately $156,450. In Monroe County (Rochester), it is approximately $160,500."
   },
-  "net_metering": "New York transitioned from traditional net metering to the Value of Distributed Energy Resources (VDER) or Value Stack compensation for new solar installations. Under VDER, solar customers are compensated based on when and where they generate energy, including energy value, capacity value, environmental value, and demand reduction value. Legacy net metering customers retain retail-rate credits.",
+  "net_metering": "Under the New York Public Service Commission's net metering successor orders, residential customers on ordinary rates may choose Phase One net metering. Each billing period, the utility nets the kilowatt-hours it delivered against the kilowatt-hours the home sent back, which gives exported power the value of the customer's existing per-kilowatt-hour rates. Phase One net metering is limited to 20 years from interconnection and provides no cash payment for leftover credits. Customers may instead opt into the Value Stack.",
   "state_tax_credits": [
     {
       "name": "New York State Solar Energy System Equipment Tax Credit",
@@ -23,7 +23,7 @@
       "amount": "15-year exemption from any increase in property tax due to the installation of a solar or wind energy system",
       "eligible_items": "Solar photovoltaic systems, solar thermal systems, wind energy systems",
       "details": "Municipalities in New York may opt into this exemption. Most municipalities have adopted it, though some may opt out or impose a different exemption level.",
-      "url": "https://www.nyserda.ny.gov/All-Programs/NY-Sun/Solar-for-Your-Home/Financial-Support"
+      "url": "https://www.tax.ny.gov/research/property/assess/manuals/vol4/pt1/sec4_01/sec487.htm"
     }
   ],
   "state_rebate_programs": [
@@ -49,7 +49,7 @@
       "amount": "Up to $1,000-$15,000+ per home depending on system type and income",
       "eligible_items": "Air-source heat pumps, ground-source heat pumps, heat pump water heaters",
       "details": "NYSERDA provides incentives for the installation of clean heating and cooling systems as part of New York's Climate Act goals. Higher incentives are available for income-qualifying households.",
-      "url": "https://www.nyserda.ny.gov/All-Programs/Clean-Heat"
+      "url": "https://cleanheat.ny.gov/"
     }
   ],
   "top_utilities": [
@@ -58,7 +58,7 @@
       "programs": [
         {
           "name": "Con Edison Residential Energy Efficiency Rebates",
-          "amount": "Up to $1,000 for heat pumps, $300 for smart thermostats, $500 for insulation",
+          "amount": "Check current amount for heat pumps; $85 for smart thermostat enrollment; up to $4,000 for insulation and air sealing",
           "eligible_items": "High-efficiency heat pumps, smart thermostats, insulation, ENERGY STAR appliances, EV chargers",
           "url": "https://www.coned.com/en/save-money/rebates-incentives-tax-credits"
         },
@@ -86,9 +86,9 @@
       "programs": [
         {
           "name": "PSEG LI Home Comfort Program",
-          "amount": "Up to $1,500 for heat pumps, up to $1,000 for other HVAC",
+          "amount": "Check current amount for heat pumps and other HVAC",
           "eligible_items": "Heat pumps, central air conditioning, insulation, duct sealing",
-          "url": "https://www.psegliny.com/saveenergyandmoney/residentialrebates"
+          "url": "https://www.psegliny.com/saveenergyandmoney"
         },
         {
           "name": "PSEG LI Home Energy Assessment",

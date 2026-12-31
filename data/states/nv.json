@@ -1,22 +1,22 @@
 {
   "state_code": "NV",
   "state_name": "Nevada",
-  "homes_hear_status": "pending",
-  "homes_hear_details": "Nevada has not yet launched its HOMES or HEAR rebate programs under the Inflation Reduction Act. The Governor's Office of Energy is coordinating with the U.S. Department of Energy on program planning and implementation.",
+  "homes_hear_status": "HOMES: Not listed as launched; HEAR: Not listed as launched",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Not listed as launched. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
   "state_energy_office": "Governor's Office of Energy",
   "state_energy_office_url": "https://energy.nv.gov/",
   "income_thresholds": {
-    "low_income_80_ami": "For Nevada, 80% of Area Median Income varies by county. In Clark County (Las Vegas), 80% AMI for a family of four is approximately $60,100. In Washoe County (Reno), it is approximately $65,500.",
-    "moderate_income_150_ami": "For Nevada, 150% of Area Median Income varies by county. In Clark County (Las Vegas), 150% AMI for a family of four is approximately $112,700. In Washoe County (Reno), it is approximately $122,800."
+    "low_income_80_ami": "For Nevada, 80% of Area Median Income varies by county. In Clark County (Las Vegas), 80% AMI for a family of four is approximately $84,400. In Washoe County (Reno), it is approximately $93,450.",
+    "moderate_income_150_ami": "For Nevada, 150% of Area Median Income varies by county. In Clark County (Las Vegas), 150% AMI for a family of four is approximately $147,300. In Washoe County (Reno), it is approximately $175,200."
   },
-  "net_metering": "Nevada restored net metering in 2017 after a controversial rollback. Under current rules, residential solar customers receive credits at approximately 75% of the retail rate for excess generation, with the rate declining over time as solar adoption increases. Systems up to 1 MW are eligible.",
+  "net_metering": "The Public Utilities Commission of Nevada says the current net metering tier is Tier 4, which credits excess energy at 75% of the retail rate. Tier 4 is open and has no capacity limit. The rate structure applies to renewable energy systems of not more than 25 kilowatts. Customers who sign up under Tier 4 keep that rate for 20 years at the original location. Earlier tiers of 95%, 88%, and 81% are closed.",
   "state_tax_credits": [
     {
       "name": "Nevada Solar Energy Systems Tax Abatement",
       "amount": "Property tax abatement for solar installations; assessed value of solar equipment is partially exempt from property taxes",
       "eligible_items": "Solar photovoltaic systems, solar thermal systems installed on residential property",
       "details": "Nevada provides a property tax exemption for renewable energy systems. The assessed value of qualifying solar energy systems is not included in the property valuation for tax purposes.",
-      "url": "https://energy.nv.gov/programs/renewable-energy-tax-abatements/"
+      "url": "https://www.energy.nv.gov/programs/"
     }
   ],
   "state_rebate_programs": [
@@ -34,7 +34,7 @@
       "amount": "Average expenditure of approximately $7,500 per home",
       "eligible_items": "Insulation, air sealing, heating/cooling system repair or replacement, windows, doors",
       "details": "Federally funded program for income-qualifying households at or below 200% of federal poverty level.",
-      "url": "https://housing.nv.gov/programs/WAP/"
+      "url": "https://housing.nv.gov/"
     }
   ],
   "top_utilities": [
@@ -43,7 +43,7 @@
       "programs": [
         {
           "name": "Residential Energy Efficiency Rebates",
-          "amount": "Up to $1,800 for heat pumps, $750 for smart thermostats and insulation, $50-$200 for ENERGY STAR appliances",
+          "amount": "Check current amount for heat pumps; up to $300 for weatherization; free smart thermostats (up to four, valued at $300 each); check current amount for appliances",
           "eligible_items": "High-efficiency HVAC systems, heat pumps, insulation, smart thermostats, ENERGY STAR windows, duct sealing",
           "url": "https://www.nvenergy.com/save-with-powershift"
         },

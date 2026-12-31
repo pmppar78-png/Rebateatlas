@@ -1,0 +1,586 @@
+{
+  "note": "Manifest of published /utilities/<slug>/ pages. The /zip/ lookup links an EIA utility name to /utilities/<slug>/ only when the name (or an alias) matches and, if 'states' is set, the county's state is listed. Otherwise it links the state page. Utility streams: add an entry when a /utilities/<slug>/ page is published.",
+  "updated": "2026-12-31",
+  "pages": [
+    {
+      "slug": "aep-ohio",
+      "name": "Ohio Power Co"
+    },
+    {
+      "slug": "aes-indiana",
+      "name": "AES Indiana"
+    },
+    {
+      "slug": "alabama-power",
+      "name": "Alabama Power Co"
+    },
+    {
+      "slug": "alliant-energy-iowa",
+      "name": "Interstate Power and Light Co"
+    },
+    {
+      "slug": "alliant-energy-wisconsin",
+      "name": "Wisconsin Power & Light Co"
+    },
+    {
+      "slug": "ameren-illinois",
+      "name": "Ameren Illinois Company"
+    },
+    {
+      "slug": "ameren-missouri",
+      "name": "Union Electric Co - (MO)"
+    },
+    {
+      "slug": "appalachian-power-va",
+      "name": "Appalachian Power Co",
+      "states": [
+        "VA"
+      ]
+    },
+    {
+      "slug": "appalachian-power-wv",
+      "name": "Appalachian Power Co",
+      "states": [
+        "WV"
+      ]
+    },
+    {
+      "slug": "atlantic-city-electric",
+      "name": "Atlantic City Electric Co"
+    },
+    {
+      "slug": "austin-energy",
+      "name": "Austin Energy"
+    },
+    {
+      "slug": "bge",
+      "name": "Baltimore Gas & Electric Co"
+    },
+    {
+      "slug": "black-hills-energy-south-dakota",
+      "name": "Black Hills Power, Inc.",
+      "states": [
+        "SD"
+      ]
+    },
+    {
+      "slug": "centerpoint-energy-houston",
+      "name": "CenterPoint Energy",
+      "states": [
+        "TX"
+      ]
+    },
+    {
+      "slug": "central-maine-power",
+      "name": "Central Maine Power Co"
+    },
+    {
+      "slug": "comed",
+      "name": "Commonwealth Edison Co"
+    },
+    {
+      "slug": "con-edison",
+      "name": "Consolidated Edison Co-NY Inc"
+    },
+    {
+      "slug": "consumers-energy",
+      "name": "Consumers Energy Co - (MI)"
+    },
+    {
+      "slug": "cps-energy",
+      "name": "City of San Antonio - (TX)"
+    },
+    {
+      "slug": "delmarva-power-de",
+      "name": "Delmarva Power",
+      "states": [
+        "DE"
+      ]
+    },
+    {
+      "slug": "dominion-energy-sc",
+      "name": "Dominion Energy South Carolina, Inc"
+    },
+    {
+      "slug": "dominion-energy-va",
+      "name": "Virginia Electric & Power Co",
+      "states": [
+        "VA"
+      ]
+    },
+    {
+      "slug": "dte-energy",
+      "name": "DTE Electric Company"
+    },
+    {
+      "slug": "duke-energy-carolinas",
+      "name": "Duke Energy Carolinas, LLC"
+    },
+    {
+      "slug": "duke-energy-florida",
+      "name": "Duke Energy Florida, LLC"
+    },
+    {
+      "slug": "duke-energy-indiana",
+      "name": "Duke Energy Indiana, LLC"
+    },
+    {
+      "slug": "duke-energy-progress",
+      "name": "Duke Energy Progress - (NC)"
+    },
+    {
+      "slug": "duquesne-light",
+      "name": "Duquesne Light Co"
+    },
+    {
+      "slug": "entergy-arkansas",
+      "name": "Entergy Arkansas LLC"
+    },
+    {
+      "slug": "entergy-louisiana",
+      "name": "Entergy Louisiana LLC"
+    },
+    {
+      "slug": "entergy-mississippi",
+      "name": "Entergy Mississippi LLC"
+    },
+    {
+      "slug": "entergy-new-orleans",
+      "name": "Entergy New Orleans, LLC"
+    },
+    {
+      "slug": "evergy",
+      "name": "Evergy Kansas Central, Inc"
+    },
+    {
+      "slug": "evergy",
+      "name": "Evergy Kansas South, Inc"
+    },
+    {
+      "slug": "evergy",
+      "name": "Evergy Metro"
+    },
+    {
+      "slug": "evergy",
+      "name": "Evergy Missouri West",
+      "aliases": [
+        "Evergy Metro",
+        "Evergy Kansas South, Inc",
+        "Evergy Kansas Central, Inc"
+      ]
+    },
+    {
+      "slug": "eversource-ct",
+      "name": "Connecticut Light & Power Co"
+    },
+    {
+      "slug": "eversource-ma",
+      "name": "NSTAR Electric Company"
+    },
+    {
+      "slug": "eversource-nh",
+      "name": "Public Service Co of NH"
+    },
+    {
+      "slug": "firstenergy-pa",
+      "name": "FirstEnergy Pennsylvania Electric Co",
+      "states": [
+        "PA"
+      ]
+    },
+    {
+      "slug": "fpl",
+      "name": "Florida Power & Light Co"
+    },
+    {
+      "slug": "georgia-power",
+      "name": "Georgia Power Co"
+    },
+    {
+      "slug": "green-mountain-power",
+      "name": "Green Mountain Power Corp"
+    },
+    {
+      "slug": "huntsville-utilities",
+      "name": "City of Huntsville - (AL)"
+    },
+    {
+      "slug": "jcpl",
+      "name": "Jersey Central Power & Lt Co"
+    },
+    {
+      "slug": "jea",
+      "name": "JEA"
+    },
+    {
+      "slug": "lge-ku",
+      "name": "Kentucky Utilities Co"
+    },
+    {
+      "slug": "lge-ku",
+      "name": "Louisville Gas & Electric Co",
+      "aliases": [
+        "Kentucky Utilities Co"
+      ]
+    },
+    {
+      "slug": "lincoln-electric-system",
+      "name": "Lincoln Electric System"
+    },
+    {
+      "slug": "midamerican-energy",
+      "name": "MidAmerican Energy Co"
+    },
+    {
+      "slug": "mississippi-power",
+      "name": "Mississippi Power Co"
+    },
+    {
+      "slug": "mlgw",
+      "name": "City of Memphis - (TN)"
+    },
+    {
+      "slug": "nashville-electric-service",
+      "name": "Nashville Electric Service"
+    },
+    {
+      "slug": "national-grid-ma",
+      "name": "Massachusetts Electric Co"
+    },
+    {
+      "slug": "national-grid-ny",
+      "name": "Niagara Mohawk Power Corp."
+    },
+    {
+      "slug": "nipsco",
+      "name": "Northern Indiana Pub Serv Co"
+    },
+    {
+      "slug": "nyseg",
+      "name": "New York State Elec & Gas Corp"
+    },
+    {
+      "slug": "oge",
+      "name": "Oklahoma Gas & Electric Co"
+    },
+    {
+      "slug": "oncor",
+      "name": "Oncor Electric Delivery Company LLC"
+    },
+    {
+      "slug": "oppd",
+      "name": "Omaha Public Power District"
+    },
+    {
+      "slug": "otter-tail-power",
+      "name": "Otter Tail Power Co"
+    },
+    {
+      "slug": "peco",
+      "name": "PECO Energy Co"
+    },
+    {
+      "slug": "pepco-dc",
+      "name": "Potomac Electric Power Co",
+      "states": [
+        "DC"
+      ]
+    },
+    {
+      "slug": "pepco-md",
+      "name": "Potomac Electric Power Co",
+      "states": [
+        "MD"
+      ]
+    },
+    {
+      "slug": "ppl-electric",
+      "name": "PPL Electric Utilities Corp"
+    },
+    {
+      "slug": "pseg",
+      "name": "Public Service Elec & Gas Co"
+    },
+    {
+      "slug": "pseg-long-island",
+      "name": "Long Island Power Authority"
+    },
+    {
+      "slug": "pso",
+      "name": "Public Service Co of Oklahoma"
+    },
+    {
+      "slug": "rhode-island-energy",
+      "name": "The Narragansett Electric Co"
+    },
+    {
+      "slug": "santee-cooper",
+      "name": "South Carolina Public Service Authority"
+    },
+    {
+      "slug": "swepco",
+      "name": "Southwestern Electric Power Co"
+    },
+    {
+      "slug": "tampa-electric",
+      "name": "Tampa Electric Co"
+    },
+    {
+      "slug": "united-illuminating",
+      "name": "United Illuminating Co"
+    },
+    {
+      "slug": "we-energies",
+      "name": "Wisconsin Electric Power Co"
+    },
+    {
+      "slug": "xcel-energy-minnesota",
+      "name": "Northern States Power Co - Minnesota",
+      "states": [
+        "MN",
+        "ND",
+        "SD"
+      ],
+      "aliases": [
+        "Northern States Power Co"
+      ]
+    },
+    {
+      "slug": "ugi-utilities",
+      "name": "UGI Utilities, Inc",
+      "states": [
+        "PA"
+      ]
+    },
+    {
+      "slug": "centerpoint-energy-minnesota",
+      "name": "CenterPoint Energy",
+      "states": [
+        "MN"
+      ]
+    },
+    {
+      "slug": "nicor-gas",
+      "name": "Nicor Gas",
+      "states": [
+        "IL"
+      ]
+    },
+    {
+      "slug": "oklahoma-natural-gas",
+      "name": "Oklahoma Natural Gas",
+      "states": [
+        "OK"
+      ]
+    },
+    {
+      "slug": "spire-missouri",
+      "name": "Spire Missouri",
+      "states": [
+        "MO"
+      ]
+    },
+    {
+      "slug": "washington-gas",
+      "name": "Washington Gas",
+      "states": [
+        "DC",
+        "MD",
+        "VA"
+      ]
+    },
+    {
+      "slug": "chugach-electric",
+      "name": "Chugach Electric Assn Inc",
+      "states": [
+        "AK"
+      ]
+    },
+    {
+      "slug": "aps",
+      "name": "Arizona Public Service Co",
+      "states": [
+        "AZ"
+      ]
+    },
+    {
+      "slug": "srp",
+      "name": "Salt River Project",
+      "states": [
+        "AZ"
+      ]
+    },
+    {
+      "slug": "tep",
+      "name": "Tucson Electric Power Co",
+      "states": [
+        "AZ"
+      ]
+    },
+    {
+      "slug": "pge",
+      "name": "Pacific Gas & Electric Co.",
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "slug": "sce",
+      "name": "Southern California Edison Co",
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "slug": "sdge",
+      "name": "San Diego Gas & Electric Co",
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "slug": "ladwp",
+      "name": "Los Angeles Department of Water & Power",
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "slug": "smud",
+      "name": "Sacramento Municipal Util Dist",
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "slug": "xcel-energy-colorado",
+      "name": "Public Service Co of Colorado",
+      "states": [
+        "CO"
+      ]
+    },
+    {
+      "slug": "colorado-springs-utilities",
+      "name": "City of Colorado Springs - (CO)",
+      "states": [
+        "CO"
+      ]
+    },
+    {
+      "slug": "hawaiian-electric",
+      "name": "Hawaiian Electric Co Inc",
+      "states": [
+        "HI"
+      ],
+      "aliases": [
+        "Hawaii Electric Light Co Inc",
+        "Maui Electric Co Ltd"
+      ]
+    },
+    {
+      "slug": "idaho-power",
+      "name": "Idaho Power Co",
+      "states": [
+        "ID"
+      ]
+    },
+    {
+      "slug": "northwestern-energy-montana",
+      "name": "NorthWestern Energy LLC - (MT)",
+      "states": [
+        "MT"
+      ]
+    },
+    {
+      "slug": "pnm",
+      "name": "Public Service Co of NM",
+      "states": [
+        "NM"
+      ]
+    },
+    {
+      "slug": "nv-energy",
+      "name": "Nevada Power Co",
+      "states": [
+        "NV"
+      ],
+      "aliases": [
+        "Sierra Pacific Power Co"
+      ]
+    },
+    {
+      "slug": "portland-general-electric",
+      "name": "Portland General Electric Co",
+      "states": [
+        "OR"
+      ]
+    },
+    {
+      "slug": "pacific-power-oregon",
+      "name": "PacifiCorp",
+      "states": [
+        "OR"
+      ]
+    },
+    {
+      "slug": "rocky-mountain-power-utah",
+      "name": "PacifiCorp",
+      "states": [
+        "UT"
+      ]
+    },
+    {
+      "slug": "rocky-mountain-power-wyoming",
+      "name": "PacifiCorp",
+      "states": [
+        "WY"
+      ]
+    },
+    {
+      "slug": "puget-sound-energy",
+      "name": "Puget Sound Energy Inc",
+      "states": [
+        "WA"
+      ]
+    },
+    {
+      "slug": "seattle-city-light",
+      "name": "City of Seattle - (WA)",
+      "states": [
+        "WA"
+      ]
+    },
+    {
+      "slug": "southwest-gas-arizona",
+      "name": "Southwest Gas Corporation",
+      "states": [
+        "AZ"
+      ]
+    },
+    {
+      "slug": "socalgas",
+      "name": "Southern California Gas Co",
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "slug": "nw-natural",
+      "name": "Northwest Natural Gas Co",
+      "states": [
+        "OR",
+        "WA"
+      ]
+    },
+    {
+      "slug": "enbridge-gas-utah",
+      "name": "Questar Gas Co",
+      "states": [
+        "UT"
+      ],
+      "aliases": [
+        "Enbridge Gas Utah"
+      ]
+    }
+  ]
+}

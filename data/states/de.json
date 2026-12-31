@@ -1,15 +1,15 @@
 {
   "state_code": "DE",
   "state_name": "Delaware",
-  "homes_hear_status": "pending",
-  "homes_hear_details": "Delaware has not yet launched its HOMES or HEAR rebate programs. The Delaware Division of Climate, Coastal and Energy within the Department of Natural Resources and Environmental Control (DNREC) is the designated administrator working with the U.S. Department of Energy on program implementation.",
+  "homes_hear_status": "HOMES: Not listed as launched; HEAR: Not listed as launched",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Not listed as launched. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
   "state_energy_office": "Delaware Division of Climate, Coastal and Energy (DNREC)",
   "state_energy_office_url": "https://dnrec.delaware.gov/climate-coastal-energy/",
   "income_thresholds": {
-    "low_income_80_ami": "For Delaware, 80% of Area Median Income varies by county. In New Castle County (Wilmington metro), 80% AMI for a family of four is approximately $68,650.",
-    "moderate_income_150_ami": "For Delaware, 150% of Area Median Income in New Castle County for a family of four is approximately $128,700."
+    "low_income_80_ami": "For Delaware, 80% of Area Median Income varies by county. In New Castle County (Wilmington metro), 80% AMI for a family of four is approximately $98,150.",
+    "moderate_income_150_ami": "For Delaware, 150% of Area Median Income in New Castle County for a family of four is approximately $184,050."
   },
-  "net_metering": "Delaware has net metering under Delaware Code Title 26, Section 1014. Residential systems up to 25 kW qualify. Customers receive credits at the full retail rate. Excess credits roll forward monthly for up to 12 months. The state also has a renewable portfolio standard requiring 40% renewable energy by 2035, including a solar carve-out.",
+  "net_metering": "Delaware law provides net metering for residential systems up to 25 kW. Excess production is credited in kilowatt-hours and carried forward. Since January 1, 2024, for commission-regulated utilities, each monthly excess kWh credit is valued at the sum of the volumetric supply and distribution charges on the customer's rate schedule, not including societal benefits charges, and credits cannot reduce fixed monthly customer charges.",
   "state_tax_credits": [],
   "state_rebate_programs": [
     {
@@ -53,19 +53,19 @@
           "name": "Home Performance Rebates",
           "amount": "Varies; up to $2,000 for qualifying efficiency improvements",
           "eligible_items": "HVAC upgrades, insulation, air sealing, smart thermostats, ENERGY STAR appliances",
-          "url": "https://www.delmarva.com/SmartEnergy/residential"
+          "url": "https://www.delmarva.com/WaysToSave/ForYourHome/Pages/Delaware.aspx"
         },
         {
           "name": "Quick Home Energy Check-Up",
           "amount": "Free or low-cost home energy assessment",
           "eligible_items": "Energy assessment including free LED lighting and water-saving measures",
-          "url": "https://www.delmarva.com/SmartEnergy/residential"
+          "url": "https://www.delmarva.com/WaysToSave/ForYourHome/Pages/Delaware.aspx"
         },
         {
           "name": "Appliance Rebates",
           "amount": "Varies by appliance; $50-$300",
           "eligible_items": "ENERGY STAR certified appliances including clothes washers, heat pump water heaters, smart thermostats",
-          "url": "https://www.delmarva.com/SmartEnergy/residential"
+          "url": "https://www.delmarva.com/WaysToSave/ForYourHome/Pages/Delaware.aspx"
         }
       ]
     },

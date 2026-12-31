@@ -1,15 +1,15 @@
 {
   "state_code": "OR",
   "state_name": "Oregon",
-  "homes_hear_status": "launched",
-  "homes_hear_details": "Oregon has launched its HOMES and HEAR rebate programs under the Inflation Reduction Act. The Oregon Department of Energy (ODOE) is administering the programs in coordination with the Energy Trust of Oregon, leveraging existing energy efficiency program infrastructure.",
+  "homes_hear_status": "HOMES: Not listed as launched; HEAR: Not listed as launched",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Not listed as launched. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
   "state_energy_office": "Oregon Department of Energy (ODOE)",
   "state_energy_office_url": "https://www.oregon.gov/energy/",
   "income_thresholds": {
-    "low_income_80_ami": "For Oregon, 80% of Area Median Income varies by county. In Multnomah County (Portland), 80% AMI for a family of four is approximately $71,600. In Lane County (Eugene), it is approximately $58,150.",
-    "moderate_income_150_ami": "For Oregon, 150% of Area Median Income varies by county. In Multnomah County (Portland), 150% AMI for a family of four is approximately $134,250. In Lane County (Eugene), it is approximately $109,050."
+    "low_income_80_ami": "For Oregon, 80% of Area Median Income varies by county. In Multnomah County (Portland), 80% AMI for a family of four is approximately $102,650. In Lane County (Eugene), it is approximately $78,700.",
+    "moderate_income_150_ami": "For Oregon, 150% of Area Median Income varies by county. In Multnomah County (Portland), 150% AMI for a family of four is approximately $192,450. In Lane County (Eugene), it is approximately $145,350."
   },
-  "net_metering": "Oregon has a net metering policy for systems up to 25 kW for residential customers connected to investor-owned utilities. Customers receive credit at the retail rate for excess generation. Credits carry forward monthly with an annual true-up in April, with any remaining balance purchased by the utility at the avoided cost rate.",
+  "net_metering": "Oregon's net metering rules apply to residential systems of 25 kW or less served by investor-owned utilities. When a customer sends more electricity to the utility than the utility supplies in a month, the excess kilowatt-hours carry forward as a credit at the full retail rate for each rate component billed by the kilowatt-hour. The annual billing cycle ends with the March billing month. Unused credit left then is transferred to the utility.",
   "state_tax_credits": [
     {
       "name": "Oregon Residential Energy Tax Credit (RETC) - Expired/Replaced",
@@ -42,7 +42,7 @@
       "amount": "Average expenditure of approximately $8,000 per home",
       "eligible_items": "Insulation, air sealing, heating system repair or replacement, windows, doors",
       "details": "Federally funded program for income-qualifying households at or below 200% of federal poverty level.",
-      "url": "https://www.oregon.gov/ohcs/energy-weatherization/pages/weatherization-programs.aspx"
+      "url": "https://www.oregon.gov/energy/incentives/pages/default.aspx"
     }
   ],
   "top_utilities": [
@@ -51,13 +51,13 @@
       "programs": [
         {
           "name": "Energy Trust Residential Rebates (PGE territory)",
-          "amount": "Up to $3,000 for heat pumps, $2,500 for insulation, $1,000 for heat pump water heaters",
+          "amount": "Up to $3,000 for heat pumps, $1.25 to $1.50 per sq ft for attic insulation, heat pump water heaters: $1,000 in-store or $1,200 contractor-installed",
           "eligible_items": "Heat pumps, insulation, air sealing, smart thermostats, heat pump water heaters, windows",
           "url": "https://www.energytrust.org/residential/"
         },
         {
           "name": "PGE Smart Thermostat Program",
-          "amount": "Up to $100 instant rebate or free smart thermostat",
+          "amount": "$25 to $125 for smart thermostat purchases",
           "eligible_items": "Qualifying smart thermostats",
           "url": "https://portlandgeneral.com/save-money"
         }
@@ -68,7 +68,7 @@
       "programs": [
         {
           "name": "Energy Trust Residential Rebates (Pacific Power territory)",
-          "amount": "Up to $3,000 for heat pumps, $2,500 for insulation, $1,000 for heat pump water heaters",
+          "amount": "$800 to $2,000 for qualifying heat pumps, $0.75 to $2.25 per sq ft for insulation, heat pump water heaters: $1,000 in-store or $1,200 contractor-installed",
           "eligible_items": "Heat pumps, insulation, air sealing, smart thermostats, heat pump water heaters, windows",
           "url": "https://www.energytrust.org/residential/"
         }
@@ -79,7 +79,7 @@
       "programs": [
         {
           "name": "Energy Trust Gas Efficiency Rebates",
-          "amount": "Up to $1,000 for high-efficiency furnaces, $600 for insulation, $300 for water heaters",
+          "amount": "Up to $1,800 for high-efficiency furnace upgrades, $600 for insulation, $400 Energy Trust incentive for a tankless water heater",
           "eligible_items": "High-efficiency natural gas furnaces, tankless water heaters, insulation, smart thermostats",
           "url": "https://www.energytrust.org/residential/"
         }

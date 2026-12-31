@@ -1,15 +1,15 @@
 {
   "state_code": "AL",
   "state_name": "Alabama",
-  "homes_hear_status": "pending",
-  "homes_hear_details": "Alabama has not yet launched its HOMES or HEAR rebate programs under the Inflation Reduction Act. The Alabama Department of Economic and Community Affairs (ADECA) is the designated administrator and is in the planning and application phase with the U.S. Department of Energy.",
+  "homes_hear_status": "HOMES: Not listed as launched; HEAR: Not listed as launched",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Not listed as launched. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
   "state_energy_office": "Alabama Department of Economic and Community Affairs (ADECA)",
   "state_energy_office_url": "https://adeca.alabama.gov/energy/",
   "income_thresholds": {
-    "low_income_80_ami": "For Alabama, 80% of Area Median Income varies by county. For example, in Jefferson County (Birmingham), 80% AMI for a family of four is approximately $55,300. Rural counties may be significantly lower.",
-    "moderate_income_150_ami": "For Alabama, 150% of Area Median Income varies by county. In Jefferson County (Birmingham), 150% AMI for a family of four is approximately $103,700."
+    "low_income_80_ami": "For Alabama, 80% of Area Median Income varies by county. For example, in Jefferson County (Birmingham), 80% AMI for a family of four is approximately $83,300. Rural counties may be significantly lower.",
+    "moderate_income_150_ami": "For Alabama, 150% of Area Median Income varies by county. In Jefferson County (Birmingham), 150% AMI for a family of four is approximately $156,150."
   },
-  "net_metering": "Alabama does not have a statewide net metering policy. Alabama Power offers a rate-based program called Rate Rider RCG for small renewable generators (up to 25 kW) that credits customers at the avoided cost rate, which is significantly below the retail rate.",
+  "net_metering": "Alabama does not have a statewide net metering policy. Alabama Power Rate Rider RGB applies to customers with on-site, non-emergency generation operating in parallel with the utility. On secondary service, the capacity reservation charge is $5.41 per kW per month, applied to nameplate capacity. The rider does not set a statewide retail credit for exported solar.",
   "state_tax_credits": [],
   "state_rebate_programs": [
     {
@@ -37,13 +37,13 @@
           "name": "Residential Energy Checkup",
           "amount": "Free home energy assessment",
           "eligible_items": "Home energy audit identifying efficiency improvement opportunities",
-          "url": "https://www.alabamapower.com/residential/energy-savings.html"
+          "url": "https://www.alabamapower.com/residential/save-money-and-energy.html"
         },
         {
           "name": "Appliance Rebate Program",
-          "amount": "Varies; typical rebates $50-$300",
+          "amount": "Check current amount for appliance rebates",
           "eligible_items": "ENERGY STAR certified heat pumps, water heaters, smart thermostats",
-          "url": "https://www.alabamapower.com/residential/energy-savings.html"
+          "url": "https://www.alabamapower.com/residential/save-money-and-energy.html"
         }
       ]
     },

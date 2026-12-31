@@ -1,15 +1,15 @@
 {
   "state_code": "MT",
   "state_name": "Montana",
-  "homes_hear_status": "pending",
-  "homes_hear_details": "Montana's HOMES and HEAR programs are pending launch. The Montana Department of Environmental Quality is developing program guidelines and implementation plans using approximately $30 million in IRA funding allocated to the state.",
+  "homes_hear_status": "HOMES: Not listed as launched; HEAR: Not listed as launched",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Not listed as launched. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
   "state_energy_office": "Montana Department of Environmental Quality - Energy Bureau",
   "state_energy_office_url": "https://deq.mt.gov/energy",
   "income_thresholds": {
-    "low_income_80_ami": "For a family of four in Billings, 80% AMI is approximately $56,950. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
-    "moderate_income_150_ami": "For a family of four in Billings, 150% AMI is approximately $106,800. Moderate-income households will qualify for partial rebates under HOMES when the program launches."
+    "low_income_80_ami": "For a family of four in Billings, 80% AMI is approximately $85,450. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
+    "moderate_income_150_ami": "For a family of four in Billings, 150% AMI is approximately $169,500. Moderate-income households will qualify for partial rebates under HOMES when the program launches."
   },
-  "net_metering": "Montana requires investor-owned utilities (NorthWestern Energy) to offer net metering for systems up to 50 kW. Excess generation is credited at the retail rate. Monthly excess credits roll over, and the annual surplus is credited at the utility's avoided cost rate. Net metering is available for solar, wind, and hydroelectric systems.",
+  "net_metering": "Under Montana Code 69-8-603, if a customer-generator generates more electricity than the supplier provides during a billing period, the excess kilowatt-hours are credited on the bill for the following billing period. On January 1, April 1, July 1, or October 1, as designated by the customer, any remaining unused kilowatt-hour credit accumulated during the previous 12 months is granted to the electricity supplier without compensation to the customer-generator. Eligible systems are up to 50 kW for investor-owned utility customers.",
   "state_tax_credits": [
     {
       "name": "Montana Alternative Energy System Tax Credit",
@@ -32,16 +32,14 @@
       "administrator": "Montana Department of Public Health and Human Services / Human Resource Development Councils",
       "amount": "Average of $7,000+ per home",
       "eligible_items": "Insulation, air sealing, furnace repair and replacement, duct sealing, window and door repairs, water heater replacement",
-      "details": "Available to households at or below 200% of the federal poverty level. Administered by local Human Resource Development Councils (HRDCs) across Montana.",
-      "url": "https://dphhs.mt.gov/hcsd/weatherization"
+      "details": "Available to households at or below 200% of the federal poverty level. Administered by local Human Resource Development Councils (HRDCs) across Montana."
     },
     {
       "name": "Montana Alternative Energy Revolving Loan Program",
       "administrator": "Montana Department of Environmental Quality",
       "amount": "Low-interest loans up to $40,000 for residential projects",
       "eligible_items": "Solar PV, solar thermal, wind, geothermal, biomass, and energy efficiency improvements",
-      "details": "Provides below-market interest rate loans for residential and commercial alternative energy installations. The program is funded through a revolving loan fund.",
-      "url": "https://deq.mt.gov/energy/renewableenergy/altenergyloans"
+      "details": "Provides below-market interest rate loans for residential and commercial alternative energy installations. The program is funded through a revolving loan fund."
     }
   ],
   "top_utilities": [
@@ -50,21 +48,21 @@
       "programs": [
         {
           "name": "NorthWestern Energy E+ Home Rebates",
-          "amount": "$50-$1,500 depending on measure",
+          "amount": "Central heat pump $450; furnaces $425; smart thermostats $70",
           "eligible_items": "Insulation, air sealing, heat pumps, smart thermostats, ENERGY STAR windows, high-efficiency furnaces, water heaters",
-          "url": "https://www.northwesternenergy.com/save-energy-money/rebates-programs/residential"
+          "url": "https://www.northwesternenergy.com/"
         },
         {
           "name": "NorthWestern Energy Net Metering Program",
           "amount": "Monthly retail-rate credits for excess solar or wind generation",
           "eligible_items": "Solar PV, wind, and qualifying renewable energy systems up to 50 kW",
-          "url": "https://www.northwesternenergy.com/renewable-energy/net-metering"
+          "url": "https://www.northwesternenergy.com/"
         },
         {
           "name": "NorthWestern Energy Low-Income Weatherization",
           "amount": "Free weatherization for income-qualified customers",
           "eligible_items": "Insulation, air sealing, furnace repair, LED lighting for qualifying low-income households",
-          "url": "https://www.northwesternenergy.com/save-energy-money/rebates-programs/residential"
+          "url": "https://www.northwesternenergy.com/"
         }
       ]
     },
@@ -75,7 +73,7 @@
           "name": "Montana-Dakota Utilities Energy Efficiency Rebates",
           "amount": "$50-$500 depending on measure",
           "eligible_items": "High-efficiency furnaces, boilers, water heaters, smart thermostats, insulation",
-          "url": "https://www.montana-dakota.com/save-energy/rebates"
+          "url": "https://www.montana-dakota.com/"
         }
       ]
     },

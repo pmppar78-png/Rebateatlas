@@ -1,15 +1,15 @@
 {
   "state_code": "CT",
   "state_name": "Connecticut",
-  "homes_hear_status": "launched",
-  "homes_hear_details": "Connecticut has launched its HOMES and HEAR rebate programs. The Connecticut Department of Energy and Environmental Protection (DEEP) administers the programs, leveraging the existing Energize CT infrastructure and the Connecticut Green Bank.",
+  "homes_hear_status": "HOMES: Not listed as launched; HEAR: Not listed as launched",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Not listed as launched. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
   "state_energy_office": "Connecticut Department of Energy and Environmental Protection (DEEP)",
   "state_energy_office_url": "https://portal.ct.gov/deep",
   "income_thresholds": {
-    "low_income_80_ami": "For Connecticut, 80% of Area Median Income varies by county. In Hartford County, 80% AMI for a family of four is approximately $72,800. Fairfield County (near NYC) has higher thresholds.",
-    "moderate_income_150_ami": "For Connecticut, 150% of Area Median Income in Hartford County for a family of four is approximately $136,500."
+    "low_income_80_ami": "For Connecticut, 80% of Area Median Income varies by county. In Hartford County, 80% AMI for a family of four is approximately $103,350. Fairfield County (near NYC) has higher thresholds.",
+    "moderate_income_150_ami": "For Connecticut, 150% of Area Median Income in Hartford County for a family of four is approximately $193,800."
   },
-  "net_metering": "Connecticut has net metering for residential systems up to 25 kW. Under Public Act 18-50, the state transitioned to a tariff-based structure. Residential customers receive a net metering credit at the retail rate for projects up to 25 kW. The program has a statewide cap that is periodically reviewed and adjusted by the Public Utilities Regulatory Authority (PURA).",
+  "net_metering": "New home solar systems in Connecticut enroll in the Residential Renewable Energy Solutions program, which replaced legacy net metering in January 2022. Homeowners choose Netting, where exported power earns bill credits at the retail rate, or Buy-All, where the utility buys all production at a set per-kWh rate. For applications submitted in 2026, the Buy-All rate is $0.3289 per kWh.",
   "state_tax_credits": [],
   "state_rebate_programs": [
     {
@@ -18,15 +18,15 @@
       "amount": "Subsidized home energy audit for $50 (or free for income-qualifying households); includes free LED bulbs, water-saving devices, and air sealing",
       "eligible_items": "Home energy assessment, air sealing, duct sealing, LED lighting, pipe insulation, smart power strips, programmable thermostats",
       "details": "This is the core residential energy efficiency program in Connecticut. The audit identifies opportunities for deeper retrofits with additional rebates. Income-qualifying households (up to 60% of state median income) receive the assessment and measures at no cost.",
-      "url": "https://energizect.com/your-home/solutions-list/home-energy-solutions"
+      "url": "https://www.energizect.com/your-home"
     },
     {
       "name": "Energize CT Heating and Cooling Rebates",
       "administrator": "Eversource and United Illuminating (UI), through Energize CT",
-      "amount": "Up to $15,000 for ground source heat pumps; up to $3,000 for air source heat pumps; up to $750 for heat pump water heaters",
+      "amount": "$1,500 per ton (up to $10,000 combined) for heat pumps replacing oil, propane, gas, or electric resistance; $900 for ENERGY STAR heat pump water heaters",
       "eligible_items": "Air source heat pumps, ductless mini-splits, ground source heat pumps, heat pump water heaters, high-efficiency boilers and furnaces",
       "details": "Connecticut has been aggressively promoting heat pump adoption. Rebate amounts vary by system type and efficiency. Additional incentives may be available for income-qualifying households.",
-      "url": "https://energizect.com/your-home/solutions-list/heat-pumps"
+      "url": "https://www.energizect.com/your-home"
     },
     {
       "name": "Connecticut Green Bank Residential Programs",
@@ -65,7 +65,7 @@
         },
         {
           "name": "Heating and Cooling Equipment Rebates",
-          "amount": "Up to $3,000 for heat pumps; up to $500 for furnaces/boilers",
+          "amount": "$1,500 per ton for air-source heat pumps (up to $10,000 combined); up to $500 for furnaces/boilers",
           "eligible_items": "Air source heat pumps, ductless mini-splits, heat pump water heaters, high-efficiency furnaces, boilers",
           "url": "https://www.eversource.com/content/ct-c/residential/save-money-energy"
         },
@@ -84,13 +84,13 @@
           "name": "Home Energy Solutions",
           "amount": "$50 comprehensive home energy assessment (free for income-qualified)",
           "eligible_items": "Air sealing, duct sealing, LED lighting, water-saving devices, insulation assessment",
-          "url": "https://www.uinet.com/wps/portal/uinet/saveenergy/residential"
+          "url": "https://www.uinet.com/residential-rebates-and-programs"
         },
         {
           "name": "Heating and Cooling Rebates",
-          "amount": "Up to $3,000 for qualifying heat pumps",
+          "amount": "$1,500 per ton for heat pumps (up to $10,000 combined)",
           "eligible_items": "Air source heat pumps, ductless mini-splits, heat pump water heaters, high-efficiency boilers",
-          "url": "https://www.uinet.com/wps/portal/uinet/saveenergy/residential"
+          "url": "https://www.uinet.com/residential-rebates-and-programs"
         }
       ]
     },

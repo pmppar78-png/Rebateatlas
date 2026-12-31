@@ -1,30 +1,30 @@
 // Cache version: auto-busted via deploy timestamp injected by build, or manual bump
-const CACHE_VERSION = '20260427a';
+const CACHE_VERSION = '20261231b';
 const CACHE_NAME = 'ra-v14-' + CACHE_VERSION;
 
 const ASSETS = [
-  '/', '/chat.html', '/404.html', '/form-success.html',
-  '/about.html', '/faq.html', '/contact.html',
-  '/privacy-policy.html', '/terms.html', '/accessibility.html',
+  '/', '/chat', '/404.html', '/form-success',
+  '/about', '/faq', '/contact',
+  '/privacy-policy', '/terms', '/accessibility',
   '/styles.css', '/main.js', '/partners.js', '/injectors.js', '/forms.js',
   '/og-image.png', '/icon.svg', '/icon-192.png', '/icon-512.png',
   '/manifest.json',
   '/config.json', '/affiliates.json',
-  '/categories/', '/categories/heat-pumps.html', '/categories/solar-panels.html',
-  '/categories/ev-chargers.html', '/categories/water-heaters.html',
-  '/categories/smart-thermostats.html', '/categories/insulation-weatherization.html',
-  '/categories/windows-doors.html', '/categories/battery-storage.html',
+  '/categories/', '/categories/heat-pumps', '/categories/solar-panels',
+  '/categories/ev-chargers', '/categories/water-heaters',
+  '/categories/smart-thermostats', '/categories/insulation-weatherization',
+  '/categories/windows-doors', '/categories/battery-storage',
   '/states/',
-  '/guides/', '/guides/25c-tax-credit.html', '/guides/25d-clean-energy-credit.html',
-  '/guides/30c-ev-charger-credit.html', '/guides/homes-rebate-program.html',
-  '/guides/hear-rebate-program.html', '/guides/weatherization-assistance-program.html',
-  '/guides/heat-pump-vs-furnace.html', '/guides/water-heater-comparison.html',
-  '/guides/solar-vs-battery.html', '/guides/renter-vs-homeowner-rebates.html',
-  '/guides/stacking-rebates.html', '/guides/low-income-rebates.html',
-  '/guides/moderate-income-eligibility.html', '/guides/manufactured-home-rebates.html',
-  '/guides/2026-rebate-deadlines.html',
-  '/blog/', '/blog/homes-hear-program-tracker-2026.html',
-  '/blog/2026-tax-credit-changes.html', '/blog/heat-pump-rebate-stacking-guide.html'
+  '/guides/', '/guides/25c-tax-credit', '/guides/25d-clean-energy-credit',
+  '/guides/30c-ev-charger-credit', '/guides/homes-rebate-program',
+  '/guides/hear-rebate-program', '/guides/weatherization-assistance-program',
+  '/guides/heat-pump-vs-furnace', '/guides/water-heater-comparison',
+  '/guides/solar-vs-battery', '/guides/renter-vs-homeowner-rebates',
+  '/guides/stacking-rebates', '/guides/low-income-rebates',
+  '/guides/moderate-income-eligibility', '/guides/manufactured-home-rebates',
+  '/guides/2026-rebate-deadlines',
+  '/blog/', '/blog/homes-hear-program-tracker-2026',
+  '/blog/2026-tax-credit-changes', '/blog/heat-pump-rebate-stacking-guide'
 ];
 
 self.addEventListener('install', e => {

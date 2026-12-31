@@ -1,22 +1,22 @@
 {
   "state_code": "DC",
   "state_name": "District of Columbia",
-  "homes_hear_status": "launched",
-  "homes_hear_details": "Washington D.C. has launched its HOMES and HEAR rebate programs under the Inflation Reduction Act. The D.C. Department of Energy and Environment (DOEE) is administering the programs in coordination with the DC Sustainable Energy Utility (DCSEU), leveraging existing robust energy efficiency infrastructure.",
+  "homes_hear_status": "HOMES: Open Now (limited eligibility) (affordable multifamily buildings); HEAR: Open Now (households below 80% AMI until 2027)",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Open Now (limited eligibility) (affordable multifamily buildings). HEAR: Open Now (households below 80% AMI until 2027). 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
   "state_energy_office": "District of Columbia Department of Energy and Environment (DOEE)",
   "state_energy_office_url": "https://doee.dc.gov/",
   "income_thresholds": {
-    "low_income_80_ami": "For Washington D.C., 80% of Area Median Income for a family of four is approximately $92,800 based on the Washington-Arlington-Alexandria metropolitan area.",
-    "moderate_income_150_ami": "For Washington D.C., 150% of Area Median Income for a family of four is approximately $174,000 based on the Washington-Arlington-Alexandria metropolitan area."
+    "low_income_80_ami": "For Washington D.C., 80% of Area Median Income for a family of four is approximately $106,800 based on the Washington-Arlington-Alexandria metropolitan area.",
+    "moderate_income_150_ami": "For Washington D.C., 150% of Area Median Income for a family of four is approximately $249,150 based on the Washington-Arlington-Alexandria metropolitan area."
   },
-  "net_metering": "Washington D.C. has strong net metering for systems up to 1 MW. Customers receive credit at the full retail rate for excess generation. D.C. also has a Renewable Portfolio Standard requiring 100% renewable energy by 2032 and a Solar Renewable Energy Credit (SREC) market that provides additional compensation for solar generation.",
+  "net_metering": "Washington, D.C., customers on Pepco's default Standard Offer Service receive kilowatt-hour credits for solar electricity generated beyond their monthly use. At the end of the year, production exceeding annual consumption is paid only at the generation rate.",
   "state_tax_credits": [
     {
       "name": "D.C. Property Tax Exemption for Renewable Energy",
       "amount": "5-year property tax exemption for the added value of qualifying renewable energy improvements",
       "eligible_items": "Solar photovoltaic systems, solar thermal systems, and other qualifying renewable energy installations",
       "details": "D.C. provides a temporary property tax exemption for the increased property value attributable to renewable energy systems.",
-      "url": "https://doee.dc.gov/service/solar-energy"
+      "url": "https://doee.dc.gov/"
     }
   ],
   "state_rebate_programs": [
@@ -26,7 +26,7 @@
       "amount": "Up to $2,500 for heat pumps, up to $3,500 for weatherization, $300-$750 for heat pump water heaters, $50-$200 for ENERGY STAR appliances",
       "eligible_items": "Heat pumps (ductless and ducted), insulation, air sealing, heat pump water heaters, smart thermostats, ENERGY STAR appliances, LED lighting",
       "details": "The DCSEU is D.C.'s energy efficiency utility, providing rebates, technical assistance, and financing for energy efficiency improvements. Enhanced incentives are available for income-qualifying households. Funded by the Sustainable Energy Trust Fund.",
-      "url": "https://www.dcseu.com/residential"
+      "url": "https://www.dcseu.com/homes"
     },
     {
       "name": "Solar for All",
@@ -51,7 +51,7 @@
       "programs": [
         {
           "name": "Pepco Residential Energy Savings Rebates",
-          "amount": "Up to $1,500 for heat pumps, $500 for insulation, $200 for smart thermostats, $100-$300 for ENERGY STAR appliances",
+          "amount": "$250 to $5,000 through DCSEU for electric heat pumps, central AC and heat pump water heaters, $500 for insulation, $200 for smart thermostats, $100-$300 for ENERGY STAR appliances",
           "eligible_items": "High-efficiency heat pumps, central air conditioners, insulation, air sealing, smart thermostats, ENERGY STAR appliances, heat pump water heaters",
           "url": "https://www.pepco.com/WaysToSave/ForYourHome/Pages/default.aspx"
         },
@@ -74,9 +74,9 @@
       "programs": [
         {
           "name": "Washington Gas Residential Rebates",
-          "amount": "Up to $500 for high-efficiency furnaces, $300 for water heaters, $50 for smart thermostats",
+          "amount": "Up to $500 for high-efficiency furnaces, $100 off qualifying Rinnai water heaters, $50 for smart thermostats",
           "eligible_items": "High-efficiency natural gas furnaces, boilers, tankless water heaters, smart thermostats",
-          "url": "https://www.washingtongas.com/save-energy-money"
+          "url": "https://www.washingtongas.com/"
         }
       ]
     }

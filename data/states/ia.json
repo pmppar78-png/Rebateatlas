@@ -1,15 +1,15 @@
 {
   "state_code": "IA",
   "state_name": "Iowa",
-  "homes_hear_status": "pending",
-  "homes_hear_details": "Iowa's HOMES and HEAR programs are pending launch. The Iowa Economic Development Authority is developing program plans and implementation timelines using approximately $45 million in IRA funding allocated to the state.",
+  "homes_hear_status": "HOMES: Not listed as launched; HEAR: Not listed as launched",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Not listed as launched. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
   "state_energy_office": "Iowa Economic Development Authority - Energy Office",
   "state_energy_office_url": "https://www.iowaeda.com/energy/",
   "income_thresholds": {
-    "low_income_80_ami": "For a family of four in Des Moines, 80% AMI is approximately $62,400. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
-    "moderate_income_150_ami": "For a family of four in Des Moines, 150% AMI is approximately $117,000. Moderate-income households will qualify for partial rebates under HOMES when the program launches."
+    "low_income_80_ami": "For a family of four in Des Moines, 80% AMI is approximately $93,100. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
+    "moderate_income_150_ami": "For a family of four in Des Moines, 150% AMI is approximately $174,600. Moderate-income households will qualify for partial rebates under HOMES when the program launches."
   },
-  "net_metering": "Iowa requires investor-owned utilities to offer net metering under the state's alternate energy production (AEP) facility rules. Systems up to 500 kW qualify. Excess generation is credited at the utility's avoided cost rate. Municipal and cooperative utilities may have different policies.",
+  "net_metering": "Iowa's two large investor-owned electric utilities, MidAmerican Energy and Alliant Energy's Interstate Power and Light, credit exported solar electricity at the retail volumetric rate, including applicable riders. Iowa Code 476.49 sets that outflow rate and continues it for 20 years for an eligible facility. Municipal utilities and rural cooperatives are not covered by the same tariff rules.",
   "state_tax_credits": [
     {
       "name": "Iowa Solar Energy System Tax Credit",
@@ -43,7 +43,7 @@
           "name": "MidAmerican Energy HVAC Rebates",
           "amount": "$200-$1,200 depending on equipment type and efficiency",
           "eligible_items": "High-efficiency furnaces, central air conditioners, heat pumps, ductless mini-splits",
-          "url": "https://www.midamericanenergy.com/saving-at-home"
+          "url": "https://www.midamericanenergy.com/homecheck"
         }
       ]
     },
@@ -52,7 +52,7 @@
       "programs": [
         {
           "name": "Alliant Energy Residential Rebates",
-          "amount": "$50-$1,200 depending on measure",
+          "amount": "Air-source heat pumps $300–$713; geothermal heat pumps $900–$1,200; heat pump water heaters $225",
           "eligible_items": "Heat pumps, central air conditioners, furnaces, insulation, smart thermostats, heat pump water heaters",
           "url": "https://www.alliantenergy.com/WaysToSave/RebatesAndDiscounts"
         },

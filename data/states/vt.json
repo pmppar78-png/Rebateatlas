@@ -1,15 +1,15 @@
 {
   "state_code": "VT",
   "state_name": "Vermont",
-  "homes_hear_status": "launched",
-  "homes_hear_details": "Vermont has launched its HOMES and HEAR rebate programs under the Inflation Reduction Act. Efficiency Vermont, the state's energy efficiency utility, is a key partner in administering these programs alongside the Vermont Department of Public Service, providing rebates for whole-home efficiency and high-efficiency electric equipment.",
+  "homes_hear_status": "HOMES: Not listed as launched; HEAR: Not listed as launched",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Not listed as launched. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
   "state_energy_office": "Vermont Department of Public Service",
   "state_energy_office_url": "https://publicservice.vermont.gov/",
   "income_thresholds": {
-    "low_income_80_ami": "For Vermont, 80% of Area Median Income varies by county. In Chittenden County (Burlington), 80% AMI for a family of four is approximately $73,200. In Rutland County, it is approximately $60,400.",
-    "moderate_income_150_ami": "For Vermont, 150% of Area Median Income varies by county. In Chittenden County (Burlington), 150% AMI for a family of four is approximately $137,250. In Rutland County, it is approximately $113,250."
+    "low_income_80_ami": "For Vermont, 80% of Area Median Income varies by county. In Chittenden County (Burlington), 80% AMI for a family of four is approximately $99,750. In Rutland County, it is approximately $83,750.",
+    "moderate_income_150_ami": "For Vermont, 150% of Area Median Income varies by county. In Chittenden County (Burlington), 150% AMI for a family of four is approximately $185,100. In Rutland County, it is approximately $147,750."
   },
-  "net_metering": "Vermont has a robust net metering program for systems up to 500 kW. Residential customers receive credit for excess generation at a rate that includes an adjustor based on siting and technology. Credits can be carried forward indefinitely. Vermont's net metering rules are among the most favorable in the country.",
+  "net_metering": "Vermont pays for exported solar electricity with dollar credits based on a blended residential rate, adjusted for where the system sits and who keeps its renewable energy credits. The Vermont Public Utility Commission's Rule 5.100 gives each credit 12 months to be used.",
   "state_tax_credits": [
     {
       "name": "Vermont Sales Tax Exemption for Renewable Energy",
@@ -68,7 +68,7 @@
           "name": "Residential Efficiency Programs",
           "amount": "Varies; coordinates with Efficiency Vermont rebates",
           "eligible_items": "Heat pumps, insulation, ENERGY STAR appliances, heat pump water heaters",
-          "url": "https://vermontelectric.coop/programs-services"
+          "url": "https://vermontelectric.coop/"
         }
       ]
     },
@@ -79,7 +79,7 @@
           "name": "BED Residential Rebates",
           "amount": "Additional incentives beyond Efficiency Vermont, varies by measure",
           "eligible_items": "Heat pumps, heat pump water heaters, insulation, weatherization, EV chargers",
-          "url": "https://www.burlingtonelectric.com/save-energy"
+          "url": "https://www.burlingtonelectric.com/"
         }
       ]
     }

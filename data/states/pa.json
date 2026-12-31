@@ -1,15 +1,15 @@
 {
   "state_code": "PA",
   "state_name": "Pennsylvania",
-  "homes_hear_status": "launched",
-  "homes_hear_details": "Pennsylvania has launched its HOMES and HEAR rebate programs under the Inflation Reduction Act. The Pennsylvania Department of Environmental Protection (DEP) is administering the programs, providing rebates for whole-home energy efficiency improvements and high-efficiency electric equipment.",
+  "homes_hear_status": "HOMES: Launching 2027; HEAR: Launching 2027",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Launching 2027. HEAR: Launching 2027. Pennsylvania received DOE approval to begin launching Penn Energy Savers; the resident application is not yet open and a statewide launch is expected in spring 2027. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
   "state_energy_office": "Pennsylvania Department of Environmental Protection - Energy Programs Office",
   "state_energy_office_url": "https://www.dep.pa.gov/Citizens/Energy/Pages/default.aspx",
   "income_thresholds": {
-    "low_income_80_ami": "For Pennsylvania, 80% of Area Median Income varies by county. In Philadelphia County, 80% AMI for a family of four is approximately $65,400. In Allegheny County (Pittsburgh), it is approximately $64,150.",
-    "moderate_income_150_ami": "For Pennsylvania, 150% of Area Median Income varies by county. In Philadelphia County, 150% AMI for a family of four is approximately $122,650. In Allegheny County (Pittsburgh), it is approximately $120,300."
+    "low_income_80_ami": "For Pennsylvania, 80% of Area Median Income varies by county. In Philadelphia County, 80% AMI for a family of four is approximately $98,150. In Allegheny County (Pittsburgh), it is approximately $88,300.",
+    "moderate_income_150_ami": "For Pennsylvania, 150% of Area Median Income varies by county. In Philadelphia County, 150% AMI for a family of four is approximately $184,050. In Allegheny County (Pittsburgh), it is approximately $165,600."
   },
-  "net_metering": "Pennsylvania has net metering rules for systems up to 50 kW for residential customers. Customers receive credit at the full retail rate for excess generation. Credits carry forward at the price-to-compare rate and any annual excess is compensated at the price-to-compare rate.",
+  "net_metering": "Under 52 Pa. Code section 75.13, a residential system of not more than 50 kW is credited at the full retail kilowatt-hour rate, including generation, transmission, and distribution charges, up to the electricity used during the billing period. Excess kilowatt-hours carry forward at the full retail rate. Any excess left at the end of the year is compensated at the default service provider's price-to-compare rate.",
   "state_tax_credits": [],
   "state_rebate_programs": [
     {
@@ -35,7 +35,7 @@
       "programs": [
         {
           "name": "PECO Residential Energy Efficiency Rebates",
-          "amount": "Up to $500 for heat pumps, $200 for smart thermostats, $250 for insulation, $50-$150 for ENERGY STAR appliances",
+          "amount": "$200 or $300 for air-source heat pumps ($150 or $300 for ductless mini-splits); up to $50 for smart thermostats; check current amount for insulation and appliances",
           "eligible_items": "High-efficiency HVAC systems, heat pumps, smart thermostats, insulation, ENERGY STAR appliances, LED lighting",
           "url": "https://www.peco.com/ways-to-save/for-your-home"
         },
@@ -52,9 +52,9 @@
       "programs": [
         {
           "name": "PPL Residential Rebate Programs",
-          "amount": "Up to $500 for heat pumps, $300 for insulation, $100 for smart thermostats",
+          "amount": "$225 or $325 for ENERGY STAR air-source heat pumps; check current amount for insulation and smart thermostats",
           "eligible_items": "High-efficiency HVAC, heat pumps, heat pump water heaters, smart thermostats, insulation",
-          "url": "https://www.pplelectric.com/save-energy-and-money/for-your-home.aspx"
+          "url": "https://www.pplelectric.com/"
         }
       ]
     },
@@ -63,9 +63,9 @@
       "programs": [
         {
           "name": "Duquesne Light Watt Choices Residential Rebates",
-          "amount": "Up to $500 for HVAC, $200 for insulation, $100 for smart thermostats",
+          "amount": "Up to $425 for heat pumps; up to $400 for building insulation; $50 for thermostats",
           "eligible_items": "High-efficiency heat pumps, central air conditioners, insulation, smart thermostats, ENERGY STAR appliances",
-          "url": "https://www.duquesnelight.com/energy-money-savings/residential-savings"
+          "url": "https://dlcenergyrebates.com/"
         }
       ]
     }

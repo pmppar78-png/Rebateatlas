@@ -1,22 +1,22 @@
 {
   "state_code": "ID",
   "state_name": "Idaho",
-  "homes_hear_status": "pending",
-  "homes_hear_details": "Idaho's HOMES and HEAR programs are pending launch. The Idaho Office of Energy and Mineral Resources is developing program guidelines and implementation plans using approximately $30 million in IRA funding allocated to the state.",
+  "homes_hear_status": "HOMES: Not Participating; HEAR: Not Participating",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not Participating. HEAR: Not Participating. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
   "state_energy_office": "Idaho Office of Energy and Mineral Resources",
   "state_energy_office_url": "https://oemr.idaho.gov/",
   "income_thresholds": {
-    "low_income_80_ami": "For a family of four in Boise, 80% AMI is approximately $58,250. Low-income households will qualify for the highest rebate levels under HOMES when launched.",
-    "moderate_income_150_ami": "For a family of four in Boise, 150% AMI is approximately $109,200. Moderate-income households will qualify for partial rebates under HOMES when launched."
+    "low_income_80_ami": "For a family of four in Boise, 80% AMI is approximately $88,550. Low-income households will qualify for the highest rebate levels under HOMES when launched.",
+    "moderate_income_150_ami": "For a family of four in Boise, 150% AMI is approximately $166,050. Moderate-income households will qualify for partial rebates under HOMES when launched."
   },
-  "net_metering": "Idaho offers net metering for systems up to 100 kW for residential customers. Customers receive a credit at the utility's avoided cost rate for excess generation, which is lower than the retail rate. Credits carry over monthly and are reconciled annually.",
+  "net_metering": "Idaho Power no longer credits new solar customers at the retail rate. Non-legacy customers, those who applied after December 20, 2020, receive an export credit rate that varies by season and time of day. The Idaho PUC set the 2025-2026 rates at about 15.68 cents per kWh for summer on-peak, 3.39 cents for summer off-peak, and 2.90 cents for non-summer hours, and suspended updates until 2028.",
   "state_tax_credits": [
     {
       "name": "Idaho Residential Alternative Energy Tax Deduction",
       "amount": "40% of cost in year one (up to $5,000), then 20% per year for the next three years (up to $5,000 total deduction)",
       "eligible_items": "Solar PV, solar thermal, geothermal, wind, and fuel cell systems for residential properties",
       "details": "This is a state income tax deduction, not a credit. The total deduction cannot exceed $20,000 over four years. Must be for the taxpayer's primary residence in Idaho.",
-      "url": "https://tax.idaho.gov/taxes/income-tax/credits-deductions/"
+      "url": "https://tax.idaho.gov/taxes/income-tax/"
     }
   ],
   "state_rebate_programs": [
@@ -35,7 +35,7 @@
       "programs": [
         {
           "name": "Home Improvement Program",
-          "amount": "Varies by measure: up to $1,000 for heat pumps, $100-$400 for weatherization",
+          "amount": "Varies by measure: $800 for ducted heat pumps or $400 for ductless heat pumps, $100-$400 for weatherization",
           "eligible_items": "Ductless heat pumps, central heat pumps, insulation, windows, smart thermostats",
           "url": "https://www.idahopower.com/energy-environment/ways-to-save/savings-for-your-home/"
         },

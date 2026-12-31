@@ -1,15 +1,15 @@
 {
   "state_code": "SD",
   "state_name": "South Dakota",
-  "homes_hear_status": "pending",
-  "homes_hear_details": "South Dakota has not yet launched its HOMES or HEAR rebate programs under the Inflation Reduction Act. The South Dakota Governor's Office of Economic Development is the designated state entity, and program design is still in early stages.",
+  "homes_hear_status": "HOMES: Not Participating; HEAR: Not Participating",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not Participating. HEAR: Not Participating. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
   "state_energy_office": "South Dakota Governor's Office of Economic Development",
   "state_energy_office_url": "https://sdgoed.com/",
   "income_thresholds": {
-    "low_income_80_ami": "For South Dakota, 80% of Area Median Income varies by county. In Minnehaha County (Sioux Falls), 80% AMI for a family of four is approximately $66,300. In Pennington County (Rapid City), it is approximately $59,050.",
-    "moderate_income_150_ami": "For South Dakota, 150% of Area Median Income varies by county. In Minnehaha County (Sioux Falls), 150% AMI for a family of four is approximately $124,350. In Pennington County (Rapid City), it is approximately $110,700."
+    "low_income_80_ami": "For South Dakota, 80% of Area Median Income varies by county. In Minnehaha County (Sioux Falls), 80% AMI for a family of four is approximately $94,950. In Pennington County (Rapid City), it is approximately $81,050.",
+    "moderate_income_150_ami": "For South Dakota, 150% of Area Median Income varies by county. In Minnehaha County (Sioux Falls), 150% AMI for a family of four is approximately $178,050. In Pennington County (Rapid City), it is approximately $151,950."
   },
-  "net_metering": "South Dakota has a net metering policy for systems up to 100 kW. Investor-owned utilities are required to offer net metering, with customers receiving credit at the retail rate for excess generation. Credits carry forward monthly with an annual true-up.",
+  "net_metering": "South Dakota does not require net metering. The South Dakota Public Utilities Commission says state policymakers chose not to implement mandatory net metering. Small generators can still sell power to their utility, but the purchase price must reflect the value of the generation and does not include transmission, distribution, and other costs that are part of retail rates.",
   "state_tax_credits": [],
   "state_rebate_programs": [
     {
@@ -18,7 +18,7 @@
       "amount": "Average expenditure of approximately $6,500 per home",
       "eligible_items": "Insulation, air sealing, heating system repair or replacement, windows, doors",
       "details": "Federally funded program for income-qualifying households at or below 200% of federal poverty level. Administered through community action agencies across South Dakota.",
-      "url": "https://dss.sd.gov/economicassistance/energyassistance.aspx"
+      "url": "https://dss.sd.gov/economicassistance/energy_weatherization_assistance.aspx"
     }
   ],
   "top_utilities": [
@@ -27,7 +27,7 @@
       "programs": [
         {
           "name": "Black Hills Energy Residential Rebates",
-          "amount": "Up to $500 for high-efficiency furnaces, $200 for water heaters, $50 for smart thermostats",
+          "amount": "Up to $500 for high-efficiency furnaces, $250 for heat pump water heaters (2026 form; check current amount), up to $75 for smart thermostats (2026 form)",
           "eligible_items": "High-efficiency natural gas furnaces, tankless water heaters, smart thermostats, insulation",
           "url": "https://www.blackhillsenergy.com/efficiency-and-savings/residential-rebates"
         },
@@ -44,7 +44,7 @@
       "programs": [
         {
           "name": "Xcel Energy Residential Rebates",
-          "amount": "Up to $800 for heat pumps, $300 for insulation, $75 for smart thermostats",
+          "amount": "$500 to $2,000 for air-source heat pumps depending on equipment, $300 for insulation, $75 for smart thermostats",
           "eligible_items": "High-efficiency heat pumps, central air conditioners, insulation, smart thermostats",
           "url": "https://www.xcelenergy.com/programs_and_rebates/residential_programs_and_rebates"
         }
@@ -57,7 +57,7 @@
           "name": "Residential Energy Efficiency Rebates",
           "amount": "Varies by measure",
           "eligible_items": "High-efficiency HVAC, insulation, ENERGY STAR appliances",
-          "url": "https://www.midamericanenergy.com/savings-and-efficiency"
+          "url": "https://www.midamericanenergy.com/"
         }
       ]
     }

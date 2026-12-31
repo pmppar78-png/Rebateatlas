@@ -1,15 +1,15 @@
 {
   "state_code": "OH",
   "state_name": "Ohio",
-  "homes_hear_status": "pending",
-  "homes_hear_details": "Ohio has not yet launched its HOMES or HEAR rebate programs under the Inflation Reduction Act. The Ohio Development Services Agency - Office of Community Development is the designated state entity coordinating with the U.S. Department of Energy on program planning.",
+  "homes_hear_status": "HOMES: Not listed as launched; HEAR: Not listed as launched",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Not listed as launched. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
   "state_energy_office": "Ohio Development Services Agency - Office of Community Development",
-  "state_energy_office_url": "https://development.ohio.gov/community/energy",
+  "state_energy_office_url": "https://www.energy.gov/cmei/scep/wap/weatherization-assistance-program",
   "income_thresholds": {
-    "low_income_80_ami": "For Ohio, 80% of Area Median Income varies by county. In Franklin County (Columbus), 80% AMI for a family of four is approximately $65,200. In Cuyahoga County (Cleveland), it is approximately $59,700.",
-    "moderate_income_150_ami": "For Ohio, 150% of Area Median Income varies by county. In Franklin County (Columbus), 150% AMI for a family of four is approximately $122,250. In Cuyahoga County (Cleveland), it is approximately $111,900."
+    "low_income_80_ami": "For Ohio, 80% of Area Median Income varies by county. In Franklin County (Columbus), 80% AMI for a family of four is approximately $89,200. In Cuyahoga County (Cleveland), it is approximately $84,000.",
+    "moderate_income_150_ami": "For Ohio, 150% of Area Median Income varies by county. In Franklin County (Columbus), 150% AMI for a family of four is approximately $167,250. In Cuyahoga County (Cleveland), it is approximately $157,500."
   },
-  "net_metering": "Ohio has net metering rules for customer-owned generating facilities up to the customer's load. Customers receive credit at the retail rate for excess generation, carried forward to subsequent billing periods. Ohio law requires all electric distribution utilities to offer net metering.",
+  "net_metering": "Under Ohio Administrative Code Rule 4901:1-10-28, when a customer-generator on the utility's standard net metering tariff sends the utility more electricity than it receives in a monthly billing cycle, the excess is converted to a monetary credit at the energy component of the utility's standard service offer. That credit carries forward on future bills. It is not a credit at the full retail rate. A customer-generator must size the system so it does not exceed 120 percent of its electricity requirements at interconnection.",
   "state_tax_credits": [],
   "state_rebate_programs": [
     {
@@ -18,7 +18,7 @@
       "amount": "Average expenditure of approximately $7,200 per home",
       "eligible_items": "Insulation, air sealing, heating system repair or replacement, windows, doors, health and safety improvements",
       "details": "Federally funded program for income-qualifying households at or below 200% of federal poverty level. Administered through local community action agencies across Ohio.",
-      "url": "https://development.ohio.gov/individual/energy-assistance/home-weatherization-assistance-program"
+      "url": "https://www.energy.gov/cmei/scep/wap/weatherization-assistance-program"
     },
     {
       "name": "Home Energy Assistance Program (HEAP)",
@@ -26,7 +26,7 @@
       "amount": "One-time assistance payment varies by household size and income",
       "eligible_items": "Heating and cooling bill assistance for income-qualifying households",
       "details": "Provides assistance with energy bills for eligible low-income Ohio residents. Eligibility is based on income at or below 175% of the federal poverty level.",
-      "url": "https://development.ohio.gov/individual/energy-assistance/heap"
+      "url": "https://www.energy.gov/cmei/scep/wap/weatherization-assistance-program"
     }
   ],
   "top_utilities": [
@@ -35,7 +35,7 @@
       "programs": [
         {
           "name": "AEP Ohio Energy Efficiency Rebates",
-          "amount": "Up to $500 for heat pumps, $300 for smart thermostats and insulation, $50-$200 for ENERGY STAR appliances",
+          "amount": "Check current amount for heat pumps and insulation; up to $75 instant discount or $50 enrollment gift card for smart thermostats; check current amount for appliances",
           "eligible_items": "High-efficiency HVAC systems, heat pumps, smart thermostats, insulation, ENERGY STAR appliances, heat pump water heaters",
           "url": "https://www.aepohio.com/savings/"
         },

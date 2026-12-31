@@ -1,29 +1,29 @@
 {
   "state_code": "CO",
   "state_name": "Colorado",
-  "homes_hear_status": "launched",
-  "homes_hear_details": "Colorado has launched its HOMES and HEAR rebate programs under the Inflation Reduction Act. The Colorado Energy Office (CEO) administers the programs, building on the state's strong existing energy efficiency infrastructure and commitment to climate goals.",
+  "homes_hear_status": "HOMES: Open Now (limited eligibility) (launched December 2026 for manufactured/mobile homes and large multifamily buildings); HEAR: Open Now",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Open Now (limited eligibility) (launched December 2026 for manufactured/mobile homes and large multifamily buildings). HEAR: Open Now. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
   "state_energy_office": "Colorado Energy Office (CEO)",
   "state_energy_office_url": "https://energyoffice.colorado.gov/",
   "income_thresholds": {
-    "low_income_80_ami": "For Colorado, 80% of Area Median Income varies by county. In Denver County, 80% AMI for a family of four is approximately $72,250. Mountain resort communities may have higher AMI thresholds.",
-    "moderate_income_150_ami": "For Colorado, 150% of Area Median Income in Denver County for a family of four is approximately $135,450."
+    "low_income_80_ami": "For Colorado, 80% of Area Median Income varies by county. In Denver County, 80% AMI for a family of four is approximately $106,800. Mountain resort communities may have higher AMI thresholds.",
+    "moderate_income_150_ami": "For Colorado, 150% of Area Median Income in Denver County for a family of four is approximately $216,000."
   },
-  "net_metering": "Colorado requires net metering for investor-owned utilities and most cooperative utilities under Colorado Revised Statutes 40-2-124. Residential systems up to 25 kW qualify. Customers receive credits at the full retail rate. Excess credits roll over monthly and are trued up annually. Some co-ops have adopted different compensation structures.",
+  "net_metering": "Under 4 CCR 723-3 section 3664, investor-owned utilities carry excess solar kilowatt-hours forward month to month at a ratio of 1 to 1 against the customer's retail kilowatt-hour consumption. Within 60 days after the calendar year, the utility compensates the customer for accrued excess credits at its average hourly incremental cost of electricity supply, unless the customer elects to roll the credits forward indefinitely.",
   "state_tax_credits": [
     {
       "name": "Colorado Heat Pump and Energy Efficiency Tax Credit",
       "amount": "Up to $1,500 for qualifying heat pump systems; varies by measure for other improvements",
       "eligible_items": "Heat pumps (air source and ground source), heat pump water heaters, electric panel upgrades, insulation, air sealing, energy-efficient windows",
       "details": "Colorado enacted tax credits for residential energy efficiency and electrification as part of its climate legislation. Credits can be combined with HEAR/HOMES rebates where available. Income-qualified residents may receive enhanced benefits.",
-      "url": "https://energyoffice.colorado.gov/"
+      "url": "https://energyoffice.colorado.gov/hptc"
     },
     {
       "name": "Colorado Residential Renewable Energy Tax Credit",
       "amount": "Varies; check the Colorado Energy Office for the current amount",
       "eligible_items": "Solar photovoltaic systems, solar thermal systems, small wind systems",
       "details": "Colorado previously offered a state tax credit for residential renewables. The credit has been modified over time. Check current availability as the state has adjusted incentives alongside federal ITC availability.",
-      "url": "https://energyoffice.colorado.gov/"
+      "url": "https://energyoffice.colorado.gov/funding-financing-residents"
     }
   ],
   "state_rebate_programs": [
@@ -58,15 +58,15 @@
       "programs": [
         {
           "name": "Residential Heating Efficiency Rebates",
-          "amount": "Up to $2,500 for qualifying heat pumps; up to $800 for furnaces",
+          "amount": "$300 to $600 per cooling ton for air-source heat pumps; up to $800 for furnaces",
           "eligible_items": "Cold-climate air source heat pumps, ground source heat pumps, high-efficiency furnaces, boilers, smart thermostats",
           "url": "https://co.my.xcelenergy.com/s/residential/heating-cooling"
         },
         {
           "name": "Home Insulation Rebate",
-          "amount": "Up to $700 for attic insulation; up to $2,000 for comprehensive improvements",
+          "amount": "30% of project cost (up to $500 for attic insulation, $400 for air sealing and $350 for wall insulation)",
           "eligible_items": "Attic insulation, wall insulation, air sealing, duct sealing",
-          "url": "https://co.my.xcelenergy.com/s/residential/home-insulation"
+          "url": "https://co.my.xcelenergy.com/s/residential"
         },
         {
           "name": "Refrigerator and Freezer Recycling",
@@ -87,9 +87,9 @@
       "programs": [
         {
           "name": "Residential Rebate Program",
-          "amount": "Up to $1,000 for heat pumps; varies for other measures",
+          "amount": "$1,500 or $3,000 for qualifying heat pumps; varies for other measures",
           "eligible_items": "Heat pumps, high-efficiency water heaters, smart thermostats, insulation",
-          "url": "https://www.csu.org/Pages/Residential-Rebates.aspx"
+          "url": "https://www.csu.org/rebates-incentives/"
         }
       ]
     },

@@ -1,15 +1,15 @@
 {
   "state_code": "OK",
   "state_name": "Oklahoma",
-  "homes_hear_status": "pending",
-  "homes_hear_details": "Oklahoma has not yet launched its HOMES or HEAR rebate programs under the Inflation Reduction Act. The Oklahoma Department of Commerce - Division of Community Affairs and Development is the designated state entity coordinating with the U.S. Department of Energy.",
+  "homes_hear_status": "HOMES: Not listed as launched; HEAR: Not listed as launched",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Not listed as launched. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
   "state_energy_office": "Oklahoma Department of Commerce - Division of Community Affairs and Development",
   "state_energy_office_url": "https://www.okcommerce.gov/community/energy/",
   "income_thresholds": {
-    "low_income_80_ami": "For Oklahoma, 80% of Area Median Income varies by county. In Oklahoma County (Oklahoma City), 80% AMI for a family of four is approximately $58,150. In Tulsa County, it is approximately $57,900.",
-    "moderate_income_150_ami": "For Oklahoma, 150% of Area Median Income varies by county. In Oklahoma County (Oklahoma City), 150% AMI for a family of four is approximately $109,050. In Tulsa County, it is approximately $108,600."
+    "low_income_80_ami": "For Oklahoma, 80% of Area Median Income varies by county. In Oklahoma County (Oklahoma City), 80% AMI for a family of four is approximately $77,850. In Tulsa County, it is approximately $76,000.",
+    "moderate_income_150_ami": "For Oklahoma, 150% of Area Median Income varies by county. In Oklahoma County (Oklahoma City), 150% AMI for a family of four is approximately $145,950. In Tulsa County, it is approximately $142,500."
   },
-  "net_metering": "Oklahoma adopted a net metering policy that applies to systems up to 100 kW for residential customers. However, in 2014, Oklahoma passed legislation allowing utilities to charge a fixed monthly surcharge to distributed generation customers. The Oklahoma Corporation Commission sets specific rates that may include demand charges for solar customers.",
+  "net_metering": "Oklahoma uses a two-part method to pay for home solar. Within each billing period, solar production offsets electricity use at full retail energy rates. Any production beyond consumption is purchased by the utility at its avoided energy cost.",
   "state_tax_credits": [],
   "state_rebate_programs": [
     {
@@ -27,15 +27,15 @@
       "programs": [
         {
           "name": "OG&E Residential Rebates",
-          "amount": "Up to $500 for heat pumps, $200 for smart thermostats, $250 for insulation",
+          "amount": "Up to $3,000 for HVAC burnout replacement, $50 for smart thermostats, up to $500 for attic and wall insulation",
           "eligible_items": "High-efficiency heat pumps, central air conditioners, smart thermostats, insulation, duct sealing",
-          "url": "https://oge.com/residential-customers/save-energy-money"
+          "url": "https://oge.com/"
         },
         {
           "name": "OG&E Home Energy Efficiency Audit",
           "amount": "Free online home energy assessment",
           "eligible_items": "Home energy evaluation identifying savings opportunities",
-          "url": "https://oge.com/residential-customers/save-energy-money"
+          "url": "https://oge.com/"
         }
       ]
     },
@@ -55,9 +55,9 @@
       "programs": [
         {
           "name": "Residential Efficiency Rebates",
-          "amount": "Up to $400 for high-efficiency furnaces, $200 for water heaters",
+          "amount": "$650 for a new 95%+ AFUE furnace, $325 for a tankless water heater or $650 for a condensing tank water heater",
           "eligible_items": "High-efficiency natural gas furnaces, tankless water heaters, smart thermostats",
-          "url": "https://www.oklahomanaturalgas.com/save-money-energy"
+          "url": "https://www.oklahomanaturalgas.com/"
         }
       ]
     }

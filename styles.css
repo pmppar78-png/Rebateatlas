@@ -38,6 +38,17 @@
   box-sizing: border-box;
 }
 
+
+/* Default readable links throughout the dark theme.
+   :where keeps specificity low enough for existing navigation and button styles. */
+:where(html body) a:where(:link,:visited),
+:where(html body) a:where(:hover,:focus,:focus-visible) {
+  color: #7ee8ff;
+}
+:where(html body) a:where(:visited) {
+  color: #e0c3ff;
+}
+
 body {
   margin: 0;
   min-height: 100vh;
@@ -375,7 +386,11 @@ textarea:focus {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
 }
+.chip-row li { margin: 0; padding: 0; }
 
 .chip {
   padding: 6px 11px;
@@ -470,11 +485,15 @@ a.chip-link:hover {
 }
 
 .inline-link {
-  color: var(--accent);
+  color: #7ee8ff;
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
 }
+.inline-link:visited { color: #e0c3ff; }
+.inline-link:hover, .inline-link:focus, .inline-link:focus-visible { color: #ffffff; }
+.utility-state-jumps { display: flex; flex-wrap: wrap; gap: 8px 20px; padding: 0; list-style: none; }
+.utility-directory { margin: 18px 0; }
 
 /* Breadcrumb navigation */
 .breadcrumb {
@@ -1273,3 +1292,402 @@ body.menu-open {
     color: #fff;
   }
 }
+
+/* ====================================================================
+   Stream D — Wave 2 / 3.1 header, footer, navigation, mobile-first layout
+   Loaded last so it wins over older mobile rules.
+   ==================================================================== */
+html { -webkit-text-size-adjust: 100%; }
+body { overflow-x: clip; }
+img, svg, video, iframe, table { max-width: 100%; }
+
+/* Header: one row on every width */
+.site-header {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 20px;
+  background: rgba(5, 8, 22, 0.94);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.site-header .site-brand { flex: 0 0 auto; min-width: 0; }
+a.site-brand, a.site-brand:link, a.site-brand:visited { color: inherit; text-decoration: none; }
+.site-header .site-nav {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 2px;
+  margin-left: auto;
+}
+.site-header .site-nav .nav-link { padding: 8px 10px; white-space: nowrap; color: #d5dcf0; }
+.site-header .site-nav .nav-link:hover,
+.site-header .site-nav .nav-link:focus-visible { color: #ffffff; background: rgba(255, 255, 255, 0.08); }
+.site-header .site-nav .nav-link-active { background: rgba(32, 211, 107, 0.16); color: #6ee7b7; }
+
+/* Old unstyled close button inside the desktop nav (the "white square") */
+.site-nav .nav-close,
+.site-nav .nav-divider,
+.site-nav .header-ai-cta { display: none !important; }
+
+/* Single high-contrast AI CTA: dark ink on green (about 10:1) */
+.header-ai-cta,
+.header-ai-cta:link,
+.header-ai-cta:visited,
+.header-ai-cta:focus,
+.header-ai-cta:hover,
+.btn-primary,
+.btn-ai-promo,
+.btn-ai-promo:link,
+.btn-ai-promo:visited,
+.btn-ai-promo:hover,
+.menu-link--ai,
+.menu-link--ai:link,
+.menu-link--ai:visited {
+  background: #20d36b !important;
+  color: #06140c !important;
+}
+.site-header > .header-ai-cta { flex: 0 0 auto; padding: 9px 16px; }
+
+/* Hamburger */
+.nav-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.06);
+  color: #f9fbff;
+}
+.nav-toggle:focus-visible,
+.header-ai-cta:focus-visible,
+.menu-link:focus-visible,
+.menu-close:focus-visible,
+.quick-actions a:focus-visible,
+.breadcrumb a:focus-visible {
+  outline: 3px solid #6ee7b7;
+  outline-offset: 2px;
+}
+
+/* Below 1024px: logo + AI pill + hamburger; links live in the drawer */
+@media (max-width: 1023px) {
+  .site-header .site-nav { display: none !important; }
+  .site-header > .header-ai-cta {
+    display: inline-flex !important;
+    margin-left: auto;
+  }
+  .nav-toggle { display: inline-flex !important; }
+}
+/* Desktop keeps the full single-row nav; the drawer stays reachable from the keyboard-free
+   hamburger only below 1024px, so the desktop header has no extra button. */
+
+/* Drawer works on mobile and desktop */
+.menu-drawer,
+.menu-backdrop { display: block !important; }
+.menu-drawer { visibility: hidden; }
+.menu-drawer.open { visibility: visible; }
+.menu-backdrop { visibility: hidden; }
+.menu-backdrop.open { visibility: visible; }
+.menu-drawer .menu-link { color: #f3f4f6; }
+.menu-drawer .menu-group {
+  margin: 14px 4px 4px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #a3acc7;
+}
+.menu-drawer .menu-close { min-width: 44px; min-height: 44px; }
+
+/* The retired mobile quick-links bar and the platform snippet drawer stay hidden */
+.mobile-quick-links,
+.ra-drawer,
+.ra-overlay { display: none !important; }
+
+/* Breadcrumbs. On the homepage the trail is only "Home", so it is kept for assistive tech
+   and crawlers but not shown, to protect the mobile first screen. */
+.page-home .breadcrumb {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  margin: 0;
+}
+/* Breadcrumbs */
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 6px;
+  margin: 0 0 14px;
+  font-size: 0.84rem;
+  color: #c3cbe3;
+}
+.breadcrumb a { color: #6ee7b7; text-decoration: underline; text-underline-offset: 2px; }
+.breadcrumb [aria-current="page"] { color: #e5e7eb; }
+.breadcrumb-sep { color: #8b95b5; opacity: 1; }
+
+/* Homepage first screen */
+.quick-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 4px; }
+.quick-actions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(255, 255, 255, 0.06);
+  color: #f3f4f6;
+  text-decoration: none;
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+.quick-actions a:hover { border-color: #20d36b; }
+
+@media (max-width: 640px) {
+  .content { padding: 10px 12px 64px; }
+  .site-header { padding: 6px 10px; gap: 8px; }
+  .site-header .site-title { font-size: 1rem; }
+  .site-header > .header-ai-cta { padding: 8px 12px; font-size: 0.84rem; }
+  .page-home .hero {
+    display: flex;
+    flex-direction: column;
+    padding: 14px 14px 16px;
+    border-radius: 18px;
+  }
+  .page-home .hero > .eyebrow { order: 1; margin-bottom: 6px; }
+  .page-home .hero > h1 { order: 2; font-size: 1.55rem; line-height: 1.2; margin-bottom: 6px; }
+  .page-home .hero > .quick-actions { order: 3; margin: 6px 0 2px; }
+  .page-home .hero > .zip-form { order: 4; margin-top: 8px; }
+  .page-home .hero > #zip-results { order: 5; }
+  .page-home .hero > .lede { order: 6; margin: 12px 0 10px; font-size: 0.95rem; }
+  .page-home .hero > .hero-grid { order: 7; margin-bottom: 0; }
+  .page-home .hero .hero-card { padding: 10px 12px; }
+}
+
+/* Footer */
+.site-footer { color: #b8c0d9; }
+.site-footer a { color: #d5dcf0; }
+.site-footer .footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 14px;
+  margin: 8px 0;
+}
+.site-footer .footer-nav a { color: #d5dcf0; text-decoration: none; padding: 4px 0; }
+.site-footer .footer-nav a:hover { text-decoration: underline; }
+
+/* Monetization slots (blueprint section 5): reserved, never overlapping content or tools */
+.ad-slot { clear: both; max-width: 100%; overflow: hidden; }
+.ad-slot:empty { margin: 0 !important; }
+.partner-card,
+.quote-card,
+.monetize-slot {
+  margin: 16px 0;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+}
+.affiliate-disclosure { color: #b8c0d9; }
+
+/* Shared tool styles so calculator pages match the layout */
+.tool-form { display: grid; gap: 12px; margin: 16px 0; padding: 14px; border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 14px; background: rgba(255, 255, 255, 0.03); }
+.tool-form .field { display: grid; gap: 4px; }
+.tool-form input, .tool-form select { width: 100%; max-width: 100%; box-sizing: border-box; padding: 10px 12px; border-radius: 10px; border: 1px solid rgba(255, 255, 255, 0.2); background: #0b1220; color: #f9fafb; font-size: 16px; }
+.tool-results { margin: 16px 0; padding: 14px; border-radius: 14px; border: 1px solid rgba(32, 211, 107, 0.35); background: rgba(32, 211, 107, 0.06); overflow-wrap: anywhere; }
+.tool-results table { width: 100%; border-collapse: collapse; }
+.table-scroll { overflow-x: auto; max-width: 100%; }
+@media print {
+  .site-header, .menu-drawer, .menu-backdrop, .site-footer, .breadcrumb, .quick-actions { display: none !important; }
+}
+
+/* Stream D: wide content tables scroll inside their own box on narrow screens instead of widening the page. */
+@media (max-width: 640px) {
+  main table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* Program status badge strip (requested by the integration owner; markup owned by Stream A) */
+.status-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin: 12px 0 18px;
+  padding: 12px 14px;
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 12px;
+  background: rgba(255,255,255,0.04);
+}
+.status-item { margin: 0; font-size: 14px; line-height: 1.5; }
+.status-label { font-weight: 700; }
+.status-badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 13px;
+  color: #06140c;
+  background: #d1d5db;
+}
+.status-open, .status-limited { background: #20d36b; color: #06140c; }
+.status-launching2027 { background: #fcd34d; color: #1f1300; }
+.status-exhausted { background: #fca5a5; color: #2a0606; }
+.status-notlisted, .status-notparticipating { background: #e5e7eb; color: #111827; }
+.status-utility { background: #93c5fd; color: #061427; }
+.status-verified { flex-basis: 100%; font-size: 13px; opacity: 0.92; }
+
+/* Stream D: section 3.4 answer boxes, official sources, tracker dataset table, official next-step slots */
+.answer-box {
+  margin: 14px 0 18px;
+  padding: 12px 16px;
+  border-left: 4px solid #20d36b;
+  border-radius: 10px;
+  background: rgba(32, 211, 107, 0.07);
+}
+.answer-box p { margin: 0; }
+section.answer-box { max-width: 1100px; margin-left: auto; margin-right: auto; }
+.official-sources ul { padding-left: 20px; }
+.official-sources li { margin: 6px 0; }
+.sources-verified { color: #b8c0d9; font-size: 0.92rem; }
+.official-next-step {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.03);
+}
+.official-next-step p { margin: 0; }
+.tracker-table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+.tracker-table th, .tracker-table td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
+.tracker-table caption { text-align: left; color: #b8c0d9; font-size: 0.9rem; margin-bottom: 6px; }
+.tracker-note { color: #b8c0d9; font-size: 0.88rem; }
+.tracker-downloads { margin: 8px 0; }
+.official-resources .partner-grid { margin-bottom: 8px; }
+
+/* Footer links: override the legacy Netlify-injected rule that turns every nav link containing "ai" into a white-on-green button. */
+html body footer.site-footer nav.footer-nav a,
+html body footer.site-footer nav.footer-nav a:link,
+html body footer.site-footer nav.footer-nav a:visited,
+html body footer.site-footer nav.footer-nav a:hover,
+html body footer.site-footer nav.footer-nav a:focus {
+  color: #d5dcf0 !important;
+  background: transparent !important;
+  padding: 4px 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  display: inline !important;
+  font-size: inherit !important;
+  font-weight: inherit !important;
+  line-height: inherit !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+}
+html body footer.site-footer nav.footer-nav a:hover,
+html body footer.site-footer nav.footer-nav a:focus {
+  text-decoration: underline !important;
+}
+
+/* Readable links in amber update callouts, including every interaction state */
+html body .update-box a,
+html body .update-box a:link {
+  color: #7ee8ff !important;
+  background-color: transparent !important;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+html body .update-box a:visited {
+  color: #e0c3ff !important;
+  background-color: transparent !important;
+}
+html body .update-box a:hover,
+html body .update-box a:active {
+  color: #ffffff !important;
+  background-color: transparent !important;
+  text-decoration: underline;
+}
+html body .update-box a:focus,
+html body .update-box a:focus-visible {
+  color: #ffffff !important;
+  background-color: transparent !important;
+  text-decoration: underline;
+  outline: 2px solid #ffffff;
+  outline-offset: 3px;
+}
+
+/* Shared provider CTA: chat, tools and pages. */
+html body a.ra-affiliate-cta,
+html body a.ra-affiliate-cta:link,
+html body a.ra-affiliate-cta:visited {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  box-sizing: border-box;
+  min-height: 44px;
+  padding: 10px 18px !important;
+  border: 2px solid #20d36b !important;
+  border-radius: 10px !important;
+  background: #20d36b !important;
+  color: #06140c !important;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none !important;
+  white-space: normal !important;
+}
+html body a.ra-affiliate-cta:hover,
+html body a.ra-affiliate-cta:focus,
+html body a.ra-affiliate-cta:focus-visible {
+  background: #6ee7b7 !important;
+  border-color: #6ee7b7 !important;
+  color: #06140c !important;
+  text-decoration: underline !important;
+}
+html body a.ra-affiliate-cta:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+}
+.chat-partner-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
+.chat-partner-item { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; max-width: 100%; }
+.ra-affiliate-label { color: #f1f5f9; font-size: .85rem; font-weight: 600; }
+.chat-related { margin-top: 10px; }
+
+.ra-provider-options { margin-top: 16px; }
+.ra-page-providers { margin: 28px 0; padding: 20px; border-radius: 12px; background: #101827; }
+.ra-provider-heading { color: #f1f5f9; font-weight: 700; margin: 0 0 10px; }
+.ra-provider-options[hidden] { display: none !important; }
+
+@media (max-width: 420px) {
+  .site-header { gap: 6px; padding-left: 10px; padding-right: 10px; }
+  .site-header > .header-ai-cta { padding: 8px 8px !important; font-size: 0.78rem !important; white-space: nowrap; }
+}
+
+.review-notice {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  width: fit-content;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 6px 0;
+  padding: 4px 10px;
+  border: 1px solid rgba(147,197,253,0.35);
+  border-radius: 12px;
+  background: rgba(147,197,253,0.08);
+  font-size: 12px;
+  line-height: 1.4;
+}
+.review-notice-label { font-weight: 700; color: #93c5fd; margin-right: 4px; }
+.status-strip .review-notice { margin: 0; }

@@ -1,22 +1,22 @@
 {
   "state_code": "LA",
   "state_name": "Louisiana",
-  "homes_hear_status": "pending",
-  "homes_hear_details": "Louisiana's HOMES and HEAR programs are pending launch. The Louisiana Department of Natural Resources is developing program guidelines and implementation plans using approximately $63 million in IRA funding allocated to the state.",
+  "homes_hear_status": "HOMES: Not listed as launched; HEAR: Not listed as launched",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Not listed as launched. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
   "state_energy_office": "Louisiana Department of Natural Resources - Technology Assessment Division",
   "state_energy_office_url": "https://www.dnr.louisiana.gov/index.cfm/page/889",
   "income_thresholds": {
-    "low_income_80_ami": "For a family of four in New Orleans, 80% AMI is approximately $55,900. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
-    "moderate_income_150_ami": "For a family of four in New Orleans, 150% AMI is approximately $104,850. Moderate-income households will qualify for partial rebates under HOMES when the program launches."
+    "low_income_80_ami": "For a family of four in New Orleans, 80% AMI is approximately $70,900. Low-income households will qualify for the highest rebate levels under HOMES when the program launches.",
+    "moderate_income_150_ami": "For a family of four in New Orleans, 150% AMI is approximately $132,900. Moderate-income households will qualify for partial rebates under HOMES when the program launches."
   },
-  "net_metering": "Louisiana requires investor-owned utilities to offer net metering for solar systems up to 300 kW. Under Act 147 (2019), the Louisiana Public Service Commission established new rules where net metering customers receive credits at a rate that may be lower than full retail, based on avoided cost methodology plus additional value factors. Grandfathered customers retain previous rates.",
+  "net_metering": "Louisiana no longer offers retail net metering to new solar customers. Under the Louisiana Public Service Commission's distributed generation rules, customers who applied or installed after December 31, 2019 pay the full retail rate for power they buy and receive avoided-cost credit for power they sell back.",
   "state_tax_credits": [
     {
       "name": "Louisiana Solar Energy System Tax Credit",
       "amount": "50% of the first $25,000 of installed cost (up to $12,500 credit) for systems installed through 2025. Note: this credit has been modified and reduced in recent years; check current status.",
       "eligible_items": "Solar PV systems, solar thermal systems installed on residential properties in Louisiana",
       "details": "Louisiana's solar tax credit has been one of the most generous in the nation. The credit is refundable and can be claimed in the year the system is placed in service. The program has undergone legislative changes, with the credit amount being gradually reduced. Verify current availability and rates with the Louisiana Department of Revenue.",
-      "url": "https://www.revenue.louisiana.gov/IndividualIncomeTax/SolarEnergySystemsCredit"
+      "url": "https://revenue.louisiana.gov/"
     }
   ],
   "state_rebate_programs": [
@@ -30,11 +30,11 @@
     },
     {
       "name": "Louisiana Home Energy Loan Program (HELP)",
-      "administrator": "Louisiana Department of Natural Resources",
-      "amount": "Low-interest loans up to $20,000 for energy efficiency improvements",
+      "administrator": "Louisiana Department of Conservation and Energy",
+      "amount": "Program ended in December 2023; formerly low-interest loans up to $20,000 for energy efficiency improvements",
       "eligible_items": "Insulation, HVAC upgrades, windows, doors, solar systems, and other energy efficiency improvements",
-      "details": "Provides low-interest financing for residential energy efficiency improvements. Must get a home energy audit prior to receiving the loan.",
-      "url": "https://www.dnr.louisiana.gov/index.cfm/page/890"
+      "details": "This program concluded in December 2023 and is no longer available.",
+      "url": "https://www.denr.louisiana.gov/page/help-home-energy-loan-program"
     }
   ],
   "top_utilities": [
@@ -60,7 +60,7 @@
       "programs": [
         {
           "name": "SWEPCO Residential Energy Efficiency Rebates",
-          "amount": "$50-$600 depending on measure",
+          "amount": "Up to $2,500 in combined incentives for heat pumps, heat pump water heaters and smart thermostats",
           "eligible_items": "Heat pumps, central air conditioners, smart thermostats, ENERGY STAR appliances",
           "url": "https://www.swepco.com/savings/"
         }

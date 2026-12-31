@@ -1,0 +1,624 @@
+[
+  {
+    "code": "AL",
+    "state": "alabama",
+    "utility": "alabama-power",
+    "name": "Alabama Power",
+    "program": "Appliance Rebate Program",
+    "old": "Varies; typical rebates $50-$300",
+    "new": "Check current amount for appliance rebates"
+  },
+  {
+    "code": "AR",
+    "state": "arkansas",
+    "utility": "swepco",
+    "name": "Southwestern Electric Power Company (SWEPCO)",
+    "program": "Residential Energy Efficiency Rebates",
+    "old": "Varies by measure; up to $400 for heat pumps",
+    "new": "Up to $2,500 in combined incentives for heat pumps, heat pump water heaters and smart thermostats"
+  },
+  {
+    "code": "AZ",
+    "state": "arizona",
+    "utility": "aps",
+    "name": "Arizona Public Service (APS)",
+    "program": "Home Performance with ENERGY STAR",
+    "old": "Up to $2,500 in rebates for comprehensive improvements",
+    "new": "Check current amount for comprehensive improvements"
+  },
+  {
+    "code": "AZ",
+    "state": "arizona",
+    "utility": "aps",
+    "name": "Arizona Public Service (APS)",
+    "program": "Cool Savings Rebate Program",
+    "old": "Up to $500 for qualifying AC/heat pump systems",
+    "new": "Check current amount for AC/heat pump systems"
+  },
+  {
+    "code": "AZ",
+    "state": "arizona",
+    "utility": "tep",
+    "name": "Tucson Electric Power (TEP)",
+    "program": "Residential Energy Efficiency Rebates",
+    "old": "Varies; up to $400 for HVAC, up to $250 for insulation",
+    "new": "Up to $720 for heat pump quality installation; up to $600 for high-efficiency AC quality installation or up to $100 per ton for mini-splits; up to $800 for attic or roof insulation"
+  },
+  {
+    "code": "CO",
+    "state": "colorado",
+    "utility": "xcel-energy-colorado",
+    "name": "Xcel Energy",
+    "program": "Residential Heating Efficiency Rebates",
+    "old": "Up to $2,500 for qualifying heat pumps; up to $800 for furnaces",
+    "new": "$300 to $600 per cooling ton for air-source heat pumps; up to $800 for furnaces"
+  },
+  {
+    "code": "CO",
+    "state": "colorado",
+    "utility": "xcel-energy-colorado",
+    "name": "Xcel Energy",
+    "program": "Home Insulation Rebate",
+    "old": "Up to $700 for attic insulation; up to $2,000 for comprehensive improvements",
+    "new": "30% of project cost (up to $500 for attic insulation, $400 for air sealing and $350 for wall insulation); up to $2,000 for comprehensive improvements"
+  },
+  {
+    "code": "CO",
+    "state": "colorado",
+    "utility": "colorado-springs-utilities",
+    "name": "Colorado Springs Utilities",
+    "program": "Residential Rebate Program",
+    "old": "Up to $1,000 for heat pumps; varies for other measures",
+    "new": "$1,500 or $3,000 for qualifying heat pumps; varies for other measures"
+  },
+  {
+    "code": "CT",
+    "state": "connecticut",
+    "utility": "eversource-ct",
+    "name": "Eversource Energy",
+    "program": "Heating and Cooling Equipment Rebates",
+    "old": "Up to $3,000 for heat pumps; up to $500 for furnaces/boilers",
+    "new": "$1,500 per ton for air-source heat pumps (up to $10,000 combined); up to $500 for furnaces/boilers"
+  },
+  {
+    "code": "CT",
+    "state": "connecticut",
+    "utility": "united-illuminating",
+    "name": "United Illuminating (UI) / Avangrid",
+    "program": "Heating and Cooling Rebates",
+    "old": "Up to $3,000 for qualifying heat pumps",
+    "new": "$1,500 per ton for heat pumps (up to $10,000 combined)"
+  },
+  {
+    "code": "DC",
+    "state": "washington-d-c",
+    "utility": "pepco-dc",
+    "name": "Pepco (Potomac Electric Power Company)",
+    "program": "Pepco Residential Energy Savings Rebates",
+    "old": "Up to $1,500 for heat pumps, $500 for insulation, $200 for smart thermostats, $100-$300 for ENERGY STAR appliances",
+    "new": "$250 to $5,000 through DCSEU for electric heat pumps, central AC and heat pump water heaters, $500 for insulation, $200 for smart thermostats, $100-$300 for ENERGY STAR appliances"
+  },
+  {
+    "code": "FL",
+    "state": "florida",
+    "utility": "fpl",
+    "name": "Florida Power & Light (FPL / NextEra Energy)",
+    "program": "Building Envelope Program",
+    "old": "Up to $1,335 for ceiling insulation; up to $150 for duct repair",
+    "new": "$220 instant rebate for ceiling insulation; up to $150 for duct repair"
+  },
+  {
+    "code": "FL",
+    "state": "florida",
+    "utility": "fpl",
+    "name": "Florida Power & Light (FPL / NextEra Energy)",
+    "program": "Residential AC Rebate",
+    "old": "Up to $377 for qualifying high-efficiency systems",
+    "new": "$200 instant rebate for central AC or heat pumps"
+  },
+  {
+    "code": "FL",
+    "state": "florida",
+    "utility": "duke-energy-florida",
+    "name": "Duke Energy Florida",
+    "program": "Residential HVAC Rebates",
+    "old": "Up to $467 for qualifying systems",
+    "new": "Up to $1,000 for HVAC in single-family homes"
+  },
+  {
+    "code": "FL",
+    "state": "florida",
+    "utility": "duke-energy-florida",
+    "name": "Duke Energy Florida",
+    "program": "Ceiling Insulation Rebate",
+    "old": "Up to $862 for qualifying improvements",
+    "new": "Check current amount for ceiling insulation"
+  },
+  {
+    "code": "FL",
+    "state": "florida",
+    "utility": "tampa-electric",
+    "name": "Tampa Electric (TECO Energy)",
+    "program": "Conservation Rebate Programs",
+    "old": "Varies by measure; up to $477 for qualifying HVAC",
+    "new": "Varies by measure; $40 to $550 for HVAC"
+  },
+  {
+    "code": "GA",
+    "state": "georgia",
+    "utility": "georgia-power",
+    "name": "Georgia Power (Southern Company)",
+    "program": "Residential Energy Efficiency Rebates",
+    "old": "Varies by measure; up to $250 for HVAC tune-up, up to $500 for heat pump",
+    "new": "Up to $1,500 for heat pump conversion or up to $500 for a ductless mini-split; check current amount for HVAC tune-up"
+  },
+  {
+    "code": "IA",
+    "state": "iowa",
+    "utility": "alliant-energy-iowa",
+    "name": "Alliant Energy (Interstate Power and Light)",
+    "program": "Alliant Energy Residential Rebates",
+    "old": "$50-$1,200 depending on measure",
+    "new": "Air-source heat pumps $300–$713; geothermal heat pumps $900–$1,200; heat pump water heaters $225"
+  },
+  {
+    "code": "ID",
+    "state": "idaho",
+    "utility": "idaho-power",
+    "name": "Idaho Power",
+    "program": "Home Improvement Program",
+    "old": "Varies by measure: up to $1,000 for heat pumps, $100-$400 for weatherization",
+    "new": "Varies by measure: $800 for ducted heat pumps or $400 for ductless heat pumps, $100-$400 for weatherization"
+  },
+  {
+    "code": "KS",
+    "state": "kansas",
+    "utility": "evergy",
+    "name": "Evergy (formerly Westar Energy and Kansas City Power & Light)",
+    "program": "Evergy Heating and Cooling Rebates",
+    "old": "$200-$1,000 depending on equipment type and efficiency",
+    "new": "Up to $1,000 for heat pumps and central air conditioners in Kansas (2026 schedule)"
+  },
+  {
+    "code": "LA",
+    "state": "louisiana",
+    "utility": "swepco",
+    "name": "SWEPCO (AEP)",
+    "program": "SWEPCO Residential Energy Efficiency Rebates",
+    "old": "$50-$600 depending on measure",
+    "new": "Up to $2,500 in combined incentives for heat pumps, heat pump water heaters and smart thermostats"
+  },
+  {
+    "code": "MA",
+    "state": "massachusetts",
+    "utility": "eversource-ma",
+    "name": "Eversource Energy",
+    "program": "Mass Save Residential Rebates (Eversource)",
+    "old": "$50-$10,000+ depending on measure and income eligibility",
+    "new": "2027 heat pump rebates up to $7,500; smart thermostats up to $100"
+  },
+  {
+    "code": "MA",
+    "state": "massachusetts",
+    "utility": "national-grid-ma",
+    "name": "National Grid",
+    "program": "Mass Save Residential Rebates (National Grid)",
+    "old": "$50-$10,000+ depending on measure and income eligibility",
+    "new": "2027 heat pump rebates up to $7,500; smart thermostats up to $100"
+  },
+  {
+    "code": "MD",
+    "state": "maryland",
+    "utility": "bge",
+    "name": "Baltimore Gas and Electric (BGE)",
+    "program": "BGE Smart Energy Savers Program",
+    "old": "$75-$3,000 depending on measure",
+    "new": "Heat pump water heaters up to $1,600; home performance rebates averaging $3,000; smart thermostats up to $100"
+  },
+  {
+    "code": "MN",
+    "state": "minnesota",
+    "utility": "xcel-energy-minnesota",
+    "name": "Xcel Energy (Northern States Power)",
+    "program": "Xcel Energy Residential Heating and Cooling Rebates",
+    "old": "$200-$2,500 depending on equipment type and efficiency level",
+    "new": "Air-source heat pumps $500–$2,000; heat pump water heaters $400–$500"
+  },
+  {
+    "code": "MN",
+    "state": "minnesota",
+    "utility": "centerpoint-energy-minnesota",
+    "name": "CenterPoint Energy Minnesota",
+    "program": "CenterPoint Energy Home Energy Rebates",
+    "old": "$50-$1,500 depending on measure",
+    "new": "Attic air sealing $750–$1,300; wall insulation $1,500; gas water heaters $250–$500"
+  },
+  {
+    "code": "MO",
+    "state": "missouri",
+    "utility": "evergy",
+    "name": "Evergy Missouri",
+    "program": "Evergy Residential Rebates",
+    "old": "$100-$1,000 depending on measure",
+    "new": "Check current amount for the Missouri Evergy tier"
+  },
+  {
+    "code": "MS",
+    "state": "mississippi",
+    "utility": "entergy-mississippi",
+    "name": "Entergy Mississippi",
+    "program": "Entergy Solutions Residential Program",
+    "old": "$25-$500 depending on measure",
+    "new": "Split air-source heat pumps $500/$750/$1,100 by efficiency tier"
+  },
+  {
+    "code": "MS",
+    "state": "mississippi",
+    "utility": "mississippi-power",
+    "name": "Mississippi Power (Southern Company)",
+    "program": "Mississippi Power Residential Energy Efficiency Programs",
+    "old": "$25-$400 depending on measure",
+    "new": "HVAC up to $200 per ton; heat pump water heaters $350"
+  },
+  {
+    "code": "MT",
+    "state": "montana",
+    "utility": "northwestern-energy-montana",
+    "name": "NorthWestern Energy",
+    "program": "NorthWestern Energy E+ Home Rebates",
+    "old": "$50-$1,500 depending on measure",
+    "new": "Central heat pump $450; furnaces $425; smart thermostats $70"
+  },
+  {
+    "code": "NC",
+    "state": "north-carolina",
+    "utility": "duke-energy-carolinas",
+    "name": "Duke Energy Carolinas",
+    "program": "Duke Energy Residential Smart $aver",
+    "old": "Up to $900 for heat pumps, $200 for smart thermostats, $400 for duct sealing",
+    "new": "Up to $900 for heat pumps ($350/$450/$700 on failure; $700/$800/$900 for early replacement), $200 for smart thermostats, up to $350 for duct sealing"
+  },
+  {
+    "code": "NC",
+    "state": "north-carolina",
+    "utility": "duke-energy-progress",
+    "name": "Duke Energy Progress",
+    "program": "Residential Energy Efficiency Rebates",
+    "old": "Up to $900 for heat pumps, $200 for smart thermostats, $300 for insulation",
+    "new": "Up to $900 for heat pumps ($350/$450/$700 on failure; $700/$800/$900 for early replacement), $200 for smart thermostats, $300 for insulation"
+  },
+  {
+    "code": "ND",
+    "state": "north-dakota",
+    "utility": "xcel-energy-minnesota",
+    "name": "Xcel Energy (North Dakota)",
+    "program": "Xcel Energy Residential Rebates",
+    "old": "Up to $800 for heat pumps, $400 for insulation, $75 for smart thermostats",
+    "new": "$500 to $2,000 for air-source heat pumps depending on equipment, $400 for insulation, $75 for smart thermostats"
+  },
+  {
+    "code": "NE",
+    "state": "nebraska",
+    "utility": "oppd",
+    "name": "Omaha Public Power District (OPPD)",
+    "program": "Residential Efficiency Rebates",
+    "old": "Up to $1,000 for windows, $500 for insulation, $100 for smart thermostats",
+    "new": "$525 HVAC Smart rebate for heat pumps; Up to $1,000 for windows, $500 for insulation, $100 for smart thermostats"
+  },
+  {
+    "code": "NE",
+    "state": "nebraska",
+    "utility": "lincoln-electric-system",
+    "name": "Lincoln Electric System (LES)",
+    "program": "Sustainable Energy Program (SEP)",
+    "old": "Up to $600 for HVAC, $250 for insulation, $50 for smart thermostats",
+    "new": "$1,000 for a qualifying heat pump (up to $4,000 with City of Lincoln funds for income-eligible households), up to $1,500 for insulation and air sealing, $50 for smart thermostats"
+  },
+  {
+    "code": "NH",
+    "state": "new-hampshire",
+    "utility": "eversource-nh",
+    "name": "Eversource New Hampshire",
+    "program": "NHSaves Heat Pump Rebates",
+    "old": "Up to $500 per indoor head for qualifying ductless mini-split heat pumps",
+    "new": "Check current amount for ductless mini-split heat pumps"
+  },
+  {
+    "code": "NH",
+    "state": "new-hampshire",
+    "utility": "eversource-nh",
+    "name": "Eversource New Hampshire",
+    "program": "NHSaves Home Performance with ENERGY STAR",
+    "old": "Up to 50% of project cost, up to $4,000 for weatherization improvements",
+    "new": "Up to 50% of project cost, up to $6,000 for overall home performance improvements (2026 NHSaves amount)"
+  },
+  {
+    "code": "NJ",
+    "state": "new-jersey",
+    "utility": "pseg",
+    "name": "PSE&G (Public Service Electric and Gas)",
+    "program": "PSE&G Residential Efficiency Rebates",
+    "old": "Up to $500 for HVAC, $200-$500 for insulation, $100 for smart thermostats",
+    "new": "Instant contractor rebates for HVAC (check current amount); up to $25,000 in financing ($75,000 with electrification); check current amount for insulation and smart thermostats"
+  },
+  {
+    "code": "NM",
+    "state": "new-mexico",
+    "utility": "pnm",
+    "name": "PNM (Public Service Company of New Mexico)",
+    "program": "PNM Residential Rebates",
+    "old": "Up to $800 for heat pumps, $400 for insulation, $100 for smart thermostats",
+    "new": "Check current amount for heat pumps and insulation; $50 for smart thermostats"
+  },
+  {
+    "code": "NV",
+    "state": "nevada",
+    "utility": "nv-energy",
+    "name": "NV Energy",
+    "program": "Residential Energy Efficiency Rebates",
+    "old": "Up to $1,800 for heat pumps, $750 for smart thermostats and insulation, $50-$200 for ENERGY STAR appliances",
+    "new": "Check current amount for heat pumps; up to $300 for weatherization; free smart thermostats (up to four, valued at $300 each); check current amount for appliances"
+  },
+  {
+    "code": "NY",
+    "state": "new-york",
+    "utility": "con-edison",
+    "name": "Consolidated Edison (Con Edison)",
+    "program": "Con Edison Residential Energy Efficiency Rebates",
+    "old": "Up to $1,000 for heat pumps, $300 for smart thermostats, $500 for insulation",
+    "new": "Check current amount for heat pumps; $85 for smart thermostat enrollment; up to $4,000 for insulation and air sealing"
+  },
+  {
+    "code": "NY",
+    "state": "new-york",
+    "utility": "pseg-long-island",
+    "name": "PSEG Long Island",
+    "program": "PSEG LI Home Comfort Program",
+    "old": "Up to $1,500 for heat pumps, up to $1,000 for other HVAC",
+    "new": "Check current amount for heat pumps and other HVAC"
+  },
+  {
+    "code": "OH",
+    "state": "ohio",
+    "utility": "aep-ohio",
+    "name": "AEP Ohio",
+    "program": "AEP Ohio Energy Efficiency Rebates",
+    "old": "Up to $500 for heat pumps, $300 for smart thermostats and insulation, $50-$200 for ENERGY STAR appliances",
+    "new": "Check current amount for heat pumps and insulation; up to $75 instant discount or $50 enrollment gift card for smart thermostats; check current amount for appliances"
+  },
+  {
+    "code": "OK",
+    "state": "oklahoma",
+    "utility": "oge",
+    "name": "OG&E (Oklahoma Gas and Electric)",
+    "program": "OG&E Residential Rebates",
+    "old": "Up to $500 for heat pumps, $200 for smart thermostats, $250 for insulation",
+    "new": "Up to $3,000 for HVAC burnout replacement, $200 for smart thermostats, up to $500 for attic and wall insulation"
+  },
+  {
+    "code": "OK",
+    "state": "oklahoma",
+    "utility": "oklahoma-natural-gas",
+    "name": "Oklahoma Natural Gas (ONG)",
+    "program": "Residential Efficiency Rebates",
+    "old": "Up to $400 for high-efficiency furnaces, $200 for water heaters",
+    "new": "$650 for a new 95%+ AFUE furnace, $325 for a tankless water heater or $650 for a condensing tank water heater"
+  },
+  {
+    "code": "OR",
+    "state": "oregon",
+    "utility": "portland-general-electric",
+    "name": "Portland General Electric (PGE)",
+    "program": "Energy Trust Residential Rebates (PGE territory)",
+    "old": "Up to $3,000 for heat pumps, $2,500 for insulation, $1,000 for heat pump water heaters",
+    "new": "Up to $3,000 for heat pumps, $1.25 to $1.50 per sq ft for attic insulation, $1,000 for heat pump water heaters"
+  },
+  {
+    "code": "OR",
+    "state": "oregon",
+    "utility": "portland-general-electric",
+    "name": "Portland General Electric (PGE)",
+    "program": "PGE Smart Thermostat Program",
+    "old": "Up to $100 instant rebate or free smart thermostat",
+    "new": "$25 to $125 for smart thermostat purchases"
+  },
+  {
+    "code": "OR",
+    "state": "oregon",
+    "utility": "pacific-power-oregon",
+    "name": "Pacific Power (Oregon)",
+    "program": "Energy Trust Residential Rebates (Pacific Power territory)",
+    "old": "Up to $3,000 for heat pumps, $2,500 for insulation, $1,000 for heat pump water heaters",
+    "new": "$800 to $2,000 for qualifying heat pumps, $0.75 to $2.25 per sq ft for insulation, $1,000 for heat pump water heaters"
+  },
+  {
+    "code": "OR",
+    "state": "oregon",
+    "utility": "nw-natural",
+    "name": "NW Natural",
+    "program": "Energy Trust Gas Efficiency Rebates",
+    "old": "Up to $1,000 for high-efficiency furnaces, $600 for insulation, $300 for water heaters",
+    "new": "Up to $1,800 for high-efficiency furnace upgrades, $600 for insulation, $400 Energy Trust incentive for a tankless water heater"
+  },
+  {
+    "code": "PA",
+    "state": "pennsylvania",
+    "utility": "peco",
+    "name": "PECO (an Exelon Company)",
+    "program": "PECO Residential Energy Efficiency Rebates",
+    "old": "Up to $500 for heat pumps, $200 for smart thermostats, $250 for insulation, $50-$150 for ENERGY STAR appliances",
+    "new": "$200 or $300 for air-source heat pumps ($150 or $300 for ductless mini-splits); up to $50 for smart thermostats; check current amount for insulation and appliances"
+  },
+  {
+    "code": "PA",
+    "state": "pennsylvania",
+    "utility": "ppl-electric",
+    "name": "PPL Electric Utilities",
+    "program": "PPL Residential Rebate Programs",
+    "old": "Up to $500 for heat pumps, $300 for insulation, $100 for smart thermostats",
+    "new": "$225 or $325 for ENERGY STAR air-source heat pumps; check current amount for insulation and smart thermostats"
+  },
+  {
+    "code": "PA",
+    "state": "pennsylvania",
+    "utility": "duquesne-light",
+    "name": "Duquesne Light",
+    "program": "Duquesne Light Watt Choices Residential Rebates",
+    "old": "Up to $500 for HVAC, $200 for insulation, $100 for smart thermostats",
+    "new": "Up to $425 for heat pumps; up to $400 for building insulation; $50 for thermostats"
+  },
+  {
+    "code": "SC",
+    "state": "south-carolina",
+    "utility": "duke-energy-carolinas",
+    "name": "Duke Energy Carolinas (South Carolina)",
+    "program": "Duke Energy Smart $aver Rebates",
+    "old": "Up to $600 for heat pumps, $200 for smart thermostats, $300 for insulation",
+    "new": "Up to $900 for heat pumps; $200 for smart thermostats; $300 for insulation"
+  },
+  {
+    "code": "SC",
+    "state": "south-carolina",
+    "utility": "dominion-energy-sc",
+    "name": "Dominion Energy South Carolina",
+    "program": "Dominion Energy Conservation Programs",
+    "old": "Up to $500 for heat pumps, $200 for insulation, $100 for smart thermostats",
+    "new": "Up to $500 for heat pumps, $300 for duct insulation, $100 for smart thermostats"
+  },
+  {
+    "code": "SD",
+    "state": "south-dakota",
+    "utility": "black-hills-energy-south-dakota",
+    "name": "Black Hills Energy (South Dakota)",
+    "program": "Black Hills Energy Residential Rebates",
+    "old": "Up to $500 for high-efficiency furnaces, $200 for water heaters, $50 for smart thermostats",
+    "new": "Up to $500 for high-efficiency furnaces, $250 for heat pump water heaters (2026 form; check current amount), up to $75 for smart thermostats (2026 form)"
+  },
+  {
+    "code": "SD",
+    "state": "south-dakota",
+    "utility": "xcel-energy-minnesota",
+    "name": "Xcel Energy (South Dakota)",
+    "program": "Xcel Energy Residential Rebates",
+    "old": "Up to $800 for heat pumps, $300 for insulation, $75 for smart thermostats",
+    "new": "$500 to $2,000 for air-source heat pumps depending on equipment, $300 for insulation, $75 for smart thermostats"
+  },
+  {
+    "code": "TN",
+    "state": "tennessee",
+    "utility": "mlgw",
+    "name": "Memphis Light, Gas and Water (MLGW)",
+    "program": "TVA EnergyRight Residential Rebates",
+    "old": "Up to $1,500 for heat pumps, $500 for insulation",
+    "new": "Up to $1,500 for heat pumps, $300 each for attic insulation, wall insulation and air sealing"
+  },
+  {
+    "code": "TX",
+    "state": "texas",
+    "utility": "centerpoint-energy-houston",
+    "name": "CenterPoint Energy (Houston)",
+    "program": "CenterPoint Hard-to-Reach and Standard Offer Programs",
+    "old": "Up to $500 for HVAC, $300 for insulation, free weatherization for income-qualifying",
+    "new": "HVAC incentives starting at $200, $300 for insulation, free weatherization for income-qualifying"
+  },
+  {
+    "code": "TX",
+    "state": "texas",
+    "utility": "austin-energy",
+    "name": "Austin Energy",
+    "program": "Austin Energy Power Saver Rebates",
+    "old": "Up to $1,300 for heat pumps, $600 for insulation, $1,000 for heat pump water heaters",
+    "new": "Check current amount for heat pumps and insulation; $1,000 for heat pump water heaters"
+  },
+  {
+    "code": "UT",
+    "state": "utah",
+    "utility": "rocky-mountain-power-utah",
+    "name": "Rocky Mountain Power (Utah)",
+    "program": "Wattsmart Residential Rebates",
+    "old": "Up to $1,400 for heat pumps, $300 for insulation, $100 for smart thermostats, $300 for heat pump water heaters",
+    "new": "Up to $1,600 for air-source heat pumps or up to $1,700 for ductless heat pumps; up to $0.65 per sq ft for insulation; up to $75 for smart thermostats; check current amount for heat pump water heaters"
+  },
+  {
+    "code": "VA",
+    "state": "virginia",
+    "utility": "dominion-energy-va",
+    "name": "Dominion Energy Virginia",
+    "program": "Dominion Energy Residential Efficiency Rebates",
+    "old": "Up to $500 for heat pumps, $250 for insulation, $75 for smart thermostats",
+    "new": "Check current amount for heat pumps and insulation; $25 upfront plus $25 per year for smart thermostat rewards"
+  },
+  {
+    "code": "VA",
+    "state": "virginia",
+    "utility": "appalachian-power-va",
+    "name": "Appalachian Power (APCo - Virginia)",
+    "program": "Take Charge Virginia Residential Rebates",
+    "old": "Up to $500 for heat pumps, $200 for insulation, $75 for smart thermostats",
+    "new": "Up to $400 for ductless mini-splits (2026 program; check 2027 amount), up to $2,000 for attic insulation (2026 program; check 2027 amount), $75 for smart thermostats"
+  },
+  {
+    "code": "WA",
+    "state": "washington",
+    "utility": "puget-sound-energy",
+    "name": "Puget Sound Energy (PSE)",
+    "program": "PSE Residential Rebates",
+    "old": "Up to $2,000 for heat pumps, $1,500 for ductless heat pumps, $600 for insulation, $100 for smart thermostats",
+    "new": "$1,500 for heat pumps ($2,400 with Efficiency Boost; $4,000 for income-qualified gas conversions); up to $3,500 for attic insulation; $75 for smart thermostats (up to $175 with Efficiency Boost)"
+  },
+  {
+    "code": "WA",
+    "state": "washington",
+    "utility": "seattle-city-light",
+    "name": "Seattle City Light",
+    "program": "Seattle City Light Rebates",
+    "old": "Up to $2,000 for heat pumps, $500 for heat pump water heaters, $200 for smart thermostats",
+    "new": "$1,250 to $2,000 for heat pumps; $750 for heat pump water heaters; $50 for qualifying smart thermostats"
+  },
+  {
+    "code": "WI",
+    "state": "wisconsin",
+    "utility": "we-energies",
+    "name": "WE Energies (Wisconsin Electric / Wisconsin Gas)",
+    "program": "Focus on Energy Rebates (WE Energies territory)",
+    "old": "Up to $1,200 for heat pumps, $500 for insulation, $200 for smart thermostats",
+    "new": "Up to $1,000 for heat pumps, $500 for insulation, up to $50 for smart thermostats"
+  },
+  {
+    "code": "WI",
+    "state": "wisconsin",
+    "utility": "alliant-energy-wisconsin",
+    "name": "Alliant Energy (Wisconsin Power and Light)",
+    "program": "Focus on Energy Rebates (Alliant territory)",
+    "old": "Up to $1,200 for heat pumps, $500 for insulation, $200 for smart thermostats",
+    "new": "Up to $1,000 for heat pumps, $500 for insulation, $200 for smart thermostats"
+  },
+  {
+    "code": "WV",
+    "state": "west-virginia",
+    "utility": "appalachian-power-wv",
+    "name": "Appalachian Power (AEP Appalachian Power - West Virginia)",
+    "program": "Take Charge West Virginia Residential Rebates",
+    "old": "Up to $500 for heat pumps, $200 for insulation, $75 for smart thermostats",
+    "new": "$600 for ducted heat pumps; up to $500 for attic insulation; $50 for smart thermostats"
+  },
+  {
+    "code": "WY",
+    "state": "wyoming",
+    "utility": "rocky-mountain-power-wyoming",
+    "name": "Rocky Mountain Power (Wyoming)",
+    "program": "Wattsmart Residential Rebates",
+    "old": "Up to $1,000 for heat pumps, $300 for insulation, $100 for smart thermostats",
+    "new": "Up to $1,700 for air-source heat pumps or up to $2,000 for ductless heat pumps, $300 for insulation, $100 for smart thermostats"
+  },
+  {
+    "code": "AK",
+    "name": "Chugach Electric Association",
+    "program": "Residential Rebate Program"
+  },
+  {
+    "code": "IN",
+    "name": "Duke Energy Indiana",
+    "program": "Duke Energy Residential Smart Saver Program"
+  }
+]

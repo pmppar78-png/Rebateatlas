@@ -1,22 +1,22 @@
 {
   "state_code": "NJ",
   "state_name": "New Jersey",
-  "homes_hear_status": "launched",
-  "homes_hear_details": "New Jersey has launched its HOMES and HEAR rebate programs under the Inflation Reduction Act. The New Jersey Board of Public Utilities (NJBPU) is administering the programs in coordination with utility-run efficiency programs and the state's clean energy initiative.",
+  "homes_hear_status": "HOMES: Not listed as launched; HEAR: Not listed as launched",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Not listed as launched. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
   "state_energy_office": "New Jersey Board of Public Utilities (NJBPU)",
   "state_energy_office_url": "https://www.nj.gov/bpu/",
   "income_thresholds": {
-    "low_income_80_ami": "For New Jersey, 80% of Area Median Income varies by county. In Essex County (Newark), 80% AMI for a family of four is approximately $79,900. In Bergen County, it is approximately $88,650.",
-    "moderate_income_150_ami": "For New Jersey, 150% of Area Median Income varies by county. In Essex County (Newark), 150% AMI for a family of four is approximately $149,800. In Bergen County, it is approximately $166,200."
+    "low_income_80_ami": "For New Jersey, 80% of Area Median Income varies by county. In Essex County (Newark), 80% AMI for a family of four is approximately $106,800. In Bergen County, it is approximately $108,400.",
+    "moderate_income_150_ami": "For New Jersey, 150% of Area Median Income varies by county. In Essex County (Newark), 150% AMI for a family of four is approximately $207,600. In Bergen County, it is approximately $208,650."
   },
-  "net_metering": "New Jersey has strong net metering rules. Residential customers can net meter systems up to 10 MW. Customers receive a full retail rate credit for excess generation, carried forward monthly and trued up annually. New Jersey also has a successor solar incentive program (SREC-II/ADI) that provides additional compensation.",
+  "net_metering": "Under N.J. Admin. Code section 14:8-4.3, a customer-generator who supplies more electricity than the utility delivers in a monthly billing period is credited for the excess on the next bill. Those credits carry over until the end of the annualized period. At the end of that period, remaining excess kilowatt-hours are compensated at the avoided cost of wholesale power.",
   "state_tax_credits": [
     {
       "name": "New Jersey Sales Tax Exemption for Solar",
       "amount": "100% sales tax exemption on solar energy system equipment",
       "eligible_items": "Solar photovoltaic systems, solar energy equipment and components",
       "details": "New Jersey exempts solar energy system equipment from the state sales tax, reducing the upfront cost of installation.",
-      "url": "https://www.nj.gov/bpu/commercial/solarsales.html"
+      "url": "https://www.nj.gov/bpu/"
     },
     {
       "name": "New Jersey Property Tax Exemption for Renewable Energy",
@@ -33,7 +33,7 @@
       "amount": "Up to $1,000 for heat pumps, $500-$1,000 for HVAC upgrades, $250-$500 for insulation",
       "eligible_items": "High-efficiency HVAC systems, heat pumps, insulation, air sealing, duct sealing, ENERGY STAR windows",
       "details": "The NJ Clean Energy Program provides rebates for residential energy efficiency improvements funded through the Societal Benefits Charge on utility bills.",
-      "url": "https://njcleanenergy.com/residential/programs/programs"
+      "url": "https://njcleanenergy.com/"
     },
     {
       "name": "Successor Solar Incentive Program (SuSI) / ADI",
@@ -41,7 +41,7 @@
       "amount": "Fixed incentive payments per kWh of solar generation for 15 years (Administratively Determined Incentive)",
       "eligible_items": "Residential rooftop solar photovoltaic systems",
       "details": "The ADI program replaced the legacy SREC program and SREC-II transitional program. It provides a fixed, long-term incentive payment for solar energy generation.",
-      "url": "https://njcleanenergy.com/renewable-energy/programs/susi-program"
+      "url": "https://njcleanenergy.com/"
     },
     {
       "name": "Whole-House Pilot Program",
@@ -58,15 +58,15 @@
       "programs": [
         {
           "name": "PSE&G Residential Efficiency Rebates",
-          "amount": "Up to $500 for HVAC, $200-$500 for insulation, $100 for smart thermostats",
+          "amount": "Instant contractor rebates for HVAC (check current amount); up to $25,000 in financing ($75,000 with electrification); check current amount for insulation and smart thermostats",
           "eligible_items": "High-efficiency furnaces, central air conditioners, heat pumps, insulation, smart thermostats",
-          "url": "https://www.pseg.com/residential/save-money-and-energy"
+          "url": "https://nj.pseg.com/"
         },
         {
           "name": "PSE&G Home Energy Assessment",
           "amount": "Free or reduced-cost home energy assessment",
           "eligible_items": "Comprehensive home energy evaluation with direct-install measures",
-          "url": "https://www.pseg.com/residential/save-money-and-energy"
+          "url": "https://nj.pseg.com/"
         }
       ]
     },

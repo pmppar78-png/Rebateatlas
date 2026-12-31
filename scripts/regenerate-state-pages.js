@@ -251,7 +251,7 @@ function generateStateContent(data) {
   if (status === 'launched') {
     html += `${state} has launched both the HOMES (Home Owner Managing Energy Savings) and HEAR (High-Efficiency Electric Home Rebate) programs under the Inflation Reduction Act, making additional point-of-sale rebates available to qualifying residents. `;
   } else if (status === 'pending') {
-    html += `${state} has not yet launched the HOMES and HEAR rebate programs under the Inflation Reduction Act, but federal tax credits are available now to all homeowners regardless of state program status. `;
+    html += `${state} has not yet launched the HOMES and HEAR rebate programs under the Inflation Reduction Act, and the federal 25C and 25D tax credits ended for property placed in service after December 31, 2025. `;
   } else {
     html += `The state is in the process of setting up its HOMES and HEAR rebate programs under the Inflation Reduction Act. Federal tax credits remain available to all homeowners. `;
   }
@@ -431,6 +431,7 @@ function generatePage(data) {
   <script type="application/ld+json">
   ${JSON.stringify(faqSchema, null, 2).replace(/^/gm, '  ').trim()}
   </script>
+  <script data-grow-initializer="">!(function(){window.growMe||((window.growMe=function(e){window.growMe._.push(e);}),(window.growMe._=[]));var e=document.createElement("script");(e.type="text/javascript"),(e.src="https://faves.grow.me/main.js"),(e.defer=!0),e.setAttribute("data-grow-faves-site-id","U2l0ZTpmZTljYTU0Zi1hMmEzLTQyYzMtYTEwYS02ZTkzZjgxNjk1NmE=");var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t);})();</script>
 </head>
 <body class="page">
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -442,16 +443,16 @@ function generatePage(data) {
     <nav class="site-nav" id="site-nav" aria-label="Main navigation">
       <button class="nav-close" id="nav-close" aria-label="Close navigation menu"><svg viewBox="0 0 24 24"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg></button>
       <a href="/" class="nav-link">Home</a>
-      <a href="/chat.html" class="nav-link">Ask the AI</a>
+      <a href="/chat" class="nav-link">Ask the AI</a>
       <a href="/states/" class="nav-link nav-link-active">States</a>
       <a href="/categories/" class="nav-link">Categories</a>
       <hr class="nav-divider" />
-      <a href="/about.html" class="nav-link nav-link-secondary">About</a>
-      <a href="/faq.html" class="nav-link nav-link-secondary">FAQ</a>
-      <a href="/contact.html" class="nav-link nav-link-secondary">Contact</a>
-      <a href="/chat.html" class="header-ai-cta">Try Rebate AI</a>
+      <a href="/about" class="nav-link nav-link-secondary">About</a>
+      <a href="/faq" class="nav-link nav-link-secondary">FAQ</a>
+      <a href="/contact" class="nav-link nav-link-secondary">Contact</a>
+      <a href="/chat" class="header-ai-cta">Try Rebate AI</a>
     </nav>
-    <a href="/chat.html" class="header-ai-cta">Try Rebate AI</a>
+    <a href="/chat" class="header-ai-cta">Try Rebate AI</a>
     <button class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenuDrawer">
       <svg viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
     </button>
@@ -460,13 +461,13 @@ function generatePage(data) {
 <nav id="mobileMenuDrawer" class="menu-drawer" aria-label="Mobile menu" aria-hidden="true">
   <button type="button" class="menu-close" id="mobileMenuClose" aria-label="Close menu">\u2715</button>
   <a href="/" class="menu-link">Home</a>
-  <a href="/chat.html" class="menu-link menu-link--ai">Ask the AI</a>
+  <a href="/chat" class="menu-link menu-link--ai">Ask the AI</a>
   <a href="/states/" class="menu-link">States</a>
   <a href="/categories/" class="menu-link">Categories</a>
   <hr class="menu-sep" />
-  <a href="/about.html" class="menu-link">About</a>
-  <a href="/faq.html" class="menu-link">FAQ</a>
-  <a href="/contact.html" class="menu-link">Contact</a>
+  <a href="/about" class="menu-link">About</a>
+  <a href="/faq" class="menu-link">FAQ</a>
+  <a href="/contact" class="menu-link">Contact</a>
 </nav>
 
   <main class="content" id="main-content">
@@ -478,7 +479,7 @@ function generatePage(data) {
       <span>${state}</span>
     </nav>
 
-    <p class="affiliate-disclosure">This page may contain affiliate links. If you use a partner link, we may earn a referral commission at no extra cost to you. See our <a href="/privacy-policy.html" class="inline-link">privacy policy</a>.</p>
+    <p class="affiliate-disclosure">This page may contain affiliate links. If you use a partner link, we may earn a referral commission at no extra cost to you. See our <a href="/privacy-policy" class="inline-link">privacy policy</a>.</p>
 
     <section class="explainer">
       <h1>Energy Rebates in ${state}</h1>
@@ -493,7 +494,7 @@ function generatePage(data) {
       <h2>Federal Programs in ${state} for 2026</h2>
       <ul>
         <li><strong>Federal home energy tax credits (25C and 25D) ended after 2025:</strong> The 25C Energy Efficient Home Improvement Credit does not apply to property placed in service after December 31, 2025, and the 25D Residential Clean Energy Credit (solar, batteries, geothermal) does not apply to expenditures made after December 31, 2025 (<a href="https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb" target="_blank" rel="noopener">IRS</a>). Work completed in 2025 or earlier can still be claimed on IRS Form 5695.</li>
-        <li><strong>HOMES &amp; HEAR Rebates:</strong> ${homesHearStatusSentence(state, status)} HEAR can provide up to $14,000 per income-qualified household; see our <a href="/guides/hear-rebate-program.html">HEAR</a> and <a href="/guides/homes-rebate-program.html">HOMES</a> guides.</li>
+        <li><strong>HOMES &amp; HEAR Rebates:</strong> ${homesHearStatusSentence(state, status)} HEAR can provide up to $14,000 per income-qualified household; see our <a href="/guides/hear-rebate-program">HEAR</a> and <a href="/guides/homes-rebate-program">HOMES</a> guides.</li>
         <li><strong>30C EV Charger Credit (ended):</strong> Does not apply to chargers placed in service after June 30, 2026.</li>
         <li><strong>Weatherization Assistance Program (WAP):</strong> Free weatherization services for low-income households, generally at or below 200% of the federal poverty level.</li>
       </ul>
@@ -517,7 +518,7 @@ ${stateContent}
       </form>
 
       <p style="margin-top:16px;">
-        Or <a href="/chat.html?state=${code}" class="inline-link">ask the AI about ${state} rebates directly</a>.
+        Or <a href="/chat?state=${code}" class="inline-link">ask the AI about ${state} rebates directly</a>.
       </p>
     </section>
 
@@ -537,14 +538,14 @@ ${neighborLinks}
     <section class="explainer" style="margin-top:18px;">
       <h2>Browse by Category</h2>
       <div class="chip-row">
-        <a href="/categories/heat-pumps.html" class="chip chip-link">Heat pumps</a>
-        <a href="/categories/water-heaters.html" class="chip chip-link">Water heaters</a>
-        <a href="/categories/smart-thermostats.html" class="chip chip-link">Smart thermostats</a>
-        <a href="/categories/ev-chargers.html" class="chip chip-link">EV chargers</a>
-        <a href="/categories/solar-panels.html" class="chip chip-link">Solar panels</a>
-        <a href="/categories/insulation-weatherization.html" class="chip chip-link">Insulation</a>
-        <a href="/categories/windows-doors.html" class="chip chip-link">Windows &amp; doors</a>
-        <a href="/categories/battery-storage.html" class="chip chip-link">Battery storage</a>
+        <a href="/categories/heat-pumps" class="chip chip-link">Heat pumps</a>
+        <a href="/categories/water-heaters" class="chip chip-link">Water heaters</a>
+        <a href="/categories/smart-thermostats" class="chip chip-link">Smart thermostats</a>
+        <a href="/categories/ev-chargers" class="chip chip-link">EV chargers</a>
+        <a href="/categories/solar-panels" class="chip chip-link">Solar panels</a>
+        <a href="/categories/insulation-weatherization" class="chip chip-link">Insulation</a>
+        <a href="/categories/windows-doors" class="chip chip-link">Windows &amp; doors</a>
+        <a href="/categories/battery-storage" class="chip chip-link">Battery storage</a>
       </div>
       <p style="margin-top:12px;"><a href="/states/" class="inline-link">Back to all states</a></p>
     </section>
@@ -555,7 +556,7 @@ ${neighborLinks}
   <footer class="site-footer" role="contentinfo">
     <p>&copy; <span id="year"></span> Rebate Atlas. Educational use only &middot; Not tax or legal advice.</p>
     <p>Some suggestions may include sponsored partners. This does not affect guidance.</p>
-    <p><a href="/chat.html" class="inline-link">Ask the AI</a> &middot; <a href="/states/" class="inline-link">States</a> &middot; <a href="/categories/" class="inline-link">Categories</a> &middot; <a href="/blog/" class="inline-link">Updates</a> &middot; <a href="/about.html" class="inline-link">About</a> &middot; <a href="/faq.html" class="inline-link">FAQ</a> &middot; <a href="/privacy-policy.html" class="inline-link">Privacy Policy</a> &middot; <a href="/terms.html" class="inline-link">Terms</a> &middot; <a href="/contact.html" class="inline-link">Contact</a></p>
+    <p><a href="/chat" class="inline-link">Ask the AI</a> &middot; <a href="/states/" class="inline-link">States</a> &middot; <a href="/categories/" class="inline-link">Categories</a> &middot; <a href="/blog/" class="inline-link">Updates</a> &middot; <a href="/about" class="inline-link">About</a> &middot; <a href="/faq" class="inline-link">FAQ</a> &middot; <a href="/privacy-policy" class="inline-link">Privacy Policy</a> &middot; <a href="/terms" class="inline-link">Terms</a> &middot; <a href="/contact" class="inline-link">Contact</a></p>
   </footer>
 
   <script src="/main.js"></script>

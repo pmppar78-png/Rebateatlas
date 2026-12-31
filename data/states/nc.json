@@ -1,15 +1,15 @@
 {
   "state_code": "NC",
   "state_name": "North Carolina",
-  "homes_hear_status": "pending",
-  "homes_hear_details": "North Carolina has not yet launched its HOMES or HEAR rebate programs under the Inflation Reduction Act. The North Carolina Department of Environmental Quality (DEQ) Energy Office is coordinating with the U.S. Department of Energy on program design and implementation.",
+  "homes_hear_status": "HOMES: Open Now; HEAR: Open Now",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Open Now. HEAR: Open Now. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
   "state_energy_office": "North Carolina Department of Environmental Quality - State Energy Office",
   "state_energy_office_url": "https://www.deq.nc.gov/energy-climate/state-energy-office",
   "income_thresholds": {
-    "low_income_80_ami": "For North Carolina, 80% of Area Median Income varies by county. In Mecklenburg County (Charlotte), 80% AMI for a family of four is approximately $64,650. In Wake County (Raleigh), it is approximately $68,400.",
-    "moderate_income_150_ami": "For North Carolina, 150% of Area Median Income varies by county. In Mecklenburg County (Charlotte), 150% AMI for a family of four is approximately $121,200. In Wake County (Raleigh), it is approximately $128,250."
+    "low_income_80_ami": "For North Carolina, 80% of Area Median Income varies by county. In Mecklenburg County (Charlotte), 80% AMI for a family of four is approximately $93,900. In Wake County (Raleigh), it is approximately $105,850.",
+    "moderate_income_150_ami": "For North Carolina, 150% of Area Median Income varies by county. In Mecklenburg County (Charlotte), 150% AMI for a family of four is approximately $176,100. In Wake County (Raleigh), it is approximately $198,450."
   },
-  "net_metering": "North Carolina does not have a traditional statewide net metering law. Duke Energy offers net metering for systems up to 1 MW under their Rider NM tariff, where customers receive a credit at the utility's avoided cost rate for excess generation, which is lower than the retail rate.",
+  "net_metering": "Duke Energy's Net Metering Bridge rider in North Carolina closes to new participants on and after January 1, 2027. Customers who applied before then can stay on it for up to 15 years. Under the bridge, power used in the home offsets grid power, and monthly net excess is credited at 4.53 cents per kWh for Duke Energy Carolinas and 3.94 cents for Duke Energy Progress.",
   "state_tax_credits": [],
   "state_rebate_programs": [
     {
@@ -27,7 +27,7 @@
       "programs": [
         {
           "name": "Duke Energy Residential Smart $aver",
-          "amount": "Up to $1,000 for heat pumps, $200 for smart thermostats, $400 for duct sealing",
+          "amount": "Up to $900 for heat pumps ($350/$450/$700 on failure; $700/$800/$900 for early replacement), $200 for smart thermostats, up to $350 for duct sealing",
           "eligible_items": "High-efficiency heat pumps, central air conditioners, duct sealing, smart thermostats, attic insulation",
           "url": "https://www.duke-energy.com/home/products/smart-saver"
         },
@@ -44,7 +44,7 @@
       "programs": [
         {
           "name": "Residential Energy Efficiency Rebates",
-          "amount": "Up to $600 for heat pumps, $200 for smart thermostats, $300 for insulation",
+          "amount": "Up to $900 for heat pumps ($350/$450/$700 on failure; $700/$800/$900 for early replacement), $200 for smart thermostats, $300 for insulation",
           "eligible_items": "High-efficiency heat pumps, central air conditioners, smart thermostats, insulation, duct sealing",
           "url": "https://www.duke-energy.com/home/products/smart-saver"
         }

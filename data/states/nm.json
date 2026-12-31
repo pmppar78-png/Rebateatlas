@@ -1,15 +1,15 @@
 {
   "state_code": "NM",
   "state_name": "New Mexico",
-  "homes_hear_status": "pending",
-  "homes_hear_details": "New Mexico has not yet launched its HOMES or HEAR rebate programs under the Inflation Reduction Act. The New Mexico Energy, Minerals and Natural Resources Department (EMNRD) is working with the U.S. Department of Energy on program design and deployment.",
+  "homes_hear_status": "HOMES: Not listed as launched; HEAR: Open Now",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Open Now. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
   "state_energy_office": "New Mexico Energy, Minerals and Natural Resources Department (EMNRD)",
   "state_energy_office_url": "https://www.emnrd.nm.gov/ecmd/",
   "income_thresholds": {
-    "low_income_80_ami": "For New Mexico, 80% of Area Median Income varies by county. In Bernalillo County (Albuquerque), 80% AMI for a family of four is approximately $55,950. Rural counties may be lower.",
-    "moderate_income_150_ami": "For New Mexico, 150% of Area Median Income varies by county. In Bernalillo County (Albuquerque), 150% AMI for a family of four is approximately $104,900."
+    "low_income_80_ami": "For New Mexico, 80% of Area Median Income varies by county. In Bernalillo County (Albuquerque), 80% AMI for a family of four is approximately $80,300. Rural counties may be lower.",
+    "moderate_income_150_ami": "For New Mexico, 150% of Area Median Income varies by county. In Bernalillo County (Albuquerque), 150% AMI for a family of four is approximately $150,600."
   },
-  "net_metering": "New Mexico has net metering rules for systems up to 80 MW. Residential customers receive full retail rate credit for excess generation. Credits carry forward month to month with an annual true-up, and any remaining credits are granted to the utility.",
+  "net_metering": "New Mexico's net metering rule for customer-sited systems up to 10 kW lets a utility either credit excess power at its energy rate or bank the excess kilowatt-hours and carry them forward month to month. PNM uses the banking option for small systems and says those credits never expire.",
   "state_tax_credits": [
     {
       "name": "New Mexico Solar Market Development Tax Credit",
@@ -33,7 +33,7 @@
       "amount": "Average expenditure of approximately $7,000 per home",
       "eligible_items": "Insulation, air sealing, heating system repair or replacement, windows, doors",
       "details": "Federally funded program for income-qualifying households at or below 200% of federal poverty level. Administered through community action agencies and non-profit organizations.",
-      "url": "https://housingnm.org/find-housing/weatherization"
+      "url": "https://housingnm.org/"
     }
   ],
   "top_utilities": [
@@ -42,15 +42,15 @@
       "programs": [
         {
           "name": "PNM Residential Rebates",
-          "amount": "Up to $800 for heat pumps, $400 for insulation, $100 for smart thermostats",
+          "amount": "Check current amount for heat pumps and insulation; $50 for smart thermostats",
           "eligible_items": "High-efficiency heat pumps, central air conditioners, insulation, duct sealing, smart thermostats, ENERGY STAR appliances",
-          "url": "https://www.pnm.com/save-energy"
+          "url": "https://www.pnm.com/rebates-and-discounts"
         },
         {
           "name": "PNM Home Energy Checkup",
           "amount": "Free online home energy assessment",
           "eligible_items": "Home energy evaluation identifying savings opportunities and available rebates",
-          "url": "https://www.pnm.com/save-energy"
+          "url": "https://www.pnm.com/checkup"
         }
       ]
     },
@@ -61,7 +61,7 @@
           "name": "Residential Energy Efficiency Rebates",
           "amount": "Up to $600 for HVAC, $300 for insulation, $75 for smart thermostats",
           "eligible_items": "High-efficiency HVAC systems, insulation, duct sealing, smart thermostats",
-          "url": "https://www.epelectric.com/save-energy-money/new-mexico"
+          "url": "https://www.epelectric.com/"
         }
       ]
     },
@@ -72,7 +72,7 @@
           "name": "Energy Efficiency Rebates",
           "amount": "Up to $500 for high-efficiency furnaces, $300 for water heaters",
           "eligible_items": "High-efficiency natural gas furnaces, tankless water heaters, smart thermostats",
-          "url": "https://www.nmgco.com/en/save_energy_money"
+          "url": "https://nmgcgetrebates.com/"
         }
       ]
     }

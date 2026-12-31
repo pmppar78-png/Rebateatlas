@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <script src="/assets/js/early-drawer-compat.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heat Pump &amp; Solar Payback Calculator 2027: Rebates and ROI</title>
+  <meta name="description" content="Estimate net cost, yearly savings and payback for heat pumps, water heaters, insulation, solar or EV chargers using EIA state energy prices." />
+  <meta property="og:title" content="Heat Pump &amp; Solar Payback Calculator 2027: Rebates and ROI" />
+  <meta property="og:description" content="Estimate net cost, yearly savings and payback for heat pumps, water heaters, insulation, solar or EV chargers using EIA state energy prices." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rebateatlas.org/tools/payback-simulator" />
+  <link rel="canonical" href="https://rebateatlas.org/tools/payback-simulator" />
+  <link rel="alternate" hreflang="en" href="https://rebateatlas.org/tools/payback-simulator" />
+  <link rel="alternate" hreflang="es" href="https://rebateatlas.org/es/tools/payback-simulator" />
+  <link rel="alternate" hreflang="x-default" href="https://rebateatlas.org/tools/payback-simulator" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/assets/css/tools.css" />
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#050816" />
+  <meta property="og:image" content="https://rebateatlas.org/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Heat Pump &amp; Solar Payback Calculator 2027: Rebates and ROI" />
+  <meta name="twitter:description" content="Estimate net cost, yearly savings and payback for heat pumps, water heaters, insulation, solar or EV chargers using EIA state energy prices." />
+  <meta name="twitter:image" content="https://rebateatlas.org/og-image.png" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Upgrade Payback and ROI Simulator",
+  "url": "https://rebateatlas.org/tools/payback-simulator",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any (web browser)",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": "Estimate net cost, yearly savings and payback for heat pumps, water heaters, insulation, solar or EV chargers using EIA state energy prices.",
+  "dateModified": "2026-12-31",
+  "isAccessibleForFree": true,
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rebate Atlas",
+    "url": "https://rebateatlas.org/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://rebateatlas.org/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Calculators",
+      "item": "https://rebateatlas.org/tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Payback Simulator",
+      "item": "https://rebateatlas.org/tools/payback-simulator"
+    }
+  ]
+}
+  </script>
+<script data-grow-initializer="">!(function(){window.growMe||((window.growMe=function(e){window.growMe._.push(e);}),(window.growMe._=[]));var e=document.createElement("script");(e.type="text/javascript"),(e.src="https://faves.grow.me/main.js"),(e.defer=!0),e.setAttribute("data-grow-faves-site-id","U2l0ZTpmZTljYTU0Zi1hMmEzLTQyYzMtYTEwYS02ZTkzZjgxNjk1NmE=");var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t);})();</script>
+</head>
+<body class="page">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <header class="site-header" role="banner">
+    <a class="site-brand" href="/" aria-label="Rebate Atlas home">
+      <span class="site-logo-dot" aria-hidden="true"></span>
+      <span class="site-title">Rebate Atlas</span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="/states/" class="nav-link">States</a>
+      <a href="/utilities/" class="nav-link">Utilities</a>
+      <a href="/categories/" class="nav-link">Categories</a>
+      <a href="/tools/zip-stacker" class="nav-link">Calculators</a>
+      <a href="/blog/homes-hear-program-tracker-2026" class="nav-link">HEAR/HOMES Tracker</a>
+      <a href="/guides/" class="nav-link">Guides</a>
+    </nav>
+    <a href="/chat" class="header-ai-cta" data-label-lock="ask">Ask Rebate AI</a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenuDrawer">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </header>
+<div id="mobileMenuBackdrop" class="menu-backdrop" aria-hidden="true"></div>
+<nav id="mobileMenuDrawer" class="menu-drawer" aria-label="Site menu" aria-hidden="true">
+  <button type="button" class="menu-close" id="mobileMenuClose" aria-label="Close menu">&#10005;</button>
+  <p class="menu-group">Calculators and tools</p>
+  <a href="/tools/zip-stacker" class="menu-link">ZIP Rebate Stacker</a>
+  <a href="/tools/ami-calculator" class="menu-link">AMI Income Check</a>
+  <a href="/tools/payback-simulator" class="menu-link">Payback Simulator</a>
+  <a href="/tools/contractor-checklist" class="menu-link">Contractor Checklist</a>
+  <a href="/tools/" class="menu-link">All Calculators</a>
+  <a href="/chat" class="menu-link menu-link--ai">Ask Rebate AI</a>
+  <p class="menu-group">Browse rebates</p>
+  <a href="/states/" class="menu-link">All 50 States + DC</a>
+      <a href="/utilities/" class="menu-link">Utilities</a>
+      <a href="/es/tools/zip-stacker" class="menu-link">Español</a>
+      <a href="/tracker/map/" class="menu-link">HEAR/HOMES Map</a>
+      <a href="/editorial-standards/" class="menu-link">Editorial Standards</a>
+      <a href="/updates/" class="menu-link">Program Change Log</a>
+      <a href="/methodology/" class="menu-link">Methodology</a>
+      <a href="/metro/" class="menu-link">Metro Areas</a>
+      <a href="/zip/" class="menu-link">ZIP Lookup</a>
+  <a href="/categories/" class="menu-link">Categories</a>
+  <a href="/blog/homes-hear-program-tracker-2026" class="menu-link">HEAR/HOMES Tracker</a>
+  <a href="/guides/" class="menu-link">Guides</a>
+  <a href="/blog/" class="menu-link">Updates</a>
+  <hr class="menu-sep" />
+  <a href="/" class="menu-link">Home</a>
+  <a href="/about" class="menu-link">About</a>
+  <a href="/faq" class="menu-link">FAQ</a>
+  <a href="/contact" class="menu-link">Contact</a>
+</nav>
+
+  <main class="content" id="main-content">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <span class="breadcrumb-sep">/</span>
+      <a href="/tools/">Calculators</a>
+      <span class="breadcrumb-sep">/</span>
+      <span>Payback Simulator</span>
+    </nav>
+    <section class="explainer tool-page">
+      <h1>Upgrade Payback and ROI Simulator</h1>
+      <p class="lead">Compare the upfront cost of an upgrade with the rebates you expect, then see the net cost, estimated yearly savings, simple payback and savings over 10 years. Savings are calculated from your current heating fuel and EIA state energy prices, and you can replace any price with the one on your own bill.</p>
+      <p><em>Energy prices checked December 31, 2026.</em></p>
+      <form id="payback-form" class="tool-form">
+        <div class="field-row">
+          <label class="field"><span class="field-label">ZIP code (optional)</span>
+            <input id="payback-zip" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="5" autocomplete="postal-code" placeholder="e.g. 19103" /></label>
+          <label class="field"><span class="field-label">State</span><select id="payback-state"></select></label>
+        </div>
+        <p id="payback-zip-note" class="tool-note" aria-live="polite"></p>
+        <label class="field"><span class="field-label">Upgrade</span>
+          <select id="payback-upgrade">
+            <option value="heatpump">Cold-climate heat pump</option>
+            <option value="hpwh">Heat pump water heater</option>
+            <option value="panel">200A electrical panel</option>
+            <option value="insulation">Attic insulation and air sealing</option>
+            <option value="solar">Solar plus battery</option>
+            <option value="ev">Level 2 EV charger</option>
+          </select></label>
+        <div class="field-row">
+          <label class="field"><span class="field-label">Upfront quote ($)</span><input id="payback-cost" type="text" inputmode="decimal" required placeholder="e.g. 14000" /></label>
+          <label class="field"><span class="field-label">Expected rebates ($)</span><input id="payback-rebates" type="text" inputmode="decimal" value="0" /></label>
+        </div>
+        <label class="field"><span class="field-label">Electricity price (cents per kWh)</span><input id="payback-rate" type="text" inputmode="decimal" /></label>
+        <div id="row-fuel" class="field-row">
+          <label class="field"><span class="field-label">Current heating fuel</span>
+            <select id="payback-fuel">
+              <option value="gas">Natural gas</option>
+              <option value="oil">Heating oil</option>
+              <option value="propane">Propane</option>
+              <option value="electric">Electric resistance</option>
+            </select></label>
+          <label class="field" id="row-fuel-price"><span class="field-label">Fuel price ($ <span id="payback-fuel-unit">per Mcf (thousand cubic feet)</span>)</span><input id="payback-fuel-price" type="text" inputmode="decimal" /></label>
+        </div>
+        <div id="row-usage" class="field-row">
+          <label class="field"><span class="field-label" id="payback-usage-label">Yearly heating fuel use (optional)</span><input id="payback-usage" type="text" inputmode="decimal" placeholder="Mcf, gallons or kWh" /></label>
+          <label class="field"><span class="field-label">Or yearly heating cost from your bills ($)</span><input id="payback-bill" type="text" inputmode="decimal" placeholder="optional" /></label>
+        </div>
+        <div id="row-usage-pct" class="field-row">
+          <label class="field"><span class="field-label">Insulation savings, % of heating cost (default 15)</span><input id="payback-pct" type="text" inputmode="decimal" placeholder="15" /></label>
+        </div>
+        <div id="row-solar" class="field-row" hidden>
+          <label class="field"><span class="field-label">Solar system size (kW)</span><input id="payback-kw" type="text" inputmode="decimal" placeholder="e.g. 7" /></label>
+          <label class="field"><span class="field-label">Installer's yearly production estimate (kWh, optional)</span><input id="payback-production" type="text" inputmode="decimal" /></label>
+          <label class="field"><span class="field-label">Share of production valued at retail rate (%, default 100)</span><input id="payback-selfuse" type="text" inputmode="decimal" placeholder="100" /></label>
+        </div>
+        <div id="row-ev" hidden>
+          <div class="field-row">
+            <label class="field"><span class="field-label">Miles driven per year (default 12,000)</span><input id="payback-miles" type="text" inputmode="decimal" placeholder="12000" /></label>
+            <label class="field"><span class="field-label">Gasoline price ($ per gallon)</span><input id="payback-gasprice" type="text" inputmode="decimal" placeholder="e.g. 3.10" /></label>
+          </div>
+          <div class="field-row">
+            <label class="field"><span class="field-label">Gasoline car fuel economy (mpg, default 25)</span><input id="payback-mpg" type="text" inputmode="decimal" placeholder="25" /></label>
+            <label class="field"><span class="field-label">EV efficiency (miles per kWh, default 3)</span><input id="payback-mikwh" type="text" inputmode="decimal" placeholder="3" /></label>
+          </div>
+        </div>
+        <div id="row-manual" hidden>
+          <label class="field"><span class="field-label">Yearly savings your contractor expects ($, optional)</span><input id="payback-savings" type="text" inputmode="decimal" /></label>
+        </div>
+        <button class="btn-primary" type="submit">Calculate payback</button>
+      </form>
+      <div id="payback-results" class="tool-results" aria-live="polite"></div>
+      <!-- D:monetize start: official next step inside tool results area; approved-partner quote card slot reserved and hidden -->
+      <div class="official-next-step" data-monetize="official-only">
+        <p><strong>Next step:</strong> Check current rebates in the <a href="https://www.energystar.gov/rebate-finder" class="inline-link" target="_blank" rel="noopener">ENERGY STAR Rebate Finder</a>, and for solar, estimate production with <a href="https://pvwatts.nlr.gov/" class="inline-link" target="_blank" rel="noopener">NLR PVWatts</a>.</p>
+      </div>
+      <div class="monetize-slot quote-card" data-monetize-slot="payback-simulator" hidden></div>
+      <!-- D:monetize end -->
+      <h2>Where the prices come from</h2>
+      <p>When you enter a ZIP code or pick a state, the electricity price is filled with that state's average residential price for October 2026 from the U.S. Energy Information Administration, <a class="inline-link" href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" target="_blank" rel="noopener">Electric Power Monthly, Table 5.6.A</a>. Natural gas prices are the 2025 annual residential averages from <a class="inline-link" href="https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_DMcf_a.htm" target="_blank" rel="noopener">EIA natural gas prices by state</a>. Heating oil and propane prices are the residential prices for December 28, 2026 in the <a class="inline-link" href="https://www.eia.gov/petroleum/heatingoilpropane/" target="_blank" rel="noopener">EIA Heating Oil and Propane Update</a>. Where EIA does not publish a state price for oil or propane, the regional average is used and you can type in your own price.</p>
+      <h2>How the savings estimate works</h2>
+      <ul>
+        <li><strong>Heat pump:</strong> your current heating cost is converted to delivered heat, assuming 80% efficiency for gas, oil or propane equipment, or electric resistance. The heat pump is assumed to deliver the same heat at a seasonal COP of 2.5, and the electricity for it is priced at your state's rate.</li>
+        <li><strong>Heat pump water heater:</strong> compares an electric resistance tank (UEF 0.92) or a fuel-fired tank (80%) with a heat pump water heater (UEF 3.3).</li>
+        <li><strong>Insulation and air sealing:</strong> a planning default of 15% of yearly heating cost, which you can change.</li>
+        <li><strong>Solar plus battery:</strong> yearly production times the share you value at the retail rate, times that rate. If you do not enter production, 1,400 kWh per kW per year is used.</li>
+        <li><strong>Level 2 EV charger:</strong> compares gasoline cost with home charging cost for the miles you drive. The charger itself does not lower bills.</li>
+        <li><strong>Electrical panel:</strong> treated as enabling equipment with no direct bill savings unless you enter a figure.</li>
+      </ul>
+      <p>Simple payback is net cost divided by yearly savings. If yearly savings are zero or negative, payback is shown as not applicable rather than as a number. Your home, climate and equipment will differ, so use your contractor's figures when you have them.</p>
+
+      <h2>Worked payback example</h2>
+      <p>Take a heat pump quote of $13,500 and a HEAR rebate of $8,000 for a household below 80% of area median income. The net cost is $5,500. If yearly savings are $229, simple payback is $5,500 divided by $229, about 24 years. If yearly savings are $581, the same net cost pays back in about 9 years. These are illustrations of the division, not a promise of savings.</p>
+      <p>For a heat pump water heater, a $3,200 quote minus a $1,600 HEAR rebate leaves $1,600. At $537 of yearly savings, simple payback is about 3 years. The simulator uses the quote and rebate you enter, so a closed program should be entered as $0 rather than as the published maximum.</p>
+      <p>Solar uses production times the share valued at the retail electricity rate. If the installer does not give a production estimate, the default is 1,400 kWh per kW per year. A 6 kW system at that default produces 8,400 kWh. At 16.17 cents per kWh, and if all of that production is valued at the retail rate, the yearly value is about $1,358. Export rules can make the real value lower.</p>
+
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p>&copy; <span id="year"></span> Rebate Atlas. Educational use only &middot; Not tax or legal advice.</p>
+    <p>Rebate Atlas currently has no active affiliate partnerships.</p>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="/states/">States</a>
+      <a href="/utilities/">Utilities</a>
+      <a href="/categories/">Categories</a>
+      <a href="/tools/">Calculators</a>
+      <a href="/blog/homes-hear-program-tracker-2026">HEAR/HOMES Tracker</a>
+      <a href="/guides/">Guides</a>
+      <a href="/blog/">Updates</a>
+      <a href="/chat">Ask Rebate AI</a>
+      <a href="/about">About</a>
+      <a href="/faq">FAQ</a>
+      <a href="/zip/">ZIP Lookup</a>
+      <a href="/methodology/">Methodology</a>
+      <a href="/updates/">Program Change Log</a>
+      <a href="/editorial-standards/">Editorial Standards</a>
+      <a href="/metro/">Metro Areas</a>
+      <a href="/tracker/map/">HEAR/HOMES Map</a>
+      <a href="/es/tools/zip-stacker">Español</a>
+      <a href="/contact">Contact</a>
+    </nav>
+    <nav class="footer-nav footer-nav-legal" aria-label="Legal">
+      <a href="/privacy-policy">Privacy Policy</a>
+      <a href="/terms">Terms</a>
+      <a href="/disclaimer">Disclaimer</a>
+      <a href="/affiliate-disclosure">Affiliate Disclosure</a>
+      <a href="/accessibility">Accessibility</a>
+    </nav>
+  
+  </footer>
+
+  <script src="/main.js"></script>
+  <script src="/injectors.js"></script>
+  <script src="/assets/js/layout.js"></script>
+<script src="/assets/js/tools.js" defer></script>
+<script src="/assets/js/monetize-slots.js" defer></script>
+</body>
+</html>

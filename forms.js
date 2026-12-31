@@ -26,7 +26,7 @@
         var stateInput = form.querySelector('input[name="state"]');
         var state = stateInput ? stateInput.value : (form.dataset.state || '');
 
-        var url = '/chat.html?zip=' + encodeURIComponent(zip);
+        var url = '/chat?zip=' + encodeURIComponent(zip);
         if (state) {
           url += '&state=' + encodeURIComponent(state);
         }

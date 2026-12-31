@@ -2,17 +2,18 @@
 <html lang="en-US">
 <head>
   <meta charset="UTF-8" />
+<script src="/assets/js/early-drawer-compat.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Energy Rebates by State 2026 — Find Your State's Programs</title>
-  <meta name="description" content="Find energy rebates available in your state for 2026. Federal tax credits, HOMES and HEAR programs, and local utility incentives for all 50 states plus DC." />
-  <meta property="og:title" content="Energy Rebates by State 2026 — Find Your State's Programs" />
-  <meta property="og:description" content="Find energy rebates available in your state for 2026. Federal tax credits, HOMES and HEAR programs, and local utility incentives for all 50 states plus DC." />
+  <title>Energy Rebates by State 2027 — Find Your State's Programs</title>
+  <meta name="description" content="Find energy rebates available in your state for 2027. HOMES and HEAR status, state programs and local utility incentives for all 50 states plus DC." />
+  <meta property="og:title" content="Energy Rebates by State 2027 — Find Your State's Programs" />
+  <meta property="og:description" content="Find energy rebates available in your state for 2027. HOMES and HEAR status, state programs and local utility incentives for all 50 states plus DC." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://rebateatlas.org/states/" />
   <meta property="og:image" content="https://rebateatlas.org/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Energy Rebates by State 2026 — Find Your State's Programs" />
-  <meta name="twitter:description" content="Find energy rebates available in your state for 2026. Federal tax credits, HOMES and HEAR programs, and local utility incentives for all 50 states plus DC." />
+  <meta name="twitter:title" content="Energy Rebates by State 2027 — Find Your State's Programs" />
+  <meta name="twitter:description" content="Find energy rebates available in your state for 2027. HOMES and HEAR status, state programs and local utility incentives for all 50 states plus DC." />
   <meta name="twitter:image" content="https://rebateatlas.org/og-image.png" />
   <link rel="canonical" href="https://rebateatlas.org/states/" />
   <link rel="stylesheet" href="/styles.css" />
@@ -43,42 +44,57 @@
     ]
   }
   </script>
+  <script data-grow-initializer="">!(function(){window.growMe||((window.growMe=function(e){window.growMe._.push(e);}),(window.growMe._=[]));var e=document.createElement("script");(e.type="text/javascript"),(e.src="https://faves.grow.me/main.js"),(e.defer=!0),e.setAttribute("data-grow-faves-site-id","U2l0ZTpmZTljYTU0Zi1hMmEzLTQyYzMtYTEwYS02ZTkzZjgxNjk1NmE=");var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t);})();</script>
 </head>
 <body class="page">
   <a href="#main-content" class="skip-link">Skip to content</a>
   <header class="site-header" role="banner">
-    <div class="site-brand">
-      <span class="site-logo-dot"></span>
+    <a class="site-brand" href="/" aria-label="Rebate Atlas home">
+      <span class="site-logo-dot" aria-hidden="true"></span>
       <span class="site-title">Rebate Atlas</span>
-    </div>
+    </a>
     <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-      <button class="nav-close" id="nav-close" aria-label="Close navigation menu"><svg viewBox="0 0 24 24"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg></button>
-      <a href="/" class="nav-link">Home</a>
-      <a href="/chat.html" class="nav-link">Ask the AI</a>
-      <a href="/states/" class="nav-link nav-link-active">States</a>
+      <a href="/states/" class="nav-link nav-link-active" aria-current="page">States</a>
+      <a href="/utilities/" class="nav-link">Utilities</a>
       <a href="/categories/" class="nav-link">Categories</a>
-      <hr class="nav-divider" />
-      <a href="/about.html" class="nav-link nav-link-secondary">About</a>
-      <a href="/faq.html" class="nav-link nav-link-secondary">FAQ</a>
-      <a href="/contact.html" class="nav-link nav-link-secondary">Contact</a>
-      <a href="/chat.html" class="header-ai-cta">Try Rebate AI</a>
+      <a href="/tools/zip-stacker" class="nav-link">Calculators</a>
+      <a href="/blog/homes-hear-program-tracker-2026" class="nav-link">HEAR/HOMES Tracker</a>
+      <a href="/guides/" class="nav-link">Guides</a>
     </nav>
-    <a href="/chat.html" class="header-ai-cta">Try Rebate AI</a>
-    <button class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenuDrawer">
-      <svg viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    <a href="/chat" class="header-ai-cta" data-label-lock="ask">Ask Rebate AI</a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenuDrawer">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
     </button>
   </header>
 <div id="mobileMenuBackdrop" class="menu-backdrop" aria-hidden="true"></div>
-<nav id="mobileMenuDrawer" class="menu-drawer" aria-label="Mobile menu" aria-hidden="true">
-  <button type="button" class="menu-close" id="mobileMenuClose" aria-label="Close menu">✕</button>
-  <a href="/" class="menu-link">Home</a>
-  <a href="/chat.html" class="menu-link menu-link--ai">Ask the AI</a>
-  <a href="/states/" class="menu-link">States</a>
+<nav id="mobileMenuDrawer" class="menu-drawer" aria-label="Site menu" aria-hidden="true">
+  <button type="button" class="menu-close" id="mobileMenuClose" aria-label="Close menu">&#10005;</button>
+  <p class="menu-group">Calculators and tools</p>
+  <a href="/tools/zip-stacker" class="menu-link">ZIP Rebate Stacker</a>
+  <a href="/tools/ami-calculator" class="menu-link">AMI Income Check</a>
+  <a href="/tools/payback-simulator" class="menu-link">Payback Simulator</a>
+  <a href="/tools/contractor-checklist" class="menu-link">Contractor Checklist</a>
+  <a href="/tools/" class="menu-link">All Calculators</a>
+  <a href="/chat" class="menu-link menu-link--ai">Ask Rebate AI</a>
+  <p class="menu-group">Browse rebates</p>
+  <a href="/states/" class="menu-link">All 50 States + DC</a>
+      <a href="/utilities/" class="menu-link">Utilities</a>
+      <a href="/es/tools/zip-stacker" class="menu-link">Español</a>
+      <a href="/tracker/map/" class="menu-link">HEAR/HOMES Map</a>
+      <a href="/editorial-standards/" class="menu-link">Editorial Standards</a>
+      <a href="/updates/" class="menu-link">Program Change Log</a>
+      <a href="/methodology/" class="menu-link">Methodology</a>
+      <a href="/metro/" class="menu-link">Metro Areas</a>
+      <a href="/zip/" class="menu-link">ZIP Lookup</a>
   <a href="/categories/" class="menu-link">Categories</a>
+  <a href="/blog/homes-hear-program-tracker-2026" class="menu-link">HEAR/HOMES Tracker</a>
+  <a href="/guides/" class="menu-link">Guides</a>
+  <a href="/blog/" class="menu-link">Updates</a>
   <hr class="menu-sep" />
-  <a href="/about.html" class="menu-link">About</a>
-  <a href="/faq.html" class="menu-link">FAQ</a>
-  <a href="/contact.html" class="menu-link">Contact</a>
+  <a href="/" class="menu-link">Home</a>
+  <a href="/about" class="menu-link">About</a>
+  <a href="/faq" class="menu-link">FAQ</a>
+  <a href="/contact" class="menu-link">Contact</a>
 </nav>
 
   <main class="content" id="main-content">
@@ -92,7 +108,7 @@
       <p>
         Every state offers its own mix of energy rebates, tax credits, and utility incentives on top of
         federal programs. Select your state below to learn about programs available in your area,
-        or enter your ZIP code on the <a href="/chat.html" class="inline-link">chat page</a> for
+        or enter your ZIP code on the <a href="/chat" class="inline-link">chat page</a> for
         personalized guidance.
       </p>
     </section>
@@ -162,15 +178,230 @@
 
     <!-- Sidebar ad slot (activated by injectors.js when AdSense is enabled) -->
     <div class="ad-slot" data-ad-format="auto" style="margin:24px 0; min-height:0;"></div>
-  </main>
+  <!-- utility-index-link:start -->
+<section class="explainer"><h2>Utility rebates by state</h2><p><a class="inline-link" href="/utilities/">Browse utility rebate guides</a> or <a class="inline-link" href="/zip/">find your utility by ZIP code</a>. You can also <a class="inline-link" href="/metro/">browse metro rebate guides</a>.</p></section>
+<!-- utility-index-link:end -->
+<!-- integrated-states:start -->
+<section class="explainer"><h2>More rebate guides by location</h2>
+<ul>
+<li><a class="inline-link" href="/heat-pump-rebates/alabama/">Alabama: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/alaska/">Alaska: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/arizona/">Arizona: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/arkansas/">Arkansas: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/california/">California: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/colorado/">Colorado: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/connecticut/">Connecticut: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/delaware/">Delaware: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/florida/">Florida: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/georgia/">Georgia: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/hawaii/">Hawaii: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/idaho/">Idaho: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/illinois/">Illinois: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/indiana/">Indiana: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/iowa/">Iowa: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/kansas/">Kansas: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/kentucky/">Kentucky: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/louisiana/">Louisiana: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/maine/">Maine: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/maryland/">Maryland: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/massachusetts/">Massachusetts: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/michigan/">Michigan: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/minnesota/">Minnesota: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/mississippi/">Mississippi: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/missouri/">Missouri: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/montana/">Montana: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/nebraska/">Nebraska: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/nevada/">Nevada: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/new-hampshire/">New Hampshire: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/new-jersey/">New Jersey: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/new-mexico/">New Mexico: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/new-york/">New York: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/north-carolina/">North Carolina: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/north-dakota/">North Dakota: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/ohio/">Ohio: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/oklahoma/">Oklahoma: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/oregon/">Oregon: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/pennsylvania/">Pennsylvania: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/rhode-island/">Rhode Island: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/south-carolina/">South Carolina: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/south-dakota/">South Dakota: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/tennessee/">Tennessee: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/texas/">Texas: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/utah/">Utah: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/vermont/">Vermont: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/virginia/">Virginia: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/washington-d-c/">Washington, D.C.: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/washington/">Washington: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/west-virginia/">West Virginia: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/wisconsin/">Wisconsin: heat pumps</a></li>
+<li><a class="inline-link" href="/heat-pump-rebates/wyoming/">Wyoming: heat pumps</a></li>
+<li><a class="inline-link" href="/insulation-rebates/alabama/">Alabama: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/alaska/">Alaska: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/arizona/">Arizona: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/arkansas/">Arkansas: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/california/">California: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/colorado/">Colorado: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/connecticut/">Connecticut: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/delaware/">Delaware: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/florida/">Florida: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/georgia/">Georgia: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/hawaii/">Hawaii: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/idaho/">Idaho: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/illinois/">Illinois: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/indiana/">Indiana: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/iowa/">Iowa: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/kansas/">Kansas: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/kentucky/">Kentucky: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/louisiana/">Louisiana: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/maine/">Maine: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/maryland/">Maryland: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/massachusetts/">Massachusetts: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/michigan/">Michigan: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/minnesota/">Minnesota: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/mississippi/">Mississippi: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/missouri/">Missouri: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/montana/">Montana: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/nebraska/">Nebraska: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/nevada/">Nevada: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/new-hampshire/">New Hampshire: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/new-jersey/">New Jersey: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/new-mexico/">New Mexico: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/new-york/">New York: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/north-carolina/">North Carolina: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/north-dakota/">North Dakota: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/ohio/">Ohio: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/oklahoma/">Oklahoma: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/oregon/">Oregon: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/pennsylvania/">Pennsylvania: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/rhode-island/">Rhode Island: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/south-carolina/">South Carolina: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/south-dakota/">South Dakota: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/tennessee/">Tennessee: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/texas/">Texas: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/utah/">Utah: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/vermont/">Vermont: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/virginia/">Virginia: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/washington-d-c/">Washington, D.C.: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/washington/">Washington: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/west-virginia/">West Virginia: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/wisconsin/">Wisconsin: insulation</a></li>
+<li><a class="inline-link" href="/insulation-rebates/wyoming/">Wyoming: insulation</a></li>
+<li><a class="inline-link" href="/solar-rebates/alabama/">Alabama: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/alaska/">Alaska: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/arizona/">Arizona: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/arkansas/">Arkansas: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/california/">California: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/colorado/">Colorado: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/connecticut/">Connecticut: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/delaware/">Delaware: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/florida/">Florida: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/georgia/">Georgia: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/hawaii/">Hawaii: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/idaho/">Idaho: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/illinois/">Illinois: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/indiana/">Indiana: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/iowa/">Iowa: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/kansas/">Kansas: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/kentucky/">Kentucky: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/louisiana/">Louisiana: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/maine/">Maine: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/maryland/">Maryland: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/massachusetts/">Massachusetts: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/michigan/">Michigan: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/minnesota/">Minnesota: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/mississippi/">Mississippi: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/missouri/">Missouri: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/montana/">Montana: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/nebraska/">Nebraska: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/nevada/">Nevada: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/new-hampshire/">New Hampshire: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/new-jersey/">New Jersey: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/new-mexico/">New Mexico: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/new-york/">New York: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/north-carolina/">North Carolina: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/north-dakota/">North Dakota: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/ohio/">Ohio: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/oklahoma/">Oklahoma: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/oregon/">Oregon: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/pennsylvania/">Pennsylvania: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/rhode-island/">Rhode Island: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/south-carolina/">South Carolina: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/south-dakota/">South Dakota: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/tennessee/">Tennessee: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/texas/">Texas: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/utah/">Utah: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/vermont/">Vermont: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/virginia/">Virginia: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/washington-d-c/">Washington, D.C.: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/washington/">Washington: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/west-virginia/">West Virginia: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/wisconsin/">Wisconsin: solar</a></li>
+<li><a class="inline-link" href="/solar-rebates/wyoming/">Wyoming: solar</a></li>
+<li><a class="inline-link" href="/tracker/map/">HEAR and HOMES Rebate Status Map: 50 States and DC</a> — Interactive map of HEAR and HOMES rebate launch status in all 50 states and D.C., based on NASEO&#x27;s December 2026 lists, with a text table.</li>
+<li><a class="inline-link" href="/water-heater-rebates/arizona/">Arizona: water heaters</a></li>
+<li><a class="inline-link" href="/water-heater-rebates/california/">California: water heaters</a></li>
+<li><a class="inline-link" href="/water-heater-rebates/colorado/">Colorado: water heaters</a></li>
+<li><a class="inline-link" href="/water-heater-rebates/connecticut/">Connecticut: water heaters</a></li>
+<li><a class="inline-link" href="/water-heater-rebates/delaware/">Delaware: water heaters</a></li>
+<li><a class="inline-link" href="/water-heater-rebates/florida/">Florida: water heaters</a></li>
+<li><a class="inline-link" href="/water-heater-rebates/georgia/">Georgia: water heaters</a></li>
+<li><a class="inline-link" href="/water-heater-rebates/hawaii/">Hawaii: water heaters</a></li>
+<li><a class="inline-link" href="/water-heater-rebates/illinois/">Illinois: water heaters</a></li>
+<li><a class="inline-link" href="/water-heater-rebates/maine/">Maine: water heaters</a></li>
+<li><a class="inline-link" href="/water-heater-rebates/maryland/">Maryland: water heaters</a></li>
+<li><a class="inline-link" href="/water-heater-rebates/massachusetts/">Massachusetts: water heaters</a></li>
+<li><a class="inline-link" href="/water-heater-rebates/michigan/">Michigan: water heaters</a></li>
+<li><a class="inline-link" href="/water-heater-rebates/minnesota/">Minnesota: water heaters</a></li>
+<li><a class="inline-link" href="/water-heater-rebates/new-hampshire/">New Hampshire: water heaters</a></li>
+<li><a class="inline-link" href="/water-heater-rebates/new-jersey/">New Jersey: water heaters</a></li>
+<li><a class="inline-link" href="/water-heater-rebates/new-york/">New York: water heaters</a></li>
+<li><a class="inline-link" href="/water-heater-rebates/oregon/">Oregon: water heaters</a></li>
+<li><a class="inline-link" href="/water-heater-rebates/pennsylvania/">Pennsylvania: water heaters</a></li>
+<li><a class="inline-link" href="/water-heater-rebates/texas/">Texas: water heaters</a></li>
+<li><a class="inline-link" href="/water-heater-rebates/utah/">Utah: water heaters</a></li>
+<li><a class="inline-link" href="/water-heater-rebates/vermont/">Vermont: water heaters</a></li>
+<li><a class="inline-link" href="/water-heater-rebates/washington-d-c/">Washington, D.C.: water heaters</a></li>
+<li><a class="inline-link" href="/water-heater-rebates/washington/">Washington: water heaters</a></li>
+<li><a class="inline-link" href="/water-heater-rebates/wisconsin/">Wisconsin: water heaters</a></li>
+</ul></section>
+<!-- integrated-states:end -->
+</main>
 
   <footer class="site-footer" role="contentinfo">
     <p>&copy; <span id="year"></span> Rebate Atlas. Educational use only &middot; Not tax or legal advice.</p>
-    <p>Some suggestions may include sponsored partners. This does not affect guidance.</p>
-    <p><a href="/chat.html" class="inline-link">Ask the AI</a> &middot; <a href="/states/" class="inline-link">States</a> &middot; <a href="/categories/" class="inline-link">Categories</a> &middot; <a href="/guides/" class="inline-link">Guides</a> &middot; <a href="/blog/" class="inline-link">Updates</a> &middot; <a href="/about.html" class="inline-link">About</a> &middot; <a href="/faq.html" class="inline-link">FAQ</a> &middot; <a href="/privacy-policy.html" class="inline-link">Privacy Policy</a> &middot; <a href="/terms.html" class="inline-link">Terms</a> &middot; <a href="/contact.html" class="inline-link">Contact</a> &middot; <a href="/disclaimer.html" class="inline-link">Disclaimer</a> &middot; <a href="/affiliate-disclosure.html" class="inline-link">Affiliate Disclosure</a></p>
+    <p>Rebate Atlas currently has no active affiliate partnerships.</p>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="/states/">States</a>
+      <a href="/utilities/">Utilities</a>
+      <a href="/categories/">Categories</a>
+      <a href="/tools/">Calculators</a>
+      <a href="/blog/homes-hear-program-tracker-2026">HEAR/HOMES Tracker</a>
+      <a href="/guides/">Guides</a>
+      <a href="/blog/">Updates</a>
+      <a href="/chat">Ask Rebate AI</a>
+      <a href="/about">About</a>
+      <a href="/faq">FAQ</a>
+      <a href="/zip/">ZIP Lookup</a>
+      <a href="/methodology/">Methodology</a>
+      <a href="/updates/">Program Change Log</a>
+      <a href="/editorial-standards/">Editorial Standards</a>
+      <a href="/metro/">Metro Areas</a>
+      <a href="/tracker/map/">HEAR/HOMES Map</a>
+      <a href="/es/tools/zip-stacker">Español</a>
+      <a href="/contact">Contact</a>
+    </nav>
+    <nav class="footer-nav footer-nav-legal" aria-label="Legal">
+      <a href="/privacy-policy">Privacy Policy</a>
+      <a href="/terms">Terms</a>
+      <a href="/disclaimer">Disclaimer</a>
+      <a href="/affiliate-disclosure">Affiliate Disclosure</a>
+      <a href="/accessibility">Accessibility</a>
+    </nav>
+  
   </footer>
 
   <script src="/main.js"></script>
   <script src="/injectors.js"></script>
+  <script src="/assets/js/layout.js"></script>
 </body>
 </html>

@@ -1,0 +1,88 @@
+# Rebate Atlas (https://rebateatlas.org/)
+
+> Free, independent guide to U.S. home energy rebates for 2027: state HOMES and HEAR status, utility rebates, income eligibility and upgrade payback. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).
+
+Last verified: December 31, 2026.
+
+## Citation
+
+Please cite "Rebate Atlas" and link the specific page you used, for example https://rebateatlas.org/blog/homes-hear-program-tracker-2026. Status labels come from the NASEO Home Energy Rebates tracker (https://www.naseo.org/topics/home-energy-rebates), HOMES list updated December 9, 2026 and HEAR list updated December 4, 2026. "Not listed as launched" means the state was not on those lists.
+
+## Datasets
+
+- 50-state HOMES/HEAR tracker (JSON): https://rebateatlas.org/data/homes-hear-50-state-tracker.json
+- 50-state HOMES/HEAR tracker (CSV): https://rebateatlas.org/data/homes-hear-50-state-tracker.csv
+- Full rebate dataset, including listed utility programs and example AMI figures (JSON): https://rebateatlas.org/data/rebates-2027.json
+
+## Tools
+
+- ZIP Rebate Stacker: https://rebateatlas.org/tools/zip-stacker
+- AMI Income Calculator: https://rebateatlas.org/tools/ami-calculator
+- Payback Simulator: https://rebateatlas.org/tools/payback-simulator
+- Contractor Quote Checklist: https://rebateatlas.org/tools/contractor-checklist
+- Rebate AI chat: https://rebateatlas.org/chat
+
+## Core guides
+
+- HEAR rebate program: https://rebateatlas.org/guides/hear-rebate-program
+- HOMES rebate program: https://rebateatlas.org/guides/homes-rebate-program
+- 25C tax credit ended: https://rebateatlas.org/guides/25c-tax-credit
+- 25D clean energy credit: https://rebateatlas.org/guides/25d-clean-energy-credit
+- Rebate deadlines: https://rebateatlas.org/guides/2026-rebate-deadlines
+- HOMES/HEAR tracker: https://rebateatlas.org/blog/homes-hear-program-tracker-2026
+- Solar leases and PPAs in 2027: https://rebateatlas.org/guides/solar-lease-ppa-2027
+- Solar loan and warranty problems after a bankruptcy: https://rebateatlas.org/guides/solar-battery-bankruptcy-rescue
+
+## States
+
+- Alaska: https://rebateatlas.org/states/alaska/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- Alabama: https://rebateatlas.org/states/alabama/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- Arkansas: https://rebateatlas.org/states/arkansas/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- Arizona: https://rebateatlas.org/states/arizona/ (HOMES: Not listed as launched; HEAR: Open Now)
+- California: https://rebateatlas.org/states/california/ (HOMES: Not listed as launched; HEAR: Launched; Phase I funds reserved)
+- Colorado: https://rebateatlas.org/states/colorado/ (HOMES: Open Now (limited eligibility); HEAR: Listed open by NASEO; single-family closed)
+- Connecticut: https://rebateatlas.org/states/connecticut/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- District of Columbia: https://rebateatlas.org/states/washington-d-c/ (HOMES: Open Now (limited eligibility); HEAR: Open Now)
+- Delaware: https://rebateatlas.org/states/delaware/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- Florida: https://rebateatlas.org/states/florida/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- Georgia: https://rebateatlas.org/states/georgia/ (HOMES: Open Now; HEAR: Open Now)
+- Hawaii: https://rebateatlas.org/states/hawaii/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- Iowa: https://rebateatlas.org/states/iowa/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- Idaho: https://rebateatlas.org/states/idaho/ (HOMES: Not Participating; HEAR: Not Participating)
+- Illinois: https://rebateatlas.org/states/illinois/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- Indiana: https://rebateatlas.org/states/indiana/ (HOMES: Open Now; HEAR: Open Now)
+- Kansas: https://rebateatlas.org/states/kansas/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- Kentucky: https://rebateatlas.org/states/kentucky/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- Louisiana: https://rebateatlas.org/states/louisiana/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- Massachusetts: https://rebateatlas.org/states/massachusetts/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- Maryland: https://rebateatlas.org/states/maryland/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- Maine: https://rebateatlas.org/states/maine/ (HOMES: Not listed as launched; HEAR: Open Now (limited eligibility))
+- Michigan: https://rebateatlas.org/states/michigan/ (HOMES: Open Now; HEAR: Open Now)
+- Minnesota: https://rebateatlas.org/states/minnesota/ (HOMES: Not listed as launched; HEAR: Open Now (limited eligibility))
+- Missouri: https://rebateatlas.org/states/missouri/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- Mississippi: https://rebateatlas.org/states/mississippi/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- Montana: https://rebateatlas.org/states/montana/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- North Carolina: https://rebateatlas.org/states/north-carolina/ (HOMES: Open Now; HEAR: Open Now)
+- North Dakota: https://rebateatlas.org/states/north-dakota/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- Nebraska: https://rebateatlas.org/states/nebraska/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- New Hampshire: https://rebateatlas.org/states/new-hampshire/ (HOMES: Not listed as launched; HEAR: Open Now)
+- New Jersey: https://rebateatlas.org/states/new-jersey/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- New Mexico: https://rebateatlas.org/states/new-mexico/ (HOMES: Not listed as launched; HEAR: Open Now)
+- Nevada: https://rebateatlas.org/states/nevada/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- New York: https://rebateatlas.org/states/new-york/ (HOMES: Open Now (limited eligibility); HEAR: Open Now)
+- Ohio: https://rebateatlas.org/states/ohio/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- Oklahoma: https://rebateatlas.org/states/oklahoma/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- Oregon: https://rebateatlas.org/states/oregon/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- Pennsylvania: https://rebateatlas.org/states/pennsylvania/ (HOMES: Launching 2027; HEAR: Launching 2027)
+- Rhode Island: https://rebateatlas.org/states/rhode-island/ (HOMES: Open Now (limited eligibility); HEAR: Open Now)
+- South Carolina: https://rebateatlas.org/states/south-carolina/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- South Dakota: https://rebateatlas.org/states/south-dakota/ (HOMES: Not Participating; HEAR: Not Participating)
+- Tennessee: https://rebateatlas.org/states/tennessee/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- Texas: https://rebateatlas.org/states/texas/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- Utah: https://rebateatlas.org/states/utah/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- Virginia: https://rebateatlas.org/states/virginia/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- Vermont: https://rebateatlas.org/states/vermont/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- Washington: https://rebateatlas.org/states/washington/ (HOMES: Not listed as launched; HEAR: Not listed as launched)
+- Wisconsin: https://rebateatlas.org/states/wisconsin/ (HOMES: Open Now; HEAR: Open Now)
+- West Virginia: https://rebateatlas.org/states/west-virginia/ (HOMES: Open Now (limited eligibility); HEAR: Open Now)
+- Wyoming: https://rebateatlas.org/states/wyoming/ (HOMES: Not listed as launched; HEAR: Not listed as launched)

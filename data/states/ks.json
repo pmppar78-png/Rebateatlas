@@ -1,22 +1,22 @@
 {
   "state_code": "KS",
   "state_name": "Kansas",
-  "homes_hear_status": "pending",
-  "homes_hear_details": "Kansas's HOMES and HEAR programs are pending launch. The Kansas Corporation Commission and Kansas Energy Office are developing implementation plans using approximately $40 million in IRA funding allocated to the state.",
+  "homes_hear_status": "HOMES: Not listed as launched; HEAR: Not listed as launched",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Not listed as launched. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
   "state_energy_office": "Kansas Energy Office",
   "state_energy_office_url": "https://www.kcc.ks.gov/",
   "income_thresholds": {
-    "low_income_80_ami": "For a family of four in the Kansas City metro area (Kansas side), 80% AMI is approximately $62,000. Low-income households will qualify for the highest rebate levels under HOMES when launched.",
-    "moderate_income_150_ami": "For a family of four in the Kansas City metro area (Kansas side), 150% AMI is approximately $116,250. Moderate-income households will qualify for partial rebates under HOMES when launched."
+    "low_income_80_ami": "For a family of four in the Kansas City metro area (Kansas side), 80% AMI is approximately $90,700. Low-income households will qualify for the highest rebate levels under HOMES when launched.",
+    "moderate_income_150_ami": "For a family of four in the Kansas City metro area (Kansas side), 150% AMI is approximately $170,100. Moderate-income households will qualify for partial rebates under HOMES when launched."
   },
-  "net_metering": "Kansas requires investor-owned utilities to offer net metering for systems up to 200 kW. Excess generation is credited at the retail rate on a monthly basis. Annual excess is purchased at the utility's avoided cost rate. Net metering policies for cooperatives and municipals may vary.",
+  "net_metering": "For customer-generators whose interconnection agreement began on or after July 1, 2014, net excess generation left at the end of each billing period is credited at a rate of at least 100% of the utility's monthly system average cost of energy per kilowatt-hour. Systems interconnected before July 1, 2014 keep one-to-one kilowatt-hour carryover.",
   "state_tax_credits": [
     {
       "name": "Kansas Renewable Energy Property Tax Exemption",
       "amount": "100% property tax exemption for the added value of renewable energy systems for 10 years",
       "eligible_items": "Solar PV, solar thermal, wind energy, geothermal, and other renewable energy systems installed on residential or commercial properties",
       "details": "Kansas does not have a direct state income tax credit for solar, but renewable energy system installations are exempt from property tax increases for 10 years. This means the added value of the solar system will not increase property tax assessments.",
-      "url": "https://www.ksrevenue.gov/proptax.html"
+      "url": "https://www.ksrevenue.gov/"
     }
   ],
   "state_rebate_programs": [
@@ -41,7 +41,7 @@
         },
         {
           "name": "Evergy Heating and Cooling Rebates",
-          "amount": "$200-$1,000 depending on equipment type and efficiency",
+          "amount": "Up to $1,000 for heat pumps and central air conditioners in Kansas (2026 schedule)",
           "eligible_items": "ENERGY STAR central air conditioners, heat pumps, ductless mini-splits, smart thermostats",
           "url": "https://www.evergy.com/ways-to-save/rebates"
         }
@@ -54,7 +54,7 @@
           "name": "Kansas Gas Service Energy Efficiency Rebates",
           "amount": "$50-$400 depending on measure",
           "eligible_items": "High-efficiency furnaces, water heaters, smart thermostats, insulation",
-          "url": "https://www.kansasgasservice.com/savings-tips/"
+          "url": "https://www.kansasgasservice.com/"
         }
       ]
     },

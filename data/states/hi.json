@@ -1,22 +1,22 @@
 {
   "state_code": "HI",
   "state_name": "Hawaii",
-  "homes_hear_status": "launched",
-  "homes_hear_details": "Hawaii has launched both the HOMES and HEAR programs through the Hawaii State Energy Office, providing rebates for whole-home energy efficiency retrofits and high-efficiency electric appliances. Hawaii received over $48 million in IRA funding for these programs.",
+  "homes_hear_status": "HOMES: Not listed as launched; HEAR: Not listed as launched",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Not listed as launched. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
   "state_energy_office": "Hawaii State Energy Office",
   "state_energy_office_url": "https://energy.hawaii.gov/",
   "income_thresholds": {
-    "low_income_80_ami": "For a family of four in Honolulu County, 80% AMI is approximately $86,400. Outer islands have lower thresholds. Low-income households qualify for up to 100% of project costs covered under HOMES.",
-    "moderate_income_150_ami": "For a family of four in Honolulu County, 150% AMI is approximately $162,000. Moderate-income households qualify for up to 50% of project costs under HOMES."
+    "low_income_80_ami": "For a family of four in Honolulu County, 80% AMI is approximately $123,200. Outer islands have lower thresholds. Low-income households qualify for up to 100% of project costs covered under HOMES.",
+    "moderate_income_150_ami": "For a family of four in Honolulu County, 150% AMI is approximately $200,100. Moderate-income households qualify for up to 50% of project costs under HOMES."
   },
-  "net_metering": "Hawaii transitioned from traditional net metering to Customer Grid-Supply (CGS) and Customer Self-Supply (CSS) programs. Under CGS, customers receive a credit for exported solar energy at a rate lower than the retail rate. CSS requires all solar generation to be used on-site. Smart Export programs offer time-of-use export credits.",
+  "net_metering": "Hawaii closed traditional net metering to new customers. New rooftop solar customers of Hawaiian Electric use the Smart Renewable Energy programs, launched April 1, 2024. The Export rider pays time-varying credits. For 2024-2026 on Oahu, those are 13.5 cents per kWh in daytime, 32.9 cents in the evening peak, and 18.9 cents overnight.",
   "state_tax_credits": [
     {
       "name": "Hawaii Renewable Energy Technologies Income Tax Credit",
       "amount": "35% of installed cost for solar PV (capped at $5,000), 35% for solar thermal (capped at $2,250), and 20% for wind systems (capped at $1,500)",
       "eligible_items": "Solar photovoltaic systems, solar thermal systems, wind energy systems, and battery storage systems paired with renewable energy",
-      "details": "This is a non-refundable state income tax credit that can be carried forward. The credit is claimed in the tax year the system is placed in service. It stacks with the federal 30% ITC.",
-      "url": "https://energy.hawaii.gov/renewable-energy-tax-credits/"
+      "details": "This is a non-refundable state income tax credit that can be carried forward. The credit is claimed in the tax year the system is placed in service. For systems placed in service by December 31, 2025, it could be combined with the federal 30% ITC. That federal credit ended for later installations.",
+      "url": "https://energy.hawaii.gov/"
     }
   ],
   "state_rebate_programs": [
@@ -26,7 +26,7 @@
       "amount": "$200-$1,500 depending on measure",
       "eligible_items": "Energy-efficient appliances, LED lighting, HVAC systems, heat pump water heaters, building envelope improvements",
       "details": "Hawaii Energy is the state's ratepayer-funded conservation and efficiency program. Rebates are available for residential and commercial customers of HECO, MECO, and HELCO.",
-      "url": "https://www.hawaiienergy.com/residential"
+      "url": "https://www.hawaiienergy.com/"
     },
     {
       "name": "Heat Pump Water Heater Rebate",
@@ -51,7 +51,7 @@
           "name": "Battery Bonus Program",
           "amount": "Up to $850/kW for residential battery storage",
           "eligible_items": "Battery energy storage systems paired with solar PV",
-          "url": "https://www.hawaiianelectric.com/products-and-services/customer-renewable-programs/battery-bonus"
+          "url": "https://www.hawaiianelectric.com/products-and-services/customer-renewable-programs"
         },
         {
           "name": "Time-of-Use Rate Program",

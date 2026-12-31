@@ -22,9 +22,9 @@ document.addEventListener('DOMContentLoaded', () => {
       quickLinks.innerHTML =
         '<a href="/states/">States</a>' +
         '<a href="/categories/">Categories</a>' +
-        '<a href="/about.html">About</a>' +
-        '<a href="/faq.html">FAQ</a>' +
-        '<a href="/contact.html">Contact</a>';
+        '<a href="/about">About</a>' +
+        '<a href="/faq">FAQ</a>' +
+        '<a href="/contact">Contact</a>';
       header.insertAdjacentElement('afterend', quickLinks);
     }
 
@@ -142,41 +142,162 @@ document.addEventListener('DOMContentLoaded', () => {
   // HTML escape helper
   const escapeHtml = (str) => str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-  // Sanitize AI output: allow only safe affiliate links, escape everything else
-  const sanitizeAIContent = (text) => {
-    // Extract safe links before escaping, then re-insert after
-    const linkPattern = /<a\s+href="(https?:\/\/[^"]+)"\s*(?:class="[^"]*"\s*)?(?:style="[^"]*"\s*)?target="_blank"\s*rel="sponsored\s*noopener(?:\s*noreferrer)?"\s*>([^<]+)<\/a>/gi;
+
+  // Safe chat formatting: escape all text and rebuild only supported links and Markdown.
+  const sanitizeAIContent = (text, options = {}) => {
+    const source = String(text == null ? '' : text);
+    const decode = value => {
+      const map = { amp: '&', quot: '"', lt: '<', gt: '>', apos: "'", '#39': "'" };
+      return value.replace(/&(amp|quot|lt|gt|apos|#39);/g, (_, key) => map[key]);
+    };
+    const makeLink = (href, label, rel = 'noopener noreferrer') => {
+      let url;
+      try {
+        const value = decode(href).trim();
+        if (/^\/(?!\/)/.test(value)) url = new URL(value, 'https://rebateatlas.org');
+        else if (/^https:\/\//i.test(value)) url = new URL(value);
+        else return escapeHtml(label);
+      } catch (e) { return escapeHtml(label); }
+      if (url.protocol !== 'https:' || url.username || url.password) return escapeHtml(label);
+      if (/mosaic|sunpower|gumroad|weedmaps|leafly|dutchie/i.test(url.href)) return escapeHtml(label);
+      const tokens = rel.toLowerCase().trim().split(/\s+/).filter(Boolean);
+      const whitelist = new Set(['noopener', 'noreferrer', 'nofollow', 'sponsored']);
+      if (tokens.some(token => !whitelist.has(token))) return escapeHtml(label);
+      // Sponsored links are rendered only by the shared provider helper.
+      if (tokens.includes('sponsored')) return escapeHtml(label);
+      if (options.allowedLinks) {
+        const candidates = [url.href, url.pathname + url.search + url.hash];
+        if (!candidates.some(c => options.allowedLinks.has(c))) return escapeHtml(label);
+      }
+      const internal = url.hostname === 'rebateatlas.org' || url.hostname === 'www.rebateatlas.org';
+      const target = internal ? url.pathname + url.search + url.hash : url.href;
+      const attrs = internal ? '' : ' target="_blank" rel="' + [...new Set([...tokens, 'noopener'])].join(' ') + '"';
+      return '<a href="' + escapeHtml(target) + '"' + attrs + '>' + inline(label) + '</a>';
+    };
+    const inline = value => escapeHtml(value)
+      .replace(/\*\*([^*\n]+)\*\*/g, '<strong>$1</strong>')
+      .replace(/__([^_\n]+)__/g, '<strong>$1</strong>');
+
     const links = [];
-    let match;
-    while ((match = linkPattern.exec(text)) !== null) {
-      links.push({ full: match[0], url: match[1], label: match[2] });
-    }
-
-    // Escape the entire text
-    let safe = escapeHtml(text);
-
-    // Re-insert safe links with CSS class instead of inline style
-    for (const link of links) {
-      const escapedFull = escapeHtml(link.full);
-      const safeLink = '<a href="' + escapeHtml(link.url) + '" class="affiliate-link" target="_blank" rel="sponsored noopener noreferrer">' + escapeHtml(link.label) + '</a>';
-      safe = safe.replace(escapedFull, safeLink);
-    }
-
-    return safe;
+    const hold = html => '\uE000' + (links.push(html) - 1) + '\uE001';
+    let cleanText = source.replace(/[\uE000-\uE001]/g, '');
+    cleanText = cleanText.replace(/<a\b([^>]*)>([\s\S]*?)<\/a\s*>/gi, (full, attrs, label) => {
+      const values = {};
+      let valid = true;
+      const rest = attrs.replace(/\s+([a-zA-Z-]+)\s*=\s*(?:"([^"]*)"|'([^']*)')/g, (_, key, a, b) => {
+        key = key.toLowerCase();
+        if (Object.prototype.hasOwnProperty.call(values, key)) valid = false;
+        values[key] = a !== undefined ? a : b;
+        return '';
+      });
+      if (rest.trim() || Object.keys(values).some(k => !['href','rel','target'].includes(k))) valid = false;
+      const plain = label.replace(/<[^>]*>/g, '');
+      if (!valid || !values.href) return hold(escapeHtml(plain));
+      return hold(makeLink(values.href, plain, values.rel === undefined ? 'noopener noreferrer' : values.rel));
+    });
+    cleanText = cleanText.replace(/\[([^\]\n]+)\]\(([^\s)]+)\)/g, (_, label, href) => hold(makeLink(href, label)));
+    cleanText = cleanText.replace(/https:\/\/[^\s<>\uE000-\uE001"']+/g, raw => {
+      const trailing = (raw.match(/[.,;!?]+$/) || [''])[0];
+      const href = trailing ? raw.slice(0, -trailing.length) : raw;
+      return hold(makeLink(href, href)) + trailing;
+    });
+    return inline(cleanText).replace(/\uE000(\d+)\uE001/g, (_, i) => links[Number(i)]);
   };
 
-  const formatAIResponse = (text) => {
-    // Sanitize first, then format
-    let formatted = sanitizeAIContent(text);
-    // Convert double newlines into paragraph breaks for readability
-    formatted = formatted.replace(/\n{2,}/g, '</p><p>');
-    // Convert single newlines to line breaks
-    formatted = formatted.replace(/\n/g, '<br>');
-    // Wrap in paragraph if not already wrapped
-    if (!formatted.startsWith('<p>')) {
-      formatted = '<p>' + formatted + '</p>';
+  const loadProviderHelper = () => new Promise(resolve => {
+    if (window.RebateAtlasCTA) { resolve(window.RebateAtlasCTA); return; }
+    let script = document.querySelector('script[src="/assets/js/monetize-slots.js"]');
+    if (!script) {
+      script = document.createElement('script');
+      script.src = '/assets/js/monetize-slots.js';
+      document.head.appendChild(script);
     }
-    return formatted;
+    script.addEventListener('load', () => resolve(window.RebateAtlasCTA || null), { once: true });
+    script.addEventListener('error', () => resolve(null), { once: true });
+    setTimeout(() => resolve(window.RebateAtlasCTA || null), 3000);
+  });
+
+  const appendChatExtras = async (messageEl, data, question) => {
+    if (!messageEl) return;
+    if (Array.isArray(data.links)) {
+      const existing = new Set([...messageEl.querySelectorAll('a[href]')].map(a => new URL(a.getAttribute('href'), location.href).href));
+      const links = data.links.filter(link => {
+        try {
+          const u = new URL(link.url);
+          return u.origin === 'https://rebateatlas.org' && typeof link.title === 'string' &&
+            !existing.has(new URL(u.pathname, location.href).href);
+        } catch (e) { return false; }
+      }).slice(0, 3);
+      if (links.length) {
+        const related = document.createElement('p');
+        related.className = 'chat-related';
+        related.appendChild(document.createTextNode('Related pages: '));
+        links.forEach((link, i) => {
+          if (i) related.appendChild(document.createTextNode(' · '));
+          const a = document.createElement('a');
+          a.href = new URL(link.url).pathname;
+          a.textContent = link.title;
+          related.appendChild(a);
+        });
+        messageEl.appendChild(related);
+      }
+    }
+    if (!Array.isArray(data.ctas) || !data.ctas.length || !data.ctaContext) return;
+    try {
+      const helper = await loadProviderHelper();
+      if (!helper) return;
+      const config = await helper.load(true);
+      if (!config || !messageEl.isConnected) return;
+      const current = helper.select(config, { ...data.ctaContext, limit: 2 });
+      const ids = data.ctas.filter(c => current.some(x => x.id === c.id && x.url === c.url)).map(c => c.id);
+      if (!ids.length) return;
+      const filtered = { partners: config.partners.filter(p => ids.includes(p.id)) };
+      const wrap = document.createElement('div');
+      wrap.className = 'chat-provider-options';
+      helper.render(wrap, filtered, { ...data.ctaContext, heading: 'Options for your next step' });
+      messageEl.appendChild(wrap);
+      log.scrollTop = log.scrollHeight;
+    } catch (e) {
+      // Keep the factual answer if external options cannot be loaded.
+    }
+  };
+
+
+  const formatAIResponse = (text, options = {}) => {
+    const lines = String(text == null ? '' : text).replace(/\r\n?/g, '\n').split('\n');
+    const blocks = [];
+    let paragraph = [];
+    let list = null;
+    const flush = () => {
+      if (paragraph.length) {
+        blocks.push('<p>' + paragraph.map(line => sanitizeAIContent(line, options)).join('<br>') + '</p>');
+        paragraph = [];
+      }
+      if (list) {
+        blocks.push('<' + list.type + '>' + list.items.map(item => '<li>' + sanitizeAIContent(item, options) + '</li>').join('') + '</' + list.type + '>');
+        list = null;
+      }
+    };
+    for (const line of lines) {
+      if (!line.trim()) { flush(); continue; }
+      const bullet = line.match(/^\s*(?:[-*+•])\s+(.+)$/);
+      const numbered = line.match(/^\s*\d+[.)]\s+(.+)$/);
+      const heading = line.match(/^\s*#{1,6}\s+(.+)$/);
+      if (bullet || numbered) {
+        const type = numbered ? 'ol' : 'ul';
+        if (paragraph.length || (list && list.type !== type)) flush();
+        if (!list) list = { type, items: [] };
+        list.items.push((numbered || bullet)[1]);
+      } else if (heading) {
+        flush();
+        blocks.push('<p><strong>' + sanitizeAIContent(heading[1], options) + '</strong></p>');
+      } else {
+        if (list) flush();
+        paragraph.push(line);
+      }
+    }
+    flush();
+    return blocks.join('');
   };
 
   const appendMessage = (text, who = 'ai', rawAI = false) => {
@@ -206,6 +327,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     log.appendChild(div);
     log.scrollTop = log.scrollHeight;
+    return div;
   };
 
   const renderTypingIndicator = () => {
@@ -322,7 +444,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
         if (res.ok && data.reply) {
           // Use rawAI=true to sanitize server response before rendering
-          appendMessage(data.reply, 'ai', true);
+          const messageEl = appendMessage(data.reply, 'ai', true);
+          await appendChatExtras(messageEl, data, content);
           conversationHistory.push({ role: 'assistant', content: data.reply });
         } else if (res.status === 400 && data.error) {
           appendMessage(

@@ -23,7 +23,7 @@ function generateLocalBusinessSchema(zip, city, state) {
     '@type': 'LocalBusiness',
     'name': `${SITE_NAME} — ${city}, ${state}`,
     'description': `Energy rebate and incentive guidance for households in ${city}, ${state} ${zip}.`,
-    'url': `${SITE_URL}/chat.html?zip=${zip}`,
+    'url': `${SITE_URL}/chat?zip=${zip}`,
     'address': {
       '@type': 'PostalAddress',
       'addressLocality': city,
@@ -129,7 +129,7 @@ function generateWebSiteSchema() {
     'description': 'Free AI-powered platform helping US households discover energy-efficiency rebates, tax credits, and incentives.',
     'potentialAction': {
       '@type': 'SearchAction',
-      'target': `${SITE_URL}/chat.html?zip={search_term_string}`,
+      'target': `${SITE_URL}/chat?zip={search_term_string}`,
       'query-input': 'required name=search_term_string'
     }
   };

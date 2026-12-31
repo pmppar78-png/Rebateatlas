@@ -1,0 +1,394 @@
+{
+  "note": "External providers. None is an approved affiliate yet. Only when approved is true and tracking_url is set does the button use tracking_url and display Affiliate link. Do not add excluded companies.",
+  "partners": [
+    {
+      "id": "modernize",
+      "name": "Modernize",
+      "official_url": "https://modernize.com/",
+      "tracking_url": "",
+      "approved": false,
+      "technologies": [
+        "heat-pump",
+        "hvac",
+        "insulation",
+        "electrical",
+        "windows"
+      ],
+      "states": "all",
+      "needs": [
+        "quotes"
+      ],
+      "cta": "Get quotes from Modernize"
+    },
+    {
+      "id": "angi",
+      "name": "Angi",
+      "official_url": "https://www.angi.com/",
+      "tracking_url": "",
+      "approved": false,
+      "technologies": [
+        "general",
+        "hvac",
+        "heat-pump",
+        "insulation",
+        "electrical",
+        "water-heater",
+        "windows",
+        "ev-charger"
+      ],
+      "states": "all",
+      "needs": [
+        "quotes"
+      ],
+      "cta": "Get quotes from Angi"
+    },
+    {
+      "id": "thumbtack",
+      "name": "Thumbtack",
+      "official_url": "https://www.thumbtack.com/",
+      "tracking_url": "",
+      "approved": false,
+      "technologies": [
+        "hvac",
+        "electrical",
+        "ev-charger",
+        "thermostat",
+        "general"
+      ],
+      "states": "all",
+      "needs": [
+        "quotes"
+      ],
+      "cta": "Get quotes from Thumbtack"
+    },
+    {
+      "id": "networx",
+      "name": "Networx/CraftJack",
+      "official_url": "https://www.networx.com/",
+      "tracking_url": "",
+      "approved": false,
+      "technologies": [
+        "windows",
+        "roofing",
+        "insulation",
+        "general"
+      ],
+      "states": "all",
+      "needs": [
+        "quotes"
+      ],
+      "cta": "Get quotes from Networx"
+    },
+    {
+      "id": "energysage",
+      "name": "EnergySage",
+      "official_url": "https://www.energysage.com/",
+      "tracking_url": "",
+      "approved": false,
+      "technologies": [
+        "solar",
+        "battery"
+      ],
+      "states": "all",
+      "needs": [
+        "quotes",
+        "compare"
+      ],
+      "cta": "Get quotes from EnergySage"
+    },
+    {
+      "id": "sunrun",
+      "name": "Sunrun",
+      "official_url": "https://www.sunrun.com/",
+      "tracking_url": "",
+      "approved": false,
+      "technologies": [
+        "solar",
+        "battery"
+      ],
+      "states": "all",
+      "needs": [
+        "lease",
+        "quotes"
+      ],
+      "cta": "Explore Sunrun solar options"
+    },
+    {
+      "id": "palmetto",
+      "name": "Palmetto",
+      "official_url": "https://palmetto.com/",
+      "tracking_url": "",
+      "approved": false,
+      "technologies": [
+        "solar",
+        "battery"
+      ],
+      "states": "all",
+      "needs": [
+        "lease",
+        "quotes"
+      ],
+      "cta": "Explore Palmetto solar options"
+    },
+    {
+      "id": "solarreviews",
+      "name": "SolarReviews",
+      "official_url": "https://www.solarreviews.com/",
+      "tracking_url": "",
+      "approved": false,
+      "technologies": [
+        "solar",
+        "battery"
+      ],
+      "states": "all",
+      "needs": [
+        "compare",
+        "quotes"
+      ],
+      "cta": "Get quotes from SolarReviews"
+    },
+    {
+      "id": "ecobee",
+      "name": "Ecobee",
+      "official_url": "https://www.ecobee.com/en-us/",
+      "tracking_url": "",
+      "approved": false,
+      "technologies": [
+        "thermostat"
+      ],
+      "states": "all",
+      "needs": [
+        "buy",
+        "compare"
+      ],
+      "cta": "Shop Ecobee smart thermostats"
+    },
+    {
+      "id": "senville",
+      "name": "Senville",
+      "official_url": "https://senville.com/",
+      "tracking_url": "",
+      "approved": false,
+      "technologies": [
+        "heat-pump",
+        "hvac"
+      ],
+      "states": "all",
+      "needs": [
+        "buy",
+        "diy"
+      ],
+      "cta": "Shop Senville mini-splits"
+    },
+    {
+      "id": "emporia",
+      "name": "Emporia",
+      "official_url": "https://www.emporiaenergy.com/",
+      "tracking_url": "",
+      "approved": false,
+      "technologies": [
+        "energy-monitor",
+        "ev-charger"
+      ],
+      "states": "all",
+      "needs": [
+        "buy",
+        "monitor"
+      ],
+      "cta": "Shop Emporia energy products"
+    },
+    {
+      "id": "sense",
+      "name": "Sense",
+      "official_url": "https://sense.com/",
+      "tracking_url": "",
+      "approved": false,
+      "technologies": [
+        "energy-monitor"
+      ],
+      "states": "all",
+      "needs": [
+        "buy",
+        "monitor"
+      ],
+      "cta": "Explore Sense energy monitoring"
+    },
+    {
+      "id": "span",
+      "name": "SPAN",
+      "official_url": "https://www.span.io/",
+      "tracking_url": "",
+      "approved": false,
+      "technologies": [
+        "electrical"
+      ],
+      "states": "all",
+      "needs": [
+        "buy",
+        "quotes"
+      ],
+      "cta": "Explore SPAN smart electrical panels"
+    },
+    {
+      "id": "chargepoint",
+      "name": "ChargePoint",
+      "official_url": "https://www.chargepoint.com/",
+      "tracking_url": "",
+      "approved": false,
+      "technologies": [
+        "ev-charger"
+      ],
+      "states": "all",
+      "needs": [
+        "buy",
+        "compare"
+      ],
+      "cta": "Shop ChargePoint EV chargers"
+    },
+    {
+      "id": "wallbox",
+      "name": "Wallbox",
+      "official_url": "https://wallbox.com/en_us/",
+      "tracking_url": "",
+      "approved": false,
+      "technologies": [
+        "ev-charger"
+      ],
+      "states": "all",
+      "needs": [
+        "buy",
+        "compare"
+      ],
+      "cta": "Shop Wallbox EV chargers"
+    },
+    {
+      "id": "homedepot",
+      "name": "Home Depot",
+      "official_url": "https://www.homedepot.com/",
+      "tracking_url": "",
+      "approved": false,
+      "technologies": [
+        "insulation",
+        "water-heater",
+        "appliances",
+        "windows",
+        "general"
+      ],
+      "states": "all",
+      "needs": [
+        "buy",
+        "diy"
+      ],
+      "cta": "Shop home upgrades at Home Depot"
+    },
+    {
+      "id": "lowes",
+      "name": "Lowe's",
+      "official_url": "https://www.lowes.com/",
+      "tracking_url": "",
+      "approved": false,
+      "technologies": [
+        "insulation",
+        "water-heater",
+        "appliances",
+        "windows",
+        "general"
+      ],
+      "states": "all",
+      "needs": [
+        "buy",
+        "diy"
+      ],
+      "cta": "Shop home upgrades at Lowe's"
+    },
+    {
+      "id": "lendingtree",
+      "name": "LendingTree",
+      "official_url": "https://www.lendingtree.com/",
+      "tracking_url": "",
+      "approved": false,
+      "technologies": [
+        "general",
+        "heat-pump",
+        "hvac",
+        "insulation",
+        "electrical",
+        "windows",
+        "water-heater",
+        "solar",
+        "battery",
+        "ev-charger"
+      ],
+      "states": "all",
+      "needs": [
+        "financing"
+      ],
+      "cta": "Compare loans on LendingTree"
+    },
+    {
+      "id": "goodleap",
+      "name": "GoodLeap",
+      "official_url": "https://www.goodleap.com/",
+      "tracking_url": "",
+      "approved": false,
+      "technologies": [
+        "solar",
+        "battery",
+        "general",
+        "heat-pump",
+        "hvac"
+      ],
+      "states": "all",
+      "needs": [
+        "financing"
+      ],
+      "cta": "Explore GoodLeap financing"
+    },
+    {
+      "id": "turbotax",
+      "name": "TurboTax",
+      "official_url": "https://turbotax.intuit.com/",
+      "tracking_url": "",
+      "approved": false,
+      "technologies": [
+        "general",
+        "solar",
+        "battery",
+        "heat-pump",
+        "ev-charger",
+        "insulation",
+        "water-heater",
+        "windows",
+        "thermostat"
+      ],
+      "states": "all",
+      "needs": [
+        "taxes"
+      ],
+      "cta": "File past energy tax credits with TurboTax"
+    },
+    {
+      "id": "hrblock",
+      "name": "H&R Block",
+      "official_url": "https://www.hrblock.com/",
+      "tracking_url": "",
+      "approved": false,
+      "technologies": [
+        "general",
+        "solar",
+        "battery",
+        "heat-pump",
+        "ev-charger",
+        "insulation",
+        "water-heater",
+        "windows",
+        "thermostat"
+      ],
+      "states": "all",
+      "needs": [
+        "taxes"
+      ],
+      "cta": "Get tax filing help from H&R Block"
+    }
+  ]
+}

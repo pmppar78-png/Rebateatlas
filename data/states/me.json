@@ -1,21 +1,21 @@
 {
   "state_code": "ME",
   "state_name": "Maine",
-  "homes_hear_status": "launched",
-  "homes_hear_details": "Maine has launched both HOMES and HEAR programs through Efficiency Maine Trust. The state received approximately $52 million in IRA funding. Efficiency Maine is administering rebates for whole-home energy retrofits and high-efficiency electric appliances including heat pumps.",
+  "homes_hear_status": "HOMES: Not listed as launched; HEAR: Open Now (limited eligibility) (low-income manufactured homes and affordable multifamily new construction)",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Open Now (limited eligibility) (low-income manufactured homes and affordable multifamily new construction). 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
   "state_energy_office": "Governor's Energy Office",
   "state_energy_office_url": "https://www.maine.gov/energy/",
   "income_thresholds": {
-    "low_income_80_ami": "For a family of four in Portland, 80% AMI is approximately $65,650. Low-income households qualify for up to 100% of project costs under HOMES, with enhanced rebates through Efficiency Maine.",
-    "moderate_income_150_ami": "For a family of four in Portland, 150% AMI is approximately $123,100. Moderate-income households qualify for rebates covering up to 50% of project costs under HOMES."
+    "low_income_80_ami": "For a family of four in Portland, 80% AMI is approximately $106,800. Low-income households qualify for up to 100% of project costs under HOMES, with enhanced rebates through Efficiency Maine.",
+    "moderate_income_150_ami": "For a family of four in Portland, 150% AMI is approximately $208,650. Moderate-income households qualify for rebates covering up to 50% of project costs under HOMES."
   },
-  "net_metering": "Maine enacted LD 1711 in 2019 creating a net energy billing (NEB) program that replaced traditional net metering. Customers receive bill credits at a rate based on the standard offer rate for excess generation. Systems up to 660 kW qualify. Community solar projects and third-party ownership are permitted. Credits can be used to offset delivery charges.",
+  "net_metering": "Maine compensates residential solar through net energy billing. Under the kilowatt-hour credit program, the utility credits the electricity a renewable system produces, and those credits offset the electric bill. Unused credits expire after 12 months. The tariff-rate dollar-credit program is for non-residential customers.",
   "state_tax_credits": [
     {
       "name": "Maine does not offer a state-level solar or energy efficiency tax credit",
       "amount": "N/A",
       "eligible_items": "N/A",
-      "details": "Maine does not have state income tax credits for renewable energy or energy efficiency. However, the state has strong rebate programs through Efficiency Maine Trust. Residents can claim the federal 30% Investment Tax Credit for solar PV. Maine exempts solar energy equipment from state sales tax.",
+      "details": "Maine does not have state income tax credits for renewable energy or energy efficiency. However, the state has strong rebate programs through Efficiency Maine Trust. Residents could claim the federal 30% Investment Tax Credit for solar PV placed in service by December 31, 2025. That federal credit ended for later installations. Maine exempts solar energy equipment from state sales tax.",
       "url": "https://www.maine.gov/energy/"
     }
   ],
@@ -72,7 +72,7 @@
           "name": "Net Energy Billing",
           "amount": "Bill credits at standard offer rate for excess solar generation",
           "eligible_items": "Solar PV systems, community solar subscriptions",
-          "url": "https://www.versantpower.com/residential/programs-services/net-energy-billing/"
+          "url": "https://www.versantpower.com/"
         }
       ]
     },
