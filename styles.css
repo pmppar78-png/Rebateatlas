@@ -1554,3 +1554,27 @@ section.answer-box { max-width: 1100px; margin-left: auto; margin-right: auto; }
 .tracker-note { color: #b8c0d9; font-size: 0.88rem; }
 .tracker-downloads { margin: 8px 0; }
 .official-resources .partner-grid { margin-bottom: 8px; }
+
+/* Footer links: override the legacy Netlify-injected rule that turns every nav link containing "ai" into a white-on-green button. */
+html body footer.site-footer nav.footer-nav a,
+html body footer.site-footer nav.footer-nav a:link,
+html body footer.site-footer nav.footer-nav a:visited,
+html body footer.site-footer nav.footer-nav a:hover,
+html body footer.site-footer nav.footer-nav a:focus {
+  color: #d5dcf0 !important;
+  background: transparent !important;
+  padding: 4px 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  display: inline !important;
+  font-size: inherit !important;
+  font-weight: inherit !important;
+  line-height: inherit !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+}
+html body footer.site-footer nav.footer-nav a:hover,
+html body footer.site-footer nav.footer-nav a:focus {
+  text-decoration: underline !important;
+}
