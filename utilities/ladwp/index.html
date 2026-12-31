@@ -92,6 +92,27 @@
   
   
   <script data-grow-initializer="">!(function(){window.growMe||((window.growMe=function(e){window.growMe._.push(e);}),(window.growMe._=[]));var e=document.createElement("script");(e.type="text/javascript"),(e.src="https://faves.grow.me/main.js"),(e.defer=!0),e.setAttribute("data-grow-faves-site-id","U2l0ZTpmZTljYTU0Zi1hMmEzLTQyYzMtYTEwYS02ZTkzZjgxNjk1NmE=");var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t);})();</script>
+  <style id="utility-compact-mobile">
+    @media (max-width: 640px) {
+      main .breadcrumb { margin-bottom: 4px; }
+      main .explainer:has(> h1) { margin-top: 4px; padding: 8px 8px; }
+      main .explainer:has(> h1) > h1 { font-size: 1.35rem; line-height: 1.2; margin: 0 0 6px; }
+      main .explainer:has(> h1) > .answer-box { margin: 6px 0 8px; padding: 7px 9px; font-size: 14px; line-height: 1.3; }
+      main .explainer:has(> h1) > .answer-box + h2 { font-size: 1.05rem; line-height: 1.2; margin: 6px 0 4px; }
+      main table.utility-main-table, main table.utility-main-table tbody { display: block !important; width: 100% !important; max-width: 100% !important; font-size: 13px !important; line-height: 1.25 !important; margin: 0 !important; }
+      main table.utility-main-table thead { display: block; }
+      main table.utility-main-table thead tr { display: block; padding: 2px 0; border-bottom: 2px solid rgba(255,255,255,.2); }
+      main table.utility-main-table thead th { display: inline !important; padding: 0 !important; border: 0 !important; font-size: 11px !important; line-height: 1.2 !important; }
+      main table.utility-main-table thead th + th::before { content: " · "; }
+      main table.utility-main-table tbody tr { display: block; padding: 4px 0; border-bottom: 1px solid rgba(255,255,255,.12); }
+      main table.utility-main-table tbody td { display: inline !important; padding: 0 !important; border: 0 !important; font-size: 13px !important; line-height: 1.25 !important; overflow-wrap: break-word; text-align: left; }
+      main table.utility-main-table tbody td + td::before { content: " · " attr(data-label) ": "; font-weight: 600; color: #b8c0d9; }
+      main table.utility-main-table a { padding: 0 !important; min-height: 0 !important; display: inline !important; }
+      .utility-main-table-wrap { margin: 0 !important; }
+      #utility-provider-options { margin-top: 8px !important; padding-top: 8px !important; padding-bottom: 8px !important; }
+      #utility-provider-options .ra-provider-heading { margin: 0 0 6px !important; }
+    }
+  </style>
 </head>
 <body class="page">
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -158,79 +179,77 @@
 
     <section class="explainer">
       <h1>LADWP Consumer Rebate Program and Home Incentives</h1>
-      <div class="status-strip" aria-label="Utility summary">
-        <p class="status-item"><span class="status-label">Utility:</span> <span class="status-badge status-utility">Los Angeles Department of Water &amp; Power</span></p>
-        <p class="status-item"><span class="status-label">Residential customers:</span> <span>1,415,602 residential electric customers (EIA Form 861, 2025)</span></p>
-        <p class="status-item status-verified"><span class="status-label">Checked December 31, 2026</span></p>
-      </div>
-
       <div class="answer-box" data-geo="answer">
         <p><strong>Short answer:</strong> LADWP's Consumer Rebate Program pays up to $2,500 per ton for heat pump HVAC systems and up to $2,500 per ENERGY STAR heat pump water heater, for equipment purchased and installed on or after November 1, 2025. The amount depends on efficiency and, for water heaters, tank size. A separate attic insulation rebate pays $0.50 or $0.30 per square foot plus an extra $0.25 per square foot.</p>
       </div>
-
-      <h2>Heat pump tiers by efficiency</h2>
-      <p>Central ducted, split and packaged heat pumps earn $1,000 to $1,250 per ton, starting above 15.2 SEER2 and 7.7 HSPF2 and rising with efficiency. Ductless mini-split and multi-split systems earn more, from $1,500 per ton up to $2,500 per ton for systems above 20.5 SEER2 and 9.1 HSPF2.</p>
-      <p>Heat pump water heaters range from $1,500 to $2,500 per unit. A 30 to 55 gallon unit earns $1,500 at 3.3 UEF, while a unit of 76 gallons or more earns $2,500 at 3.75 UEF. New construction, additions and accessory dwelling units are not eligible.</p>
-
       <h2>LADWP residential rebates</h2>
-      <div style="overflow-x:auto;">
-        <table style="width:100%;border-collapse:collapse;font-size:0.95rem;">
-          <thead>
-            <tr>
-              <th style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">Program</th>
-              <th style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">Amount</th>
-              <th style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">Who qualifies</th>
-              <th style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">How to apply</th>
-              <th style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">Official source</th>
+      <div class="utility-main-table-wrap" style="overflow-x:auto;">
+        <table role="table" class="utility-main-table" style="width:100%;border-collapse:collapse;font-size:0.95rem;">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th role="columnheader" style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">Program</th>
+              <th role="columnheader" style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">Amount</th>
+              <th role="columnheader" style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">Who qualifies</th>
+              <th role="columnheader" style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">How to apply</th>
+              <th role="columnheader" style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">Official source</th>
             </tr>
           </thead>
-          <tbody>
-          <tr>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Heat pump HVAC</strong></td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Up to $2,500 per ton</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Systems rated at least 7.7 HSPF2 and 15.2 SEER2, including mini-splits. Packaged terminal heat pumps are excluded.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Mail the Consumer Rebate Program application with a paid itemized invoice, AHRI certificate and final approved permit.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program" class="inline-link" target="_blank" rel="noopener">LADWP Consumer Rebate Program</a></td>
+          <tbody role="rowgroup">
+          <tr role="row">
+            <td role="cell" data-label="Program" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Heat pump HVAC</strong></td>
+            <td role="cell" data-label="Amount" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Up to $2,500 per ton</td>
+            <td role="cell" data-label="Who qualifies" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Systems rated at least 7.7 HSPF2 and 15.2 SEER2, including mini-splits. Packaged terminal heat pumps are excluded.</td>
+            <td role="cell" data-label="How to apply" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Mail the Consumer Rebate Program application with a paid itemized invoice, AHRI certificate and final approved permit.</td>
+            <td role="cell" data-label="Official source" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program" class="inline-link" target="_blank" rel="noopener">LADWP Consumer Rebate Program</a></td>
           </tr>
-          <tr>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Heat pump water heater</strong></td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Up to $2,500 per unit</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">ENERGY STAR models with UEF of 3.3 or higher and at least 30 gallons.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Mail the application with the invoice, specification sheet and final approved permit.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program" class="inline-link" target="_blank" rel="noopener">LADWP heat pump water heater rebate</a></td>
+          <tr role="row">
+            <td role="cell" data-label="Program" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Heat pump water heater</strong></td>
+            <td role="cell" data-label="Amount" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Up to $2,500 per unit</td>
+            <td role="cell" data-label="Who qualifies" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">ENERGY STAR models with UEF of 3.3 or higher and at least 30 gallons.</td>
+            <td role="cell" data-label="How to apply" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Mail the application with the invoice, specification sheet and final approved permit.</td>
+            <td role="cell" data-label="Official source" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program" class="inline-link" target="_blank" rel="noopener">LADWP heat pump water heater rebate</a></td>
           </tr>
-          <tr>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Attic insulation</strong></td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">$0.50 per sq ft above R-19, or $0.30 per sq ft at R-19 or below, plus an extra $0.25 per sq ft</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Batt and roll insulation only, in homes with air conditioning; one rebate per residence every 15 years. Rebate cannot exceed 80% of project cost.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Mail the application within 12 months of purchase or installation, with before and after photos and the final approved permit.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.ladwp.com/residential-services/programs-and-rebates-residential/attic-insulation-rebate-program" class="inline-link" target="_blank" rel="noopener">LADWP attic insulation rebate</a></td>
+          <tr role="row">
+            <td role="cell" data-label="Program" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Attic insulation</strong></td>
+            <td role="cell" data-label="Amount" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">$0.50 per sq ft above R-19, or $0.30 per sq ft at R-19 or below, plus an extra $0.25 per sq ft</td>
+            <td role="cell" data-label="Who qualifies" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Batt and roll insulation only, in homes with air conditioning; one rebate per residence every 15 years. Rebate cannot exceed 80% of project cost.</td>
+            <td role="cell" data-label="How to apply" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Mail the application within 12 months of purchase or installation, with before and after photos and the final approved permit.</td>
+            <td role="cell" data-label="Official source" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.ladwp.com/residential-services/programs-and-rebates-residential/attic-insulation-rebate-program" class="inline-link" target="_blank" rel="noopener">LADWP attic insulation rebate</a></td>
           </tr>
-          <tr>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Central air conditioner</strong></td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">$100 per ton at 15.2 SEER2; $120 per ton at 16.0 SEER2</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Qualifying central or split systems.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Include the AHRI certificate and permit.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program" class="inline-link" target="_blank" rel="noopener">LADWP AC rebate</a></td>
+          <tr role="row">
+            <td role="cell" data-label="Program" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Central air conditioner</strong></td>
+            <td role="cell" data-label="Amount" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">$100 per ton at 15.2 SEER2; $120 per ton at 16.0 SEER2</td>
+            <td role="cell" data-label="Who qualifies" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Qualifying central or split systems.</td>
+            <td role="cell" data-label="How to apply" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Include the AHRI certificate and permit.</td>
+            <td role="cell" data-label="Official source" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program" class="inline-link" target="_blank" rel="noopener">LADWP AC rebate</a></td>
           </tr>
-          <tr>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>ENERGY STAR windows and cool roof</strong></td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">$2 per sq ft for windows; $0.20 to $0.60 per sq ft for cool roofs</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Windows must meet U-factor and SHGC limits; new construction is excluded.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Submit the permit and product ratings.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program" class="inline-link" target="_blank" rel="noopener">LADWP window and cool roof rebates</a></td>
+          <tr role="row">
+            <td role="cell" data-label="Program" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>ENERGY STAR windows and cool roof</strong></td>
+            <td role="cell" data-label="Amount" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">$2 per sq ft for windows; $0.20 to $0.60 per sq ft for cool roofs</td>
+            <td role="cell" data-label="Who qualifies" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Windows must meet U-factor and SHGC limits; new construction is excluded.</td>
+            <td role="cell" data-label="How to apply" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Submit the permit and product ratings.</td>
+            <td role="cell" data-label="Official source" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program" class="inline-link" target="_blank" rel="noopener">LADWP window and cool roof rebates</a></td>
           </tr>
-          <tr>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>EZ-SAVE income-qualified program</strong></td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Bill discounts; up to $4,000 on a used EV; instant rebates up to $275 on two air conditioners through the Cool LA Marketplace</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Income-qualified LADWP customers.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Apply for EZ-SAVE; enrollment opens the related offers.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.ladwp.com/residential-services/assistance-programs/ez-save-program" class="inline-link" target="_blank" rel="noopener">LADWP EZ-SAVE</a></td>
+          <tr role="row">
+            <td role="cell" data-label="Program" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>EZ-SAVE income-qualified program</strong></td>
+            <td role="cell" data-label="Amount" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Bill discounts; up to $4,000 on a used EV; instant rebates up to $275 on two air conditioners through the Cool LA Marketplace</td>
+            <td role="cell" data-label="Who qualifies" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Income-qualified LADWP customers.</td>
+            <td role="cell" data-label="How to apply" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Apply for EZ-SAVE; enrollment opens the related offers.</td>
+            <td role="cell" data-label="Official source" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.ladwp.com/residential-services/assistance-programs/ez-save-program" class="inline-link" target="_blank" rel="noopener">LADWP EZ-SAVE</a></td>
           </tr>
           </tbody>
         </table>
       </div>
       <section id="utility-provider-options" class="ra-page-providers ra-provider-options" data-ra-cta data-technologies="hvac,general" data-needs="quotes" data-ra-state="CA" data-prefer="angi,modernize" aria-label="Contractor options"><p class="ra-provider-heading">Options for your next step</p><div class="chat-partner-ctas"><div class="chat-partner-item"><a class="ra-affiliate-cta" href="https://www.angi.com/" target="_blank" rel="nofollow noopener" data-provider="angi">Get quotes from Angi</a></div><div class="chat-partner-item"><a class="ra-affiliate-cta" href="https://modernize.com/" target="_blank" rel="nofollow noopener" data-provider="modernize">Get quotes from Modernize</a></div></div></section>
+      <div class="status-strip" aria-label="Utility summary">
+        <p class="status-item"><span class="status-label">Utility:</span> <span class="status-badge status-utility">Los Angeles Department of Water &amp; Power</span></p>
+        <p class="status-item"><span class="status-label">Residential customers:</span> <span>1,415,602 residential electric customers (EIA Form 861, 2025)</span></p>
+        <p class="status-item status-verified"><span class="status-label">Checked December 31, 2026</span></p>
+      </div>
+      <h2>Heat pump tiers by efficiency</h2>
+      <p>Central ducted, split and packaged heat pumps earn $1,000 to $1,250 per ton, starting above 15.2 SEER2 and 7.7 HSPF2 and rising with efficiency. Ductless mini-split and multi-split systems earn more, from $1,500 per ton up to $2,500 per ton for systems above 20.5 SEER2 and 9.1 HSPF2.</p>
+      <p>Heat pump water heaters range from $1,500 to $2,500 per unit. A 30 to 55 gallon unit earns $1,500 at 3.3 UEF, while a unit of 76 gallons or more earns $2,500 at 3.75 UEF. New construction, additions and accessory dwelling units are not eligible.</p>
+
 
       <h2>Ignore outdated tax credit notes</h2>
       <p>LADWP's heat pump section still says homeowners may also receive up to $2,000 in federal tax credit. That federal credit, Section 25C, ended for property placed in service after December 31, 2025, so it does not apply to 2026 installations. LADWP also mentions the South Coast AQMD GO ZERO program, which is a separate air district incentive.</p>
