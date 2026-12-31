@@ -21,15 +21,6 @@
         "network": "direct"
       },
       {
-        "name": "SunPower",
-        "url": "https://us.sunpower.com",
-        "description": "Premium national brand",
-        "cta": "Explore SunPower",
-        "notes": "Premium national solar brand",
-        "tracked": false,
-        "network": ""
-      },
-      {
         "name": "Momentum Solar",
         "url": "https://momentumsolar.com",
         "description": "Regional installer",
