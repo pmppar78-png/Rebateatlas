@@ -1359,7 +1359,7 @@
      "administrator": "Various PACE administrators (Ygrene, Renew Financial)",
      "amount": "Financing for 100% of project cost; no upfront payment required",
      "eligible_items": "Solar panels, battery storage, energy-efficient HVAC, windows, insulation, cool roofs, water efficiency measures",
-     "url": "https://www.energy.ca.gov/"
+     "url": "https://renewfinancial.com/californiafirst-pace-financing-california"
     },
     {
      "name": "Weatherization Assistance Program",
@@ -2659,10 +2659,10 @@
     },
     {
      "name": "Louisiana Home Energy Loan Program (HELP)",
-     "administrator": "Louisiana Department of Natural Resources",
-     "amount": "Low-interest loans up to $20,000 for energy efficiency improvements",
+     "administrator": "Louisiana Department of Conservation and Energy",
+     "amount": "Program ended in December 2023; formerly low-interest loans up to $20,000 for energy efficiency improvements",
      "eligible_items": "Insulation, HVAC upgrades, windows, doors, solar systems, and other energy efficiency improvements",
-     "url": "https://www.dnr.louisiana.gov/index.cfm/page/890"
+     "url": "https://www.denr.louisiana.gov/page/help-home-energy-loan-program"
     }
    ],
    "utilities": [
@@ -3884,13 +3884,13 @@
        "name": "PNM Residential Rebates",
        "amount": "Up to $800 for heat pumps, $400 for insulation, $100 for smart thermostats",
        "eligible_items": "High-efficiency heat pumps, central air conditioners, insulation, duct sealing, smart thermostats, ENERGY STAR appliances",
-       "url": "https://www.pnm.com/save-energy"
+       "url": "https://www.pnm.com/rebates-and-discounts"
       },
       {
        "name": "PNM Home Energy Checkup",
        "amount": "Free online home energy assessment",
        "eligible_items": "Home energy evaluation identifying savings opportunities and available rebates",
-       "url": "https://www.pnm.com/save-energy"
+       "url": "https://www.pnm.com/checkup"
       }
      ]
     },
@@ -4043,7 +4043,7 @@
      "administrator": "NYSERDA",
      "amount": "Up to $1,000-$15,000+ per home depending on system type and income",
      "eligible_items": "Air-source heat pumps, ground-source heat pumps, heat pump water heaters",
-     "url": "https://www.nyserda.ny.gov/All-Programs/Clean-Heat"
+     "url": "https://cleanheat.ny.gov/"
     }
    ],
    "utilities": [
