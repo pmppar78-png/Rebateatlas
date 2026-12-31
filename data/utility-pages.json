@@ -162,7 +162,12 @@
     },
     {
       "slug": "evergy",
-      "name": "Evergy Missouri West"
+      "name": "Evergy Missouri West",
+      "aliases": [
+        "Evergy Metro",
+        "Evergy Kansas South, Inc",
+        "Evergy Kansas Central, Inc"
+      ]
     },
     {
       "slug": "eversource-ct",
@@ -213,7 +218,10 @@
     },
     {
       "slug": "lge-ku",
-      "name": "Louisville Gas & Electric Co"
+      "name": "Louisville Gas & Electric Co",
+      "aliases": [
+        "Kentucky Utilities Co"
+      ]
     },
     {
       "slug": "lincoln-electric-system",
@@ -332,6 +340,16 @@
         "MN",
         "ND",
         "SD"
+      ],
+      "aliases": [
+        "Northern States Power Co"
+      ]
+    },
+    {
+      "slug": "ugi-utilities",
+      "name": "UGI Utilities, Inc",
+      "states": [
+        "PA"
       ]
     }
   ]
