@@ -388,6 +388,199 @@
         "MD",
         "VA"
       ]
+    },
+    {
+      "slug": "chugach-electric",
+      "name": "Chugach Electric Assn Inc",
+      "states": [
+        "AK"
+      ]
+    },
+    {
+      "slug": "aps",
+      "name": "Arizona Public Service Co",
+      "states": [
+        "AZ"
+      ]
+    },
+    {
+      "slug": "srp",
+      "name": "Salt River Project",
+      "states": [
+        "AZ"
+      ]
+    },
+    {
+      "slug": "tep",
+      "name": "Tucson Electric Power Co",
+      "states": [
+        "AZ"
+      ]
+    },
+    {
+      "slug": "pge",
+      "name": "Pacific Gas & Electric Co.",
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "slug": "sce",
+      "name": "Southern California Edison Co",
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "slug": "sdge",
+      "name": "San Diego Gas & Electric Co",
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "slug": "ladwp",
+      "name": "Los Angeles Department of Water & Power",
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "slug": "smud",
+      "name": "Sacramento Municipal Util Dist",
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "slug": "xcel-energy-colorado",
+      "name": "Public Service Co of Colorado",
+      "states": [
+        "CO"
+      ]
+    },
+    {
+      "slug": "colorado-springs-utilities",
+      "name": "City of Colorado Springs - (CO)",
+      "states": [
+        "CO"
+      ]
+    },
+    {
+      "slug": "hawaiian-electric",
+      "name": "Hawaiian Electric Co Inc",
+      "states": [
+        "HI"
+      ],
+      "aliases": [
+        "Hawaii Electric Light Co Inc",
+        "Maui Electric Co Ltd"
+      ]
+    },
+    {
+      "slug": "idaho-power",
+      "name": "Idaho Power Co",
+      "states": [
+        "ID"
+      ]
+    },
+    {
+      "slug": "northwestern-energy-montana",
+      "name": "NorthWestern Energy LLC - (MT)",
+      "states": [
+        "MT"
+      ]
+    },
+    {
+      "slug": "pnm",
+      "name": "Public Service Co of NM",
+      "states": [
+        "NM"
+      ]
+    },
+    {
+      "slug": "nv-energy",
+      "name": "Nevada Power Co",
+      "states": [
+        "NV"
+      ],
+      "aliases": [
+        "Sierra Pacific Power Co"
+      ]
+    },
+    {
+      "slug": "portland-general-electric",
+      "name": "Portland General Electric Co",
+      "states": [
+        "OR"
+      ]
+    },
+    {
+      "slug": "pacific-power-oregon",
+      "name": "PacifiCorp",
+      "states": [
+        "OR"
+      ]
+    },
+    {
+      "slug": "rocky-mountain-power-utah",
+      "name": "PacifiCorp",
+      "states": [
+        "UT"
+      ]
+    },
+    {
+      "slug": "rocky-mountain-power-wyoming",
+      "name": "PacifiCorp",
+      "states": [
+        "WY"
+      ]
+    },
+    {
+      "slug": "puget-sound-energy",
+      "name": "Puget Sound Energy Inc",
+      "states": [
+        "WA"
+      ]
+    },
+    {
+      "slug": "seattle-city-light",
+      "name": "City of Seattle - (WA)",
+      "states": [
+        "WA"
+      ]
+    },
+    {
+      "slug": "southwest-gas-arizona",
+      "name": "Southwest Gas Corporation",
+      "states": [
+        "AZ"
+      ]
+    },
+    {
+      "slug": "socalgas",
+      "name": "Southern California Gas Co",
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "slug": "nw-natural",
+      "name": "Northwest Natural Gas Co",
+      "states": [
+        "OR",
+        "WA"
+      ]
+    },
+    {
+      "slug": "enbridge-gas-utah",
+      "name": "Questar Gas Co",
+      "states": [
+        "UT"
+      ],
+      "aliases": [
+        "Enbridge Gas Utah"
+      ]
     }
   ]
 }
