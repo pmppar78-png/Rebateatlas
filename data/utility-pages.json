@@ -49,6 +49,119 @@
       "states": [
         "VA"
       ]
+    },
+    {
+      "slug": "duke-energy-carolinas",
+      "name": "Duke Energy Carolinas, LLC"
+    },
+    {
+      "slug": "duke-energy-florida",
+      "name": "Duke Energy Florida, LLC"
+    },
+    {
+      "slug": "duke-energy-progress",
+      "name": "Duke Energy Progress - (NC)"
+    },
+    {
+      "slug": "duquesne-light",
+      "name": "Duquesne Light Co"
+    },
+    {
+      "slug": "eversource-ct",
+      "name": "Connecticut Light & Power Co"
+    },
+    {
+      "slug": "eversource-ma",
+      "name": "NSTAR Electric Company"
+    },
+    {
+      "slug": "eversource-nh",
+      "name": "Public Service Co of NH"
+    },
+    {
+      "slug": "firstenergy-pa",
+      "name": "FirstEnergy Pennsylvania Electric Co",
+      "states": [
+        "PA"
+      ]
+    },
+    {
+      "slug": "fpl",
+      "name": "Florida Power & Light Co"
+    },
+    {
+      "slug": "georgia-power",
+      "name": "Georgia Power Co"
+    },
+    {
+      "slug": "green-mountain-power",
+      "name": "Green Mountain Power Corp"
+    },
+    {
+      "slug": "jcpl",
+      "name": "Jersey Central Power & Lt Co"
+    },
+    {
+      "slug": "jea",
+      "name": "JEA"
+    },
+    {
+      "slug": "national-grid-ma",
+      "name": "Massachusetts Electric Co"
+    },
+    {
+      "slug": "national-grid-ny",
+      "name": "Niagara Mohawk Power Corp."
+    },
+    {
+      "slug": "nyseg",
+      "name": "New York State Elec & Gas Corp"
+    },
+    {
+      "slug": "peco",
+      "name": "PECO Energy Co"
+    },
+    {
+      "slug": "pepco-dc",
+      "name": "Potomac Electric Power Co",
+      "states": [
+        "DC"
+      ]
+    },
+    {
+      "slug": "pepco-md",
+      "name": "Potomac Electric Power Co",
+      "states": [
+        "MD"
+      ]
+    },
+    {
+      "slug": "ppl-electric",
+      "name": "PPL Electric Utilities Corp"
+    },
+    {
+      "slug": "pseg",
+      "name": "Public Service Elec & Gas Co"
+    },
+    {
+      "slug": "pseg-long-island",
+      "name": "Long Island Power Authority"
+    },
+    {
+      "slug": "rhode-island-energy",
+      "name": "The Narragansett Electric Co"
+    },
+    {
+      "slug": "santee-cooper",
+      "name": "South Carolina Public Service Authority"
+    },
+    {
+      "slug": "tampa-electric",
+      "name": "Tampa Electric Co"
+    },
+    {
+      "slug": "united-illuminating",
+      "name": "United Illuminating Co"
     }
   ]
 }

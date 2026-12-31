@@ -153,9 +153,11 @@
     box.className = 'independence-box answer-box';
     box.setAttribute('aria-label', 'How Rebate Atlas verifies data and makes money');
     box.style.marginTop = '22px';
+    var topic = (document.querySelector('h1') && document.querySelector('h1').textContent || 'this page').replace(/\s+/g, ' ').trim();
+    var safe = topic.replace(/&/g, '&amp;').replace(/</g, '&lt;');
     box.innerHTML = '<h2>How Rebate Atlas verifies data and makes money</h2>' +
-      '<p>Program details on this page are checked against official sources such as the IRS, the U.S. Department of Energy, the NASEO tracker, HUD and state energy offices, and the check date is shown on the page. Written by Paul Paradis and the Rebate Atlas editorial team.</p>' +
-      '<p>Rebate Atlas currently has no active affiliate partnerships. No company pays to be listed or described in a particular way. Read the <a href="/methodology/" class="inline-link">methodology</a>, the <a href="/editorial-standards/" class="inline-link">editorial standards</a> and the <a href="/affiliate-disclosure" class="inline-link">affiliate disclosure</a>.</p>';
+      '<p>' + safe + ' is checked by Paul Paradis and the Rebate Atlas editorial team against official sources, including the IRS, the US Department of Energy, the NASEO tracker, HUD and state energy offices, and the check date is shown on this page.</p>' +
+      '<p>No company pays to be listed or described in a particular way on ' + safe + ', and Rebate Atlas currently has no active affiliate partnerships. See the <a href="/methodology/" class="inline-link">methodology</a>, the <a href="/editorial-standards/" class="inline-link">editorial standards</a> and the <a href="/affiliate-disclosure" class="inline-link">affiliate disclosure</a> for ' + safe + '.</p>';
     main.appendChild(box);
   }
 
