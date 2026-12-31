@@ -112,35 +112,40 @@
 <body class="page">
   <a href="#main-content" class="skip-link">Skip to content</a>
   <header class="site-header" role="banner">
-    <div class="site-brand">
-      <span class="site-logo-dot"></span>
+    <a class="site-brand" href="/" aria-label="Rebate Atlas home">
+      <span class="site-logo-dot" aria-hidden="true"></span>
       <span class="site-title">Rebate Atlas</span>
-    </div>
+    </a>
     <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-      <button class="nav-close" id="nav-close" aria-label="Close navigation menu"><svg viewBox="0 0 24 24"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg></button>
-      <a href="/" class="nav-link">Home</a>
-      <a href="/chat" class="nav-link">Ask the AI</a>
       <a href="/states/" class="nav-link nav-link-active">States</a>
       <a href="/categories/" class="nav-link">Categories</a>
-      <hr class="nav-divider" />
-      <a href="/about" class="nav-link nav-link-secondary">About</a>
-      <a href="/faq" class="nav-link nav-link-secondary">FAQ</a>
-      <a href="/contact" class="nav-link nav-link-secondary">Contact</a>
-      <a href="/chat" class="header-ai-cta">Try Rebate AI</a>
+      <a href="/tools/zip-stacker" class="nav-link">Calculators</a>
+      <a href="/blog/homes-hear-program-tracker-2026" class="nav-link">HEAR/HOMES Tracker</a>
+      <a href="/guides/" class="nav-link">Guides</a>
     </nav>
-    <a href="/chat" class="header-ai-cta">Try Rebate AI</a>
-    <button class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenuDrawer">
-      <svg viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    <a href="/chat" class="header-ai-cta" data-label-lock="ask">Ask Rebate AI</a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenuDrawer">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
     </button>
   </header>
 <div id="mobileMenuBackdrop" class="menu-backdrop" aria-hidden="true"></div>
-<nav id="mobileMenuDrawer" class="menu-drawer" aria-label="Mobile menu" aria-hidden="true">
-  <button type="button" class="menu-close" id="mobileMenuClose" aria-label="Close menu">✕</button>
-  <a href="/" class="menu-link">Home</a>
-  <a href="/chat" class="menu-link menu-link--ai">Ask the AI</a>
-  <a href="/states/" class="menu-link">States</a>
+<nav id="mobileMenuDrawer" class="menu-drawer" aria-label="Site menu" aria-hidden="true">
+  <button type="button" class="menu-close" id="mobileMenuClose" aria-label="Close menu">&#10005;</button>
+  <p class="menu-group">Calculators and tools</p>
+  <a href="/tools/zip-stacker" class="menu-link">ZIP Rebate Stacker</a>
+  <a href="/tools/ami-calculator" class="menu-link">AMI Income Check</a>
+  <a href="/tools/payback-simulator" class="menu-link">Payback Simulator</a>
+  <a href="/tools/contractor-checklist" class="menu-link">Contractor Checklist</a>
+  <a href="/tools/" class="menu-link">All Calculators</a>
+  <a href="/chat" class="menu-link menu-link--ai">Ask Rebate AI</a>
+  <p class="menu-group">Browse rebates</p>
+  <a href="/states/" class="menu-link">All 50 States + DC</a>
   <a href="/categories/" class="menu-link">Categories</a>
+  <a href="/blog/homes-hear-program-tracker-2026" class="menu-link">HEAR/HOMES Tracker</a>
+  <a href="/guides/" class="menu-link">Guides</a>
+  <a href="/blog/" class="menu-link">Updates</a>
   <hr class="menu-sep" />
+  <a href="/" class="menu-link">Home</a>
   <a href="/about" class="menu-link">About</a>
   <a href="/faq" class="menu-link">FAQ</a>
   <a href="/contact" class="menu-link">Contact</a>
@@ -313,11 +318,31 @@
   <footer class="site-footer" role="contentinfo">
     <p>&copy; <span id="year"></span> Rebate Atlas. Educational use only &middot; Not tax or legal advice.</p>
     <p>Some suggestions may include sponsored partners. This does not affect guidance.</p>
-    <p><a href="/chat" class="inline-link">Ask the AI</a> &middot; <a href="/states/" class="inline-link">States</a> &middot; <a href="/categories/" class="inline-link">Categories</a> &middot; <a href="/guides/" class="inline-link">Guides</a> &middot; <a href="/blog/" class="inline-link">Updates</a> &middot; <a href="/about" class="inline-link">About</a> &middot; <a href="/faq" class="inline-link">FAQ</a> &middot; <a href="/privacy-policy" class="inline-link">Privacy Policy</a> &middot; <a href="/terms" class="inline-link">Terms</a> &middot; <a href="/contact" class="inline-link">Contact</a> &middot; <a href="/disclaimer" class="inline-link">Disclaimer</a> &middot; <a href="/affiliate-disclosure" class="inline-link">Affiliate Disclosure</a></p>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="/states/">States</a>
+      <a href="/categories/">Categories</a>
+      <a href="/tools/">Calculators</a>
+      <a href="/blog/homes-hear-program-tracker-2026">HEAR/HOMES Tracker</a>
+      <a href="/guides/">Guides</a>
+      <a href="/blog/">Updates</a>
+      <a href="/chat">Ask Rebate AI</a>
+      <a href="/about">About</a>
+      <a href="/faq">FAQ</a>
+      <a href="/contact">Contact</a>
+    </nav>
+    <nav class="footer-nav footer-nav-legal" aria-label="Legal">
+      <a href="/privacy-policy">Privacy Policy</a>
+      <a href="/terms">Terms</a>
+      <a href="/disclaimer">Disclaimer</a>
+      <a href="/affiliate-disclosure">Affiliate Disclosure</a>
+      <a href="/accessibility">Accessibility</a>
+    </nav>
+  
   </footer>
 
   <script src="/main.js"></script>
   <script src="/forms.js"></script>
   <script src="/injectors.js"></script>
+  <script src="/assets/js/layout.js"></script>
 </body>
 </html>

@@ -1,0 +1,55 @@
+{
+  "_comment": "Stream D shared JSON-LD templates. Replace {{...}} placeholders. Use clean extensionless URLs. Add FAQPage only when the page shows those same questions and answers. BreadcrumbList must match the visible breadcrumb.",
+  "organization": {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://rebateatlas.org/#organization",
+    "name": "Rebate Atlas",
+    "url": "https://rebateatlas.org/",
+    "logo": "https://rebateatlas.org/icon-512.png",
+    "description": "Free educational platform helping US households discover energy-efficiency rebates and incentives."
+  },
+  "website": {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://rebateatlas.org/#website",
+    "name": "Rebate Atlas",
+    "url": "https://rebateatlas.org/",
+    "publisher": { "@id": "https://rebateatlas.org/#organization" }
+  },
+  "breadcrumbList": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://rebateatlas.org/" },
+      { "@type": "ListItem", "position": 2, "name": "{{SECTION_NAME}}", "item": "https://rebateatlas.org/{{SECTION_PATH}}/" },
+      { "@type": "ListItem", "position": 3, "name": "{{PAGE_NAME}}", "item": "{{CANONICAL_URL}}" }
+    ]
+  },
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "{{H1}}",
+    "description": "{{META_DESCRIPTION}}",
+    "url": "{{CANONICAL_URL}}",
+    "datePublished": "{{YYYY-MM-DD}}",
+    "dateModified": "{{YYYY-MM-DD of the visible verification stamp}}",
+    "publisher": { "@id": "https://rebateatlas.org/#organization", "@type": "Organization", "name": "Rebate Atlas", "url": "https://rebateatlas.org/" }
+  },
+  "webPage": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "{{TITLE}}",
+    "description": "{{META_DESCRIPTION}}",
+    "url": "{{CANONICAL_URL}}",
+    "dateModified": "{{YYYY-MM-DD of the visible verification stamp}}",
+    "isPartOf": { "@id": "https://rebateatlas.org/#website" }
+  },
+  "faqPage": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "{{VISIBLE_QUESTION}}", "acceptedAnswer": { "@type": "Answer", "text": "{{VISIBLE_ANSWER}}" } }
+    ]
+  }
+}
