@@ -554,8 +554,12 @@ for f in files():
  if not can:continue
  u=can.get('href')
  if u=='https://rebateatlas.org'+url(f) and u not in existing:
-  sm=sm.replace('</urlset>','<url><loc>'+esc(u)+'</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changef><priority>0.75</priority></url>\n</urlset>')
+  sm=sm.replace('</urlset>','<url><loc>'+esc(u)+'</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.75</priority></url>\n</urlset>')
   existing.add(u);added.append(u)
+# Repair entries written by the earlier version of this generator.
+sm=sm.replace("</changef>", "</changefreq>")
+import xml.etree.ElementTree as ET
+ET.fromstring(sm.encode('utf-8'))
 write('sitemap.xml',sm)
 
 # Keep the additional directories reachable without a redirect.

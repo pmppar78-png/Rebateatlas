@@ -1,5 +1,5 @@
 [build]
-  command = "node scripts/build-site-index.mjs"
+  command = "node scripts/build-site-index.mjs && node scripts/add-metro-sitemap.cjs && node scripts/validate-generated.cjs"
   publish = "."
   functions = "netlify/functions"
 

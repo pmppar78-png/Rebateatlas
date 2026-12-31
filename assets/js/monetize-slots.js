@@ -198,7 +198,8 @@
       a.href = b.url;
       a.target = '_blank';
       a.rel = b.rel;
-      a.textContent = spanish ? 'Obtenga cotizaciones de ' + b.name : b.text;
+      a.textContent = spanish ? 'Obtenga cotizaciones de ' + b.name :
+        (container.classList.contains('ra-early-quotes') ? 'Get quotes from ' + b.name : b.text);
       a.setAttribute('data-provider', b.id);
       item.appendChild(a);
       if (b.affiliate) {
@@ -237,6 +238,187 @@
     return body && body.getAttribute('data-ra-state') || '';
   }
 
+
+  function placementPage(path) {
+    return /^\/(?:states|categories|metro)\/[^/]+/.test(path);
+  }
+
+  // Place the quote block directly after the main rebate table or lookup tool.
+  // This also applies to newly published metro pages without editing utility or hub pages.
+  function placeQuoteBlock(doc, path, main, block) {
+    if (!main || !block || !placementPage(path)) return;
+    var h1=main.querySelector('h1');
+    if (!h1) return;
+    var faq=null;
+    Array.prototype.forEach.call(main.querySelectorAll('h2,h3'),function(h){
+      if (!faq && /frequently asked questions|\bFAQ\b|rebate questions|common questions/i.test(h.textContent)) faq=h;
+    });
+    var before=function(a,b){return !!(a.compareDocumentPosition(b)&4);};
+    var table=main.querySelector('table');
+    var form=main.querySelector('form');
+    var target=table;
+    if (!target && form) target=form;
+    if (!target || (faq && before(faq,target))) {
+      // No table or tool above the FAQ: use the opening answer.
+      target=null;
+    }
+
+    var answer=main.querySelector('[data-geo="answer"]') || main.querySelector('.answer-box:not(.independence-box)');
+    var intro=answer && before(h1,answer) ? answer : h1;
+    if (intro===h1) {
+      var by=h1.nextElementSibling;
+      if (by && by.classList.contains('byline')) intro=by;
+    }
+
+    block.classList.add('ra-early-quotes');
+    if (target) {
+      var wrapper=target;
+      if (target.tagName==='TABLE') {
+        var par=target.parentElement;
+        if (par && par!==main && par.tagName==='DIV' &&
+            Array.prototype.every.call(par.children,function(c){return c===target || c.classList.contains('verified-line');})) wrapper=par;
+      } else {
+        // Include the lookup result, which follows the form.
+        var next=target.nextElementSibling;
+        while(next && !/^H[123]$/.test(next.tagName)) {
+          if (next.matches('.tool-results,[id$="-results"],[id$="-result"],[role="status"]')) wrapper=next;
+          next=next.nextElementSibling;
+        }
+      }
+
+      // Bring the main table or lookup tool directly below the opening answer
+      // when intervening content would push the quote block too far down.
+      var top=function(e){return e.getBoundingClientRect().top+window.scrollY;};
+      var bottom=wrapper.getBoundingClientRect().bottom+window.scrollY;
+      var limit=Math.max(1100,(window.innerHeight||812)*2)-80;
+      if (before(intro,target) && !target.contains(intro)) {
+        var start=wrapper;
+        var prev=wrapper.previousElementSibling;
+        while(prev) {
+          if (/^H[12]$/.test(prev.tagName)) {start=prev;break;}
+          if (prev===intro || prev.contains(intro)) break;
+          prev=prev.previousElementSibling;
+        }
+        if (wrapper.parentElement!==main && wrapper.parentElement.tagName==='SECTION' &&
+            !wrapper.parentElement.contains(h1) && wrapper.parentElement.querySelector('h2')===start) {
+          var sec=wrapper.parentElement;
+          // Move the whole tool section only when the tool is its final content.
+          if (sec.lastElementChild===wrapper || 
+              (sec.lastElementChild && sec.lastElementChild.classList.contains('verified-line'))) {
+            var secParent=sec.parentElement;
+            var anchor=intro;
+            while(anchor.parentElement && anchor.parentElement!==secParent && anchor.parentElement!==main) anchor=anchor.parentElement;
+            if(anchor!==sec) {
+              anchor.parentElement.insertBefore(sec,anchor.nextSibling);
+            }
+          } else {
+            moveGroup(start,wrapper,intro);
+          }
+        } else {
+          moveGroup(start,wrapper,intro);
+        }
+      }
+
+      var oldParent=block.parentElement;
+      var afterTable=wrapper;
+      if(afterTable.nextElementSibling && afterTable.nextElementSibling.classList.contains('verified-line'))afterTable=afterTable.nextElementSibling;
+      afterTable.parentElement.insertBefore(block,afterTable.nextSibling);
+      if(oldParent && oldParent!==main && oldParent.tagName==='SECTION') {
+        // Preserve any old standalone heading as a general next-step heading would be redundant.
+        var rest=Array.prototype.filter.call(oldParent.children,function(c){return c.tagName!=='H2';});
+        if(!rest.length && oldParent.children.length===1) oldParent.hidden=true;
+      }
+    } else {
+      intro.parentElement.insertBefore(block,intro.nextSibling);
+    }
+    if(faq && before(faq,block)) faq.parentElement.insertBefore(block,faq);
+
+    doc.body.classList.add('ra-early-quotes-page');
+    if(!doc.getElementById('ra-early-quotes-style')) {
+      var style=doc.createElement('style');
+      style.id='ra-early-quotes-style';
+      style.textContent=
+        '.ra-early-quotes{margin:16px 0 20px!important;padding:8px 0!important;background:transparent!important;border:0!important;}'+
+        '.ra-early-quotes .ra-provider-heading{display:none!important;}'+
+        '.ra-early-quotes .chat-partner-ctas{display:flex;flex-wrap:wrap;gap:8px;}'+
+        '@media(max-width:600px){'+
+        'body.ra-early-quotes-page main .status-strip{gap:4px!important;margin:8px 0!important;}'+
+        'body.ra-early-quotes-page main .status-item{display:inline-block;margin:2px 0!important;padding:3px 6px!important;font-size:13px!important;line-height:1.3!important;}'+
+        'body.ra-early-quotes-page main h1{margin-top:4px!important;margin-bottom:8px!important;font-size:28px!important;line-height:1.2!important;}'+
+        'body.ra-early-quotes-page main>.explainer:has(h1){padding-top:10px!important;margin-top:8px!important;}'+
+        'body.ra-early-quotes-page main .status-strip{display:grid!important;grid-template-columns:1fr!important;}'+
+        'body.ra-early-quotes-page main .ra-main-table-heading{font-size:21px!important;line-height:1.25!important;margin:12px 0 6px!important;}'+
+        'body.ra-early-quotes-page main .answer-box{margin:10px 0!important;padding:10px 12px!important;}'+
+        'body.ra-early-quotes-page main .answer-box p{margin:0!important;font-size:15px!important;line-height:1.4!important;}'+
+        'body.ra-early-quotes-page main table.ra-main-table{margin:8px 0!important;}'+
+        '.ra-early-quotes .chat-partner-ctas,.ra-early-quotes .chat-partner-item{width:100%;}'+
+        '.ra-early-quotes .chat-partner-item{margin:0!important;}'+
+        '.ra-early-quotes a.ra-affiliate-cta{box-sizing:border-box;width:100%;padding:12px 14px!important;margin:0!important;text-align:center;}'+
+        '}';
+      doc.head.appendChild(style);
+    }
+    if(table)table.classList.add('ra-main-table');
+
+    // Keep all rebate rows available. On narrow screens, long tables scroll
+    // within their own area so the quote button remains near the top.
+    if(table && table===target){
+      var parTable=table.parentElement;
+      var tableArea=(parTable && parTable!==main && parTable.tagName==='DIV' && !parTable.querySelector('h1,h2'))?parTable:table;
+      var heading=tableArea.previousElementSibling;
+      if(heading && /^H[23]$/.test(heading.tagName))heading.classList.add('ra-main-table-heading');
+      var original={height:tableArea.style.getPropertyValue('max-height'),hp:tableArea.style.getPropertyPriority('max-height'),
+        overflow:tableArea.style.getPropertyValue('overflow-y'),op:tableArea.style.getPropertyPriority('overflow-y')};
+      var restore=function(prop,value,priority){
+        if(value)tableArea.style.setProperty(prop,value,priority);else tableArea.style.removeProperty(prop);
+      };
+      var fitTable=function(){
+        tableArea.classList.remove('ra-mobile-table-scroll');
+        restore('max-height',original.height,original.hp);
+        restore('overflow-y',original.overflow,original.op);
+        if(window.innerWidth>600)return;
+        var button=block.querySelector('a.ra-affiliate-cta');
+        if(!button)return;
+        var limitY=Math.min(1480,Math.max(1200,window.innerHeight*2-120));
+        var y=button.getBoundingClientRect().top+window.scrollY;
+        if(y<=limitY)return;
+        var current=tableArea.getBoundingClientRect().height;
+        var desired=Math.max(240,current-(y-limitY));
+        tableArea.style.setProperty('max-height',Math.floor(desired)+'px','important');
+        tableArea.style.setProperty('overflow-y','auto','important');
+        tableArea.classList.add('ra-mobile-table-scroll');
+        if(!tableArea.hasAttribute('tabindex'))tableArea.setAttribute('tabindex','0');
+        if(!tableArea.hasAttribute('aria-label'))tableArea.setAttribute('aria-label','Rebate table; scroll for more rows');
+      };
+      fitTable();
+      var lastWidth=window.innerWidth;
+      window.addEventListener('resize',function(){if(window.innerWidth!==lastWidth){lastWidth=window.innerWidth;fitTable();}});
+      if(block.querySelector('a'))fitTable();
+      else if(window.MutationObserver){
+        var mo=new MutationObserver(function(){if(block.querySelector('a')){fitTable();mo.disconnect();}});
+        mo.observe(block,{childList:true,subtree:true});
+      }
+      window.addEventListener('load',fitTable);
+    }
+  }
+
+  function moveGroup(start,end,intro) {
+    var nodes=[];
+    var parent=start.parentElement;
+    var n=start;
+    while(n) {
+      nodes.push(n);
+      if(n===end || n.contains(end))break;
+      n=n.nextSibling;
+    }
+    if(!nodes.length || !(nodes[nodes.length-1]===end || nodes[nodes.length-1].contains(end)))return;
+    if(nodes.some(function(x){return x===intro || (x.contains && x.contains(intro));}))return;
+    var next=end.nextElementSibling;
+    if(next && next.classList.contains('verified-line') && next.parentElement===parent)nodes.push(next);
+    var frag=start.ownerDocument.createDocumentFragment();
+    nodes.forEach(function(x){frag.appendChild(x);});
+    intro.parentElement.insertBefore(frag,intro.nextSibling);
+  }
+
   function init(doc) {
     function setup() {
       var path = location.pathname.replace(/\.html$/, '').replace(/\/index$/, '/');
@@ -256,6 +438,7 @@
         explicit.push(auto);
       }
       if (!explicit.length && !doc.querySelector('.tool-results') && !doc.querySelector('#tools') && !/\/tools\/|^\/$|^\/states\//.test(path)) return;
+      if (placementPage(path) && main && explicit.length) placeQuoteBlock(doc, path, main, explicit[0]);
       load().then(function (cfg) {
         if (!cfg) return;
         explicit.forEach(function (el) {
