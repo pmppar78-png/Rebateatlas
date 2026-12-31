@@ -545,13 +545,12 @@ async function searchSite(req,messages,locationContext) {
     // Prefer the dedicated utility or metro page when the visitor names it.
     const localPath=new URL(f.p.url).pathname.split('/').filter(Boolean);
     if(localPath.length===2&&(localPath[0]==='utilities'||localPath[0]==='metro')){
-      const slugTokens=searchTokens(localPath[1].replace(/-/g,' '));
-      const nameToken=localPath[0]==='utilities'?searchTokens(UTILITY_NAMES.get(localPath[1])||''):slugTokens;
-      const matches=(tokens)=>tokens.length>0&&tokens.every(t=>query.includes(t));
-      if(matches(slugTokens)||matches(nameToken)){
-        score+=40;
-        // A multi-state utility can have separate pages; location scoring below distinguishes them.
-      }
+      const normalize=v=>' '+String(v||'').toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9]+/g,' ').trim()+' ';
+      const q=normalize(latest);
+      const names=localPath[0]==='utilities'
+        ? [localPath[1].replace(/-/g,' '),UTILITY_NAMES.get(localPath[1])||'']
+        : [localPath[1].replace(/-/g,' ')];
+      if(names.some(n=>normalize(n).trim().length>1&&q.includes(normalize(n))))score+=40;
     }
     const states=f.p.states||[];
     if(location&&location.state_code){
