@@ -65,7 +65,6 @@
   "mainEntityOfPage": "https://rebateatlas.org/guides/enphase-microinverters"
 }
   </script>
-  
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -73,18 +72,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Are microinverters better in shade?",
+      "name": "Does the federal solar credit apply to microinverters installed in 2027?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often, yes. Because each panel is converted separately, shade on one panel mainly affects that panel. A string inverter can see output drop across the string unless panel optimizers are used."
+        "text": "No. Microinverters installed as part of a solar system placed in service after December 31, 2025 are not eligible for the federal Residential Clean Energy Credit."
       }
     },
     {
       "@type": "Question",
-      "name": "Does the federal solar credit apply to microinverters installed in 2027?",
+      "name": "How long is the Enphase IQ8 microinverter warranty?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. The IRS says the Residential Clean Energy Credit is not available for property placed in service after December 31, 2025."
+        "text": "The Enphase Energy System Limited Warranty for the United States and Canada lists 25 years for the IQ8 microinverters named in that warranty."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the CEC efficiency of an IQ8M microinverter?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The July 2026 Enphase datasheet lists 97.5 percent CEC weighted efficiency and 97.8 percent peak efficiency for the IQ8M."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are microinverters better than string inverters?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not in every case. Microinverters are often useful on shaded or multi-direction roofs and for panel-level monitoring. A string inverter can be simpler to service from the ground. Compare the design, warranty, and price for your roof."
       }
     }
   ]
@@ -146,40 +161,98 @@
     <article class="explainer">
       <h1>Enphase Microinverters: How They Compare With String Inverters</h1>
       <p><em>Last verified: December 31, 2026.</em></p>
-      <p class="lead">A microinverter sits under each panel and converts that panel's DC power to AC power. A string inverter converts the power from a whole string of panels in one box. The choice affects shade performance, monitoring and how a failure is repaired.</p>
-      <h2>Microinverters and string inverters</h2>
+      <div class="answer-box" data-geo="answer">
+        <p><strong>Short answer:</strong> An Enphase IQ8 microinverter sits under one solar panel and converts that panel's DC power to AC power. A string inverter converts power from a series of panels. Microinverters help when panels face different directions or have partial shade, and Enphase lists a 25-year limited warranty for IQ8 microinverters. The federal 25D credit is not available for solar equipment placed in service after December 31, 2025.</p>
+      </div>
+      <p class="lead">The inverter decides how panel-level problems affect the rest of the system, how production is monitored, and what has to be replaced if a unit fails. Compare the exact IQ8 model on the quote with the panel wattage, not just the brand name.</p>
+
+      <h2>IQ8 series specifications</h2>
+      <p>These figures are from the Enphase IQ8 Series Microinverters North America datasheet, revision DSH-00378-5.0, dated July 13, 2026.</p>
       <div class="table-scroll"><table>
-        <thead><tr><th scope="col">Question</th><th scope="col">Microinverters</th><th scope="col">String inverter</th></tr></thead>
+        <thead><tr><th scope="col">Model</th><th scope="col">Peak output</th><th scope="col">Maximum continuous output</th><th scope="col">CEC weighted efficiency</th><th scope="col">Peak efficiency</th><th scope="col">Common module pairing</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Where conversion happens</th><td>At each panel</td><td>One inverter for the string</td></tr>
-          <tr><th scope="row">Shade on one panel</th><td>Mainly affects that panel</td><td>Can reduce output of the whole string unless optimizers are used</td></tr>
-          <tr><th scope="row">Monitoring</th><td>Usually panel by panel</td><td>Usually system level, unless optimizers report each panel</td></tr>
-          <tr><th scope="row">If one unit fails</th><td>One panel stops producing</td><td>The string or system can stop until the inverter is repaired</td></tr>
-          <tr><th scope="row">Roof work</th><td>Electronics are on the roof</td><td>The inverter is usually on a wall</td></tr>
+          <tr><th scope="row">IQ8</th><td>245 VA</td><td>240 VA</td><td>97%</td><td>97.7%</td><td>235–350 W</td></tr>
+          <tr><th scope="row">IQ8+</th><td>300 VA</td><td>295 VA</td><td>97%</td><td>97.7%</td><td>235–440 W</td></tr>
+          <tr><th scope="row">IQ8M</th><td>330 VA</td><td>325 VA</td><td>97.5%</td><td>97.8%</td><td>260–460 W</td></tr>
+          <tr><th scope="row">IQ8A</th><td>366 VA</td><td>349 VA</td><td>97%</td><td>97.7%</td><td>295–500 W</td></tr>
+          <tr><th scope="row">IQ8H-240</th><td>384 VA</td><td>380 VA</td><td>97%</td><td>97.6%</td><td>320–540 W</td></tr>
+          <tr><th scope="row">IQ8H-208</th><td>366 VA</td><td>360 VA</td><td>97%</td><td>97.5%</td><td>295–500 W</td></tr>
         </tbody>
       </table></div>
+      <div class="table-scroll"><table>
+        <thead><tr><th scope="col">Specification</th><th scope="col">IQ8 series value</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Nominal grid voltage</th><td>240 V split-phase, except IQ8H-208, which is 208 V single-phase</td></tr>
+          <tr><th scope="row">Maximum input DC voltage</th><td>50 V for IQ8; 60 V for IQ8+, IQ8M, IQ8A, and IQ8H</td></tr>
+          <tr><th scope="row">Maximum module Isc</th><td>20 A</td></tr>
+          <tr><th scope="row">Ambient temperature range</th><td>-40°F to 140°F (-40°C to 60°C)</td></tr>
+          <tr><th scope="row">Enclosure</th><td>Class II double-insulated; NEMA Type 6 outdoor</td></tr>
+          <tr><th scope="row">Weight</th><td>2.38 lb (1.08 kg)</td></tr>
+          <tr><th scope="row">Limited warranty</th><td>25 years for IQ8 microinverters listed in the Enphase Energy System Limited Warranty for the United States and Canada</td></tr>
+        </tbody>
+      </table></div>
+      <p>Sources: <a href="https://enphase.com/download/iq8-series-microinverters-data-sheet" target="_blank" rel="noopener">Enphase IQ8 Series Microinverters datasheet</a>; Enphase Energy System Limited Warranty (US/Canada), which lists IQ8 microinverters at 25 years.</p>
+      <p>The datasheet notes that IQ8+ labels may show either 290 VA or 295 VA depending on production date, and that all of those units are certified for a maximum continuous output of 295 VA. IQ8H-208 operates only in grid-tied mode. Other IQ8 models can form a microgrid only when installed with an IQ System Controller 2 or 3.</p>
+
+      <h2>Microinverters and string inverters</h2>
+      <div class="table-scroll"><table>
+        <thead><tr><th scope="col">Question</th><th scope="col">Enphase microinverters</th><th scope="col">String inverter</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Where conversion happens</th><td>One microinverter per panel, usually under the panel</td><td>One inverter for a string of panels, often on a wall</td></tr>
+          <tr><th scope="row">Shade or a weak panel</th><td>Each panel is converted separately, so one shaded panel does not set the output of the others</td><td>Panels in a string can be limited by the weakest panel unless optimizers are added</td></tr>
+          <tr><th scope="row">Monitoring</th><td>Panel-level monitoring through the IQ Gateway</td><td>Usually system-level, unless panel optimizers are installed</td></tr>
+          <tr><th scope="row">Failure</th><td>One failed microinverter affects one panel</td><td>A failed string inverter can stop the whole array</td></tr>
+          <tr><th scope="row">Replacement access</th><td>The failed unit is on the roof</td><td>The inverter is often easier to reach</td></tr>
+        </tbody>
+      </table></div>
+
+      <h2>Matching the microinverter to the panel</h2>
+      <p>Enphase lists commonly used module pairings, not a promise that every panel in that watt range is compatible. Compatibility also depends on maximum input DC voltage and maximum module short-circuit current. Enphase points installers to its compatibility calculator. Ask the installer to show that the quoted panel and IQ8 model are compatible.</p>
+      <p>A higher-watt panel paired with a smaller microinverter can clip power at the inverter's continuous output limit during the strongest sun. Clipping is not automatically a bad design, but the quote should say which IQ8 model is used and why. Compare continuous output, not only peak output: for example, IQ8M is 330 VA peak and 325 VA continuous, while IQ8A is 366 VA peak and 349 VA continuous.</p>
+
+      <h2>Warranty, monitoring, and replacement</h2>
+      <p>The Enphase Energy System Limited Warranty for the United States and Canada lists a 25-year limited warranty period for the IQ8 microinverters named in that document. Warranty coverage depends on activation, installation, and the exclusions in the warranty. Ask who pays labor if a microinverter on the roof has to be replaced.</p>
+      <p>Panel-level monitoring can show a single panel that stops producing. That is useful, but it does not replace a workmanship warranty from the installer for roof leaks or wiring problems. Get both warranties in writing.</p>
+      <p>If you already have IQ7 microinverters, the datasheet says IQ8 units can be added to an IQ7 system only in listed configurations, and IQ7 units cannot be added to a site that already has IQ8 units on the same gateway. A mixed IQ7 and IQ8 system does not support IQ8-specific features such as sunlight jump start.</p>
+
+      <h2>Incentives in 2027</h2>
+      <p>Microinverters are part of a solar system. For microinverter systems, the IRS says the Residential Clean Energy Credit is not available for property placed in service after December 31, 2025 (<a href="https://www.irs.gov/credits-deductions/residential-clean-energy-credit" target="_blank" rel="noopener">IRS Residential Clean Energy Credit</a>). Do not reduce a 2027 solar quote by 30 percent for that federal credit.</p>
+      <p>State tax exemptions, utility net metering, and local solar incentives can still apply to the system. Check the <a href="/states/">state pages</a>, and see <a href="/guides/most-efficient-solar-panels">most efficient solar panels</a> for panel specifications.</p>
+
       <h2>What to ask an installer</h2>
       <ul>
-        <li>Which microinverter model is quoted, and what warranty comes with it?</li>
-        <li>Is monitoring included, and is there a subscription?</li>
-        <li>How is a failed unit replaced, and who pays for labor?</li>
-        <li>Is the design sized for your roof's shade?</li>
+        <li>Which IQ8 model is on the quote, and what panel model is paired with it?</li>
+        <li>Is the system grid-tied only, or does it include backup equipment?</li>
+        <li>Who monitors panel-level production, and who responds if one microinverter fails?</li>
+        <li>Does the 25-year microinverter warranty include labor to remove and replace a roof unit?</li>
+        <li>If the roof has several orientations, how does that affect the inverter choice?</li>
       </ul>
-      <h2>Incentives</h2>
-      <p>The federal 25D credit is not available for property placed in service after December 31, 2025 (<a href="https://www.irs.gov/credits-deductions/residential-clean-energy-credit" target="_blank" rel="noopener">IRS Residential Clean Energy Credit</a>). Compare state and utility solar programs on your <a href="/states/">state page</a>. For panel comparisons, see <a href="/guides/most-efficient-solar-panels">most efficient solar panels</a>.</p>
 
-          <section class="explainer" style="margin-top:22px;">
-      <h2>Warranty, monitoring, and replacement</h2>
-      <p>Microinverters put conversion electronics on the roof, under the panels. That can make monitoring more detailed, and it can also mean a roof visit if one unit fails. Ask whether labor to replace a failed microinverter is included in the warranty.</p>
-      <p>A string inverter is usually easier to reach if it is mounted on a wall. If shade is limited, the production difference between the two designs may be small. If one roof face is shaded for part of the day, ask the installer to show the shade analysis.</p>
-      <p>The <a href="https://www.irs.gov/credits-deductions/residential-clean-energy-credit" class="inline-link" target="_blank" rel="noopener">IRS Residential Clean Energy Credit</a> says the credit is not available for property placed in service after December 31, 2025. Microinverters installed with a 2027 solar system do not restore that credit.</p>
-    </section>
+      
+      <h2>Electrical ratings that affect compatibility</h2>
+      <p>The July 2026 datasheet lists a maximum input DC voltage of 50 V for IQ8 and 60 V for IQ8+, IQ8M, IQ8A, and IQ8H. It lists a maximum module short-circuit current of 20 A for the series. A panel that exceeds those limits is not compatible, even if its wattage falls inside the commonly used pairing range.</p>
+      <p>MPPT voltage ranges differ by model: 27–37 V for IQ8, 27–45 V for IQ8+, 30–45 V for IQ8M, 32–45 V for IQ8A, and 36–45 V for IQ8H. The panel's operating voltage should sit in the microinverter's tracking range under the temperatures the roof will see. Ask the installer to confirm this with the panel datasheet.</p>
+      <p>IQ8H-208 is for 208 V single-phase service and operates only in grid-tied mode. The other IQ8 models listed here are for 240 V split-phase service. Confirm the service voltage at the home before comparing models.</p>
 
-<h2>Frequently asked questions</h2>
-      <h3>Are microinverters better in shade?</h3>
-      <p>Often, yes. Because each panel is converted separately, shade on one panel mainly affects that panel. A string inverter can see output drop across the string unless panel optimizers are used.</p>
+      <h2>Backup power and system parts</h2>
+      <p>A microinverter alone does not provide backup power during an outage. The datasheet says IQ8 microinverters meet the microgrid-forming condition only when installed with IQ System Controller 2 or 3, and that IQ8H-208 operates only in grid-tied mode. If backup is part of the quote, ask which battery and system controller are included.</p>
+      <p>The datasheet describes related system parts: the IQ Gateway for monitoring, IQ Cable with pre-installed connectors, and IQ Batteries for storage. A quote should list those parts separately so you can compare systems that include backup with systems that do not.</p>
+      <p>Nighttime power consumption on the datasheet is small, from 15 mW to 25 mW depending on the model. That is not a major bill item, but it shows the microinverter uses a small amount of power when it is not producing.</p>
+
+      <h2>Installation and service questions</h2>
+      <p>Microinverters are mounted under the panels, so replacement usually means lifting a panel. Ask whether the workmanship warranty covers the labor to reach and replace a failed microinverter, and whether the manufacturer warranty covers that labor.</p>
+      <p>The enclosure is listed as Class II double-insulated and NEMA Type 6 for outdoor use, with natural convection cooling and no fans. Ask how the installer protects connectors and cable from roof water and abrasion.</p>
+      <p>Rapid shutdown rules apply to rooftop solar. The datasheet says the IQ8 series is UL Listed as PV rapid shutdown equipment when installed according to the manufacturer's instructions. Ask the installer to confirm that the design meets the electrical code adopted by your local authority.</p>
+
+      <h2>Frequently asked questions</h2>
       <h3>Does the federal solar credit apply to microinverters installed in 2027?</h3>
-      <p>No. The IRS says the Residential Clean Energy Credit is not available for property placed in service after December 31, 2025.</p>
+      <p>No. Microinverters installed as part of a solar system placed in service after December 31, 2025 are not eligible for the federal Residential Clean Energy Credit.</p>
+      <h3>How long is the Enphase IQ8 microinverter warranty?</h3>
+      <p>The Enphase Energy System Limited Warranty for the United States and Canada lists 25 years for the IQ8 microinverters named in that warranty.</p>
+      <h3>What is the CEC efficiency of an IQ8M microinverter?</h3>
+      <p>The July 2026 Enphase datasheet lists 97.5 percent CEC weighted efficiency and 97.8 percent peak efficiency for the IQ8M.</p>
+      <h3>Are microinverters better than string inverters?</h3>
+      <p>Not in every case. Microinverters are often useful on shaded or multi-direction roofs and for panel-level monitoring. A string inverter can be simpler to service from the ground. Compare the design, warranty, and price for your roof.</p>
     </article>
   </main>
   <footer class="site-footer" role="contentinfo">

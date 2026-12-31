@@ -1,8 +1,8 @@
 {
  "state_code": "CA",
  "state_name": "California",
- "homes_hear_status": "HOMES: Not listed as launched; HEAR: Waitlist / Funds Exhausted",
- "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Waitlist / Funds Exhausted. The California Energy Commission says HEEHRA Phase I has been fully reserved since August 31, 2026 and IRA-funded HEEHRA rebates are not available to Californians right now. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
+ "homes_hear_status": "HOMES: Not listed as launched; HEAR: Launched on NASEO; Phase I funds reserved by CEC",
+ "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Launched on NASEO; Phase I funds reserved by CEC. The California Energy Commission says HEEHRA Phase I has been fully reserved since August 31, 2026 and IRA-funded HEEHRA rebates are not available to Californians right now. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
  "state_energy_office": "California Energy Commission (CEC)",
  "state_energy_office_url": "https://www.energy.ca.gov/",
  "income_thresholds": {
