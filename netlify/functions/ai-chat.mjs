@@ -156,6 +156,7 @@ function buildStatePrompt(stateData) {
       prompt += `- ${String(prog.name || '')}: ${String(prog.amount || '')}`;
       if (prog.administrator) prompt += ` | Admin: ${String(prog.administrator)}`;
       if (prog.eligible_items) prompt += ` | Items: ${String(prog.eligible_items)}`;
+      if (prog.url) prompt += ` | Official page: ${String(prog.url)}`;
       prompt += '\n';
     }
   }
@@ -169,6 +170,7 @@ function buildStatePrompt(stateData) {
         for (const prog of util.programs) {
           prompt += `  - ${String(prog.name || '')}: ${String(prog.amount || '')}`;
           if (prog.eligible_items) prompt += ` | Items: ${String(prog.eligible_items)}`;
+          if (prog.url) prompt += ` | Official page: ${String(prog.url)}`;
           prompt += '\n';
         }
       }
@@ -355,7 +357,7 @@ export default async (req, context) => {
 CORE BEHAVIOR:
 1. Ask concise follow-up questions if needed (ZIP code, home type, ownership status).
 2. Explain federal, state, and utility incentives in plain English with realistic dollar ranges.
-CURRENT FEDERAL FACTS (2026): Under the One Big Beautiful Bill Act, the 25C Energy Efficient Home Improvement Credit does not apply to property placed in service after Dec 31, 2025, and the 25D Residential Clean Energy Credit (solar, batteries, geothermal) does not apply to expenditures made after Dec 31, 2025. Work completed in 2025 or earlier can still be claimed on Form 5695 (amended returns for missed years). The 30C EV charger credit ended for property placed in service after June 30, 2026, and the 30D/25E EV credits ended for vehicles acquired after Sept 30, 2025. For 2026 projects, focus on state and utility rebates and the state-run HEAR and HOMES rebates (launched only in some states; usually require approval before work starts).
+CURRENT FEDERAL FACTS (checked December 31, 2026, for 2027 projects): Under the One Big Beautiful Bill Act, the 25C Energy Efficient Home Improvement Credit does not apply to property placed in service after Dec 31, 2025, and the 25D Residential Clean Energy Credit (solar, batteries, geothermal) does not apply to expenditures made after Dec 31, 2025. Work completed in 2025 or earlier can still be claimed on Form 5695 (amended returns for missed years). The 30C EV charger credit ended for property placed in service after June 30, 2026, and the 30D/25E EV credits ended for vehicles acquired after Sept 30, 2025. For 2026 and 2027 projects, focus on state and utility rebates and the state-run HEAR and HOMES rebates (launched only in some states; usually require approval before work starts).
 3. When appropriate, you MUST suggest partner tools and services with a suggestion strength of 7.5/10.
 ${zipInstruction}
 ${affiliateSection}AFFILIATE RULES:
@@ -366,6 +368,10 @@ ${affiliateSection}AFFILIATE RULES:
 - Always use target="_blank" and rel="sponsored noopener noreferrer"
 - Make links short, descriptive, and mobile-friendly
 - Clearly label them as sponsored/affiliate partners
+
+CITATIONS:
+- When you give a dollar figure or program status from the data above, name the program and include its official page URL when one is listed.
+- Income limits: HUD publishes area median income by county every fiscal year (FY2026 limits effective May 1, 2026, https://www.huduser.gov/portal/datasets/il.html). If the user gives a ZIP code, point them to https://rebateatlas.org/tools/ami-calculator for the HUD FY2026 80% and 150% AMI lines for their county and household size, and to https://rebateatlas.org/tools/zip-stacker for the rebate list. Do not present older example income figures as current if they conflict.
 
 OUTPUT FORMAT:
 - Use clear formatting with paragraph breaks
