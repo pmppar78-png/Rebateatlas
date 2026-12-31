@@ -251,7 +251,7 @@ function generateStateContent(data) {
   if (status === 'launched') {
     html += `${state} has launched both the HOMES (Home Owner Managing Energy Savings) and HEAR (High-Efficiency Electric Home Rebate) programs under the Inflation Reduction Act, making additional point-of-sale rebates available to qualifying residents. `;
   } else if (status === 'pending') {
-    html += `${state} has not yet launched the HOMES and HEAR rebate programs under the Inflation Reduction Act, but federal tax credits are available now to all homeowners regardless of state program status. `;
+    html += `${state} has not yet launched the HOMES and HEAR rebate programs under the Inflation Reduction Act, and the federal 25C and 25D tax credits ended for property placed in service after December 31, 2025. `;
   } else {
     html += `The state is in the process of setting up its HOMES and HEAR rebate programs under the Inflation Reduction Act. Federal tax credits remain available to all homeowners. `;
   }
