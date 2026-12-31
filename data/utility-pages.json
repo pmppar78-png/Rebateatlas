@@ -3,6 +3,34 @@
   "updated": "2026-12-31",
   "pages": [
     {
+      "slug": "aep-ohio",
+      "name": "Ohio Power Co"
+    },
+    {
+      "slug": "aes-indiana",
+      "name": "AES Indiana"
+    },
+    {
+      "slug": "alabama-power",
+      "name": "Alabama Power Co"
+    },
+    {
+      "slug": "alliant-energy-iowa",
+      "name": "Interstate Power and Light Co"
+    },
+    {
+      "slug": "alliant-energy-wisconsin",
+      "name": "Wisconsin Power & Light Co"
+    },
+    {
+      "slug": "ameren-illinois",
+      "name": "Ameren Illinois Company"
+    },
+    {
+      "slug": "ameren-missouri",
+      "name": "Union Electric Co - (MO)"
+    },
+    {
       "slug": "appalachian-power-va",
       "name": "Appalachian Power Co",
       "states": [
@@ -21,16 +49,46 @@
       "name": "Atlantic City Electric Co"
     },
     {
+      "slug": "austin-energy",
+      "name": "Austin Energy"
+    },
+    {
       "slug": "bge",
       "name": "Baltimore Gas & Electric Co"
+    },
+    {
+      "slug": "black-hills-energy-south-dakota",
+      "name": "Black Hills Power, Inc.",
+      "states": [
+        "SD"
+      ]
+    },
+    {
+      "slug": "centerpoint-energy-houston",
+      "name": "CenterPoint Energy",
+      "states": [
+        "TX"
+      ]
     },
     {
       "slug": "central-maine-power",
       "name": "Central Maine Power Co"
     },
     {
+      "slug": "comed",
+      "name": "Commonwealth Edison Co"
+    },
+    {
       "slug": "con-edison",
       "name": "Consolidated Edison Co-NY Inc"
+    },
+    {
+      "slug": "consumers-energy",
+      "name": "Consumers Energy Co - (MI)"
+    },
+    {
+      "slug": "cps-energy",
+      "name": "City of San Antonio - (TX)"
     },
     {
       "slug": "delmarva-power-de",
@@ -51,6 +109,10 @@
       ]
     },
     {
+      "slug": "dte-energy",
+      "name": "DTE Electric Company"
+    },
+    {
       "slug": "duke-energy-carolinas",
       "name": "Duke Energy Carolinas, LLC"
     },
@@ -59,12 +121,48 @@
       "name": "Duke Energy Florida, LLC"
     },
     {
+      "slug": "duke-energy-indiana",
+      "name": "Duke Energy Indiana, LLC"
+    },
+    {
       "slug": "duke-energy-progress",
       "name": "Duke Energy Progress - (NC)"
     },
     {
       "slug": "duquesne-light",
       "name": "Duquesne Light Co"
+    },
+    {
+      "slug": "entergy-arkansas",
+      "name": "Entergy Arkansas LLC"
+    },
+    {
+      "slug": "entergy-louisiana",
+      "name": "Entergy Louisiana LLC"
+    },
+    {
+      "slug": "entergy-mississippi",
+      "name": "Entergy Mississippi LLC"
+    },
+    {
+      "slug": "entergy-new-orleans",
+      "name": "Entergy New Orleans, LLC"
+    },
+    {
+      "slug": "evergy",
+      "name": "Evergy Kansas Central, Inc"
+    },
+    {
+      "slug": "evergy",
+      "name": "Evergy Kansas South, Inc"
+    },
+    {
+      "slug": "evergy",
+      "name": "Evergy Metro"
+    },
+    {
+      "slug": "evergy",
+      "name": "Evergy Missouri West"
     },
     {
       "slug": "eversource-ct",
@@ -98,12 +196,44 @@
       "name": "Green Mountain Power Corp"
     },
     {
+      "slug": "huntsville-utilities",
+      "name": "City of Huntsville - (AL)"
+    },
+    {
       "slug": "jcpl",
       "name": "Jersey Central Power & Lt Co"
     },
     {
       "slug": "jea",
       "name": "JEA"
+    },
+    {
+      "slug": "lge-ku",
+      "name": "Kentucky Utilities Co"
+    },
+    {
+      "slug": "lge-ku",
+      "name": "Louisville Gas & Electric Co"
+    },
+    {
+      "slug": "lincoln-electric-system",
+      "name": "Lincoln Electric System"
+    },
+    {
+      "slug": "midamerican-energy",
+      "name": "MidAmerican Energy Co"
+    },
+    {
+      "slug": "mississippi-power",
+      "name": "Mississippi Power Co"
+    },
+    {
+      "slug": "mlgw",
+      "name": "City of Memphis - (TN)"
+    },
+    {
+      "slug": "nashville-electric-service",
+      "name": "Nashville Electric Service"
     },
     {
       "slug": "national-grid-ma",
@@ -114,8 +244,28 @@
       "name": "Niagara Mohawk Power Corp."
     },
     {
+      "slug": "nipsco",
+      "name": "Northern Indiana Pub Serv Co"
+    },
+    {
       "slug": "nyseg",
       "name": "New York State Elec & Gas Corp"
+    },
+    {
+      "slug": "oge",
+      "name": "Oklahoma Gas & Electric Co"
+    },
+    {
+      "slug": "oncor",
+      "name": "Oncor Electric Delivery Company LLC"
+    },
+    {
+      "slug": "oppd",
+      "name": "Omaha Public Power District"
+    },
+    {
+      "slug": "otter-tail-power",
+      "name": "Otter Tail Power Co"
     },
     {
       "slug": "peco",
@@ -148,6 +298,10 @@
       "name": "Long Island Power Authority"
     },
     {
+      "slug": "pso",
+      "name": "Public Service Co of Oklahoma"
+    },
+    {
       "slug": "rhode-island-energy",
       "name": "The Narragansett Electric Co"
     },
@@ -156,12 +310,29 @@
       "name": "South Carolina Public Service Authority"
     },
     {
+      "slug": "swepco",
+      "name": "Southwestern Electric Power Co"
+    },
+    {
       "slug": "tampa-electric",
       "name": "Tampa Electric Co"
     },
     {
       "slug": "united-illuminating",
       "name": "United Illuminating Co"
+    },
+    {
+      "slug": "we-energies",
+      "name": "Wisconsin Electric Power Co"
+    },
+    {
+      "slug": "xcel-energy-minnesota",
+      "name": "Northern States Power Co - Minnesota",
+      "states": [
+        "MN",
+        "ND",
+        "SD"
+      ]
     }
   ]
 }
