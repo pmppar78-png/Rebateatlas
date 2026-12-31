@@ -181,10 +181,11 @@
     container.classList.add('ra-provider-options');
     if (!buttons.length) { container.hidden = true; return []; }
     container.hidden = false;
+    var spanish = (doc.documentElement && /^es/i.test(doc.documentElement.lang || '')) || (ctx && ctx.lang === 'es');
     if (ctx && ctx.heading) {
       var h = doc.createElement('p');
       h.className = 'ra-provider-heading';
-      h.textContent = ctx.heading;
+      h.textContent = spanish && ctx.heading === 'Options for your next step' ? 'Opciones para su siguiente paso' : ctx.heading;
       container.appendChild(h);
     }
     var row = doc.createElement('div');
@@ -197,13 +198,13 @@
       a.href = b.url;
       a.target = '_blank';
       a.rel = b.rel;
-      a.textContent = b.text;
+      a.textContent = spanish ? 'Obtenga cotizaciones de ' + b.name : b.text;
       a.setAttribute('data-provider', b.id);
       item.appendChild(a);
       if (b.affiliate) {
         var label = doc.createElement('span');
         label.className = 'ra-affiliate-label';
-        label.textContent = 'Affiliate link';
+        label.textContent = spanish ? 'Enlace de afiliado' : 'Affiliate link';
         item.appendChild(label);
       }
       row.appendChild(item);
@@ -242,9 +243,9 @@
       var main = doc.querySelector('main');
       var h1 = doc.querySelector('h1');
       var title = (h1 ? h1.textContent : '') + ' ' + path;
-      var explicit = Array.prototype.slice.call(doc.querySelectorAll('[data-ra-cta]'));
+      var explicit = Array.prototype.slice.call(doc.querySelectorAll('[data-ra-cta]:not([data-ra-checklist])'));
       var utility = path.indexOf('/utilities/') === 0 && path !== '/utilities/';
-      var commercial = /^\/(states|categories|guides|utilities|heat-pump-rebates|insulation-rebates|solar-rebates|water-heater-rebates|metro|cities)\/.+/.test(path);
+      var commercial = /^\/(?:es\/)?(states|categories|guides|utilities|heat-pump-rebates|insulation-rebates|solar-rebates|water-heater-rebates|metro|cities)\/.+/.test(path);
       if (/bankruptcy|methodology/.test(path)) commercial = false;
       if (commercial && !explicit.length && main && !main.querySelector('a.ra-affiliate-cta')) {
         var auto = doc.createElement('section');
@@ -288,8 +289,9 @@
           var embedded = el.getAttribute('data-embedded') === '1';
           var tool = embedded ? 'embedded-zip' : el.id;
           if (!embedded && ['stacker-results','ami-results','payback-results','checklist-results'].indexOf(tool) < 0) return;
+          // The checklist has one persistent shared-helper block below its results.
+          if (tool === 'checklist-results' && doc.querySelector('[data-ra-checklist]')) return;
           var old = el.querySelector(':scope > .tier1-slots');
-          var stamp = '';
           var technologies = [];
           var zip = '';
           var state = pageState(doc);
@@ -313,32 +315,69 @@
           } else {
             technologies = ['general'];
           }
-          if (el === doc.body) return;
           var content = el.textContent || '';
-          if (!content.trim() || el.hidden || el.querySelector('[role="alert"]') || /^Looking up/.test(content.trim())) {
+          if (!content.trim() || el.hidden || el.querySelector('[role="alert"]') || /^(Looking up|Buscando|Consultando)/.test(content.trim())) {
             if (old) old.remove();
             return;
           }
           if (!technologies.length) technologies = ['general'];
-          stamp = JSON.stringify([technologies, zip, state, content.length]);
-          if (old && old.getAttribute('data-stamp') === stamp) return;
-          if (old) old.remove();
-          var box = doc.createElement('div');
-          box.className = 'tier1-slots';
-          box.setAttribute('data-tier1-tool', tool);
-          el.appendChild(box);
-          // Unknown ZIP: avoid attributing a restricted provider without a state.
-          stateFromZip(zip).then(function (z) {
-            if (!box.isConnected) return;
-            render(box, cfg, {
-              technologies: technologies,
-              needs: tool === 'payback-results' ? ['quotes'] : ['quotes'],
-              text: technologies.join(' '),
-              state: z || state,
-              heading: 'Options for your next step'
-            });
-            box.setAttribute('data-stamp', JSON.stringify([technologies, zip, state, el.textContent.length]));
+          var dynamic = Array.prototype.slice.call(el.querySelectorAll('.ra-dynamic-cta'));
+          var pendingDynamic = dynamic.filter(function (d) { return !d.hasAttribute('data-rendered'); });
+          var stamp = JSON.stringify([technologies, zip, state]);
+          if (!pendingDynamic.length && old && old.getAttribute('data-stamp') === stamp) return;
+          if (old && old.getAttribute('data-stamp') !== stamp) { old.remove(); old = null; }
+          var primary = null;
+          dynamic.forEach(function (d) {
+            if (d.getAttribute('data-needs') === 'quotes' && !primary) primary = d;
           });
+          var box = primary || old;
+          if (!box) {
+            box = doc.createElement('div');
+            el.appendChild(box);
+          }
+          if (!primary) {
+            box.className = 'tier1-slots';
+            box.setAttribute('data-tier1-tool', tool);
+          }
+          function fill(target, context) {
+            var filtered = cfg;
+            var single = target.getAttribute('data-single');
+            if (single) filtered = { partners: list(cfg).filter(function (p) { return p.id === single; }) };
+            render(target, filtered, context);
+            target.setAttribute('data-rendered', '1');
+          }
+          box.classList.add('tier1-slots');
+          box.setAttribute('data-tier1-tool', tool);
+          box.setAttribute('data-stamp', stamp);
+          dynamic.forEach(function (d) { d.setAttribute('data-rendered', '1'); });
+          stateFromZip(zip).then(function (z) {
+            if (box.isConnected) fill(box, {
+              technologies: technologies, needs: ['quotes'], text: technologies.join(' '),
+              state: z || state, heading: 'Options for your next step'
+            });
+            dynamic.forEach(function (d) {
+              if (d === box || !d.isConnected) return;
+              fill(d, {
+                technologies: arr(d.getAttribute('data-technologies')),
+                needs: arr(d.getAttribute('data-needs') || 'quotes'),
+                text: d.getAttribute('data-technologies') || '',
+                state: z || state, heading: ''
+              });
+            });
+          });
+        }
+        var checklist = doc.querySelector('[data-ra-checklist]');
+        if (checklist) {
+          var selector = doc.getElementById('cl-upgrade');
+          var updateChecklist = function () {
+            var technology = selector && selector.value ? normalizeTech(selector.value) : 'general';
+            render(checklist, cfg, { technologies: [technology], needs: ['quotes'], text: technology,
+              state: pageState(doc), heading: 'Options for your next step' });
+          };
+          if (selector) selector.addEventListener('change', updateChecklist);
+          var reset = doc.getElementById('checklist-reset');
+          if (reset) reset.addEventListener('click', function () { setTimeout(updateChecklist, 10); });
+          updateChecklist();
         }
         var pending = false;
         function scan() {

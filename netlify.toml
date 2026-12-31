@@ -254,3 +254,9 @@
   to = "/metro/index.html"
   status = 200
   force = true
+
+[[redirects]]
+  from = "/tracker/map"
+  to = "/tracker/map/index.html"
+  status = 200
+  force = true

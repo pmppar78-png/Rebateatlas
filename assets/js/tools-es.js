@@ -137,23 +137,9 @@
   }
 
   function partnerCTA(upgrades) {
-    var solar = upgrades && upgrades.length && upgrades.every(function (u) { return u === 'solar'; });
-    var html = '<div class="tool-cta"><p><strong>¿Va a pedir presupuestos?</strong> Compare presupuestos por escrito antes de firmar y confirme primero la aprobación previa del reembolso.</p><p>';
-    if (upgrades && upgrades.indexOf('solar') !== -1) {
-      html += '<a href="https://www.energysage.com/" target="_blank" rel="noopener noreferrer">Compare presupuestos de energía solar y baterías en EnergySage</a> ';
-    }
-    if (!solar) {
-      html += '<a href="https://modernize.com" target="_blank" rel="noopener noreferrer">Busque contratistas locales en Modernize</a> ';
-      if (upgrades && upgrades.indexOf('smart thermostat') !== -1) {
-        html += '<a href="https://www.ecobee.com/" target="_blank" rel="noopener noreferrer">Ver termostatos Ecobee</a> ';
-      }
-    }
-    html += '</p>';
-    if (html.indexOf('tool-partner') !== -1) {
-      html += '<p class="tool-note">Los enlaces de afiliados pueden generarle una comisión a Rebate Atlas. No cambian la información sobre reembolsos que aparece arriba. <a href="/affiliate-disclosure">Divulgación de afiliados</a>.</p>';
-    }
-    html += '</div>';
-    return html;
+    var selected = upgrades && upgrades.length ? upgrades : ['general'];
+    return '<div class="tool-cta"><p><strong>¿Va a pedir presupuestos?</strong> Compare presupuestos por escrito antes de firmar y confirme primero la aprobación previa del reembolso.</p><div class="ra-dynamic-cta" data-technologies="' +
+      esc(selected.join(',')) + '" data-needs="quotes"></div></div>';
   }
 
   function homeTypeNote(home) {
@@ -635,7 +621,7 @@
       html += '<p class="tool-note">Precio de la electricidad: ' + (rate !== null ? rate.toFixed(2) : '') + ' centavos por kWh. Los promedios estatales provienen de <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" target="_blank" rel="noopener">EIA Electric Power Monthly, tabla 5.6.A (octubre de 2026)</a>; los precios del gas, de <a href="https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_DMcf_a.htm" target="_blank" rel="noopener">los precios residenciales anuales del gas de EIA de 2025</a>; el petróleo y el propano, de <a href="https://www.eia.gov/petroleum/heatingoilpropane/" target="_blank" rel="noopener">la actualización de precios de petróleo para calefacción y propano de EIA del 28 de diciembre de 2026</a>. Los créditos federales 25C y 25D terminaron para equipos puestos en servicio después del 31 de diciembre de 2025, así que no se restan.</p>';
       var zip = zipEl.value.trim();
       html += '<p><a href="/es/tools/zip-stacker' + (/^\d{5}$/.test(zip) ? '?zip=' + esc(zip) : '') + '">Busque reembolsos para escribir arriba</a> &middot; <a href="/es/tools/contractor-checklist">Revise el presupuesto</a></p>';
-      if (net > 0) html += '<p class="tool-note">Si piensa financiar los ' + money(net) + ' restantes, compare ofertas de más de un prestamista, por ejemplo <a href="https://www.lendingtree.com/" target="_blank" rel="noopener noreferrer">LendingTree</a>.</p>';
+        if (net > 0) html += '<p class="tool-note">Si piensa financiar los ' + money(net) + ' restantes, compare ofertas de más de un prestamista.</p><div class="ra-dynamic-cta" data-technologies="general" data-needs="financing" data-single="lendingtree"></div>';
       out.innerHTML = html;
     });
   }

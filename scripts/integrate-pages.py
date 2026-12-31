@@ -315,14 +315,14 @@ if metros:
  write('metro/index.html',head+'</head>'+rest[:op]+body+rest[end:])
 
 # Shared navigation and footer.
-footer_links=[('/utilities/','Utilities'),('/metro/','Metro Areas'),('/zip/','ZIP Lookup'),('/methodology/','Methodology'),('/updates/','Program Change Log'),('/editorial-standards/','Editorial Standards')]
+footer_links=[('/utilities/','Utilities'),('/metro/','Metro Areas'),('/zip/','ZIP Lookup'),('/methodology/','Methodology'),('/updates/','Program Change Log'),('/editorial-standards/','Editorial Standards'),('/tracker/map/','HEAR/HOMES Map'),('/es/tools/zip-stacker','Español')]
 def exists(link):
  f=link.lstrip('/')+('index.html' if link.endswith('/') else '.html')
  return Path(f).exists()
 def addnav(s):
  groups=[
  (r'<nav\b[^>]*\bid="site-nav"[^>]*>.*?</nav>',[('/utilities/','Utilities')],' class="nav-link"'),
- (r'<nav\b[^>]*\bid="mobileMenuDrawer"[^>]*>.*?</nav>',[('/utilities/','Utilities'),('/metro/','Metro Areas'),('/zip/','ZIP Lookup')],' class="menu-link"'),
+ (r'<nav\b[^>]*\bid="mobileMenuDrawer"[^>]*>.*?</nav>',footer_links+[('/tracker/map/','HEAR/HOMES Map'),('/es/tools/zip-stacker','Español')],' class="menu-link"'),
  (r'<nav\b[^>]*\bclass="footer-nav"[^>]*>.*?</nav>',footer_links,'')
  ]
  for pat,links,cl in groups:
@@ -381,7 +381,7 @@ for idx,patterns,heading in [
   if ' ' in pat:continue
   found.update(glob.glob(pat))
  if idx=='states/index.html':
-  for d in ['heat-pump-rebates','insulation-rebates','solar-rebates','water-heater-rebates','battery-rebates','ev-charger-rebates','metros','locations']:
+  for d in ['heat-pump-rebates','insulation-rebates','solar-rebates','water-heater-rebates','battery-rebates','ev-charger-rebates','metros','locations','tracker/map']:
    found.update(glob.glob(d+'/**/*.html',recursive=True))
  targets.update(found)
  lines=[]
@@ -415,6 +415,7 @@ translations={
  '/metro/':('Metro Areas','Áreas metropolitanas'),
  '/zip/':('ZIP Lookup','Buscar por código postal'),
  '/methodology/':('Methodology','Metodología'),
+ '/tracker/map/':('HEAR/HOMES Map','Mapa de HEAR y HOMES'),
  '/updates/':('Program Change Log','Registro de cambios'),
  '/editorial-standards/':('Editorial Standards','Estándares editoriales')
 }
@@ -423,6 +424,83 @@ for f in glob.glob('es/**/*.html',recursive=True):
  for href,(en,eslabel) in translations.items():
   content=re.sub(r'(<a href="'+re.escape(href)+r'"[^>]*>)'+re.escape(en)+r'(</a>)',lambda m:m.group(1)+eslabel+m.group(2),content)
  write(f,content)
+
+# Keep the ZIP lookup manifest current for every published utility page.
+def update_zip_manifest():
+ mp=Path('data/utility-pages.json')
+ if not mp.exists():return
+ manifest=json.loads(mp.read_text())
+ have={e['slug'] for e in manifest['pages']}
+ zp=Path('data/zip/index.json')
+ eia=[x[0] for x in json.loads(zp.read_text()).get('utilities',[])] if zp.exists() else []
+ known_names={
+  'washington-gas':['Washington Gas'],
+  'centerpoint-energy-minnesota':['CenterPoint Energy'],
+  'nicor-gas':['Nicor Gas'],
+  'spire-missouri':['Spire Missouri'],
+  'oklahoma-natural-gas':['Oklahoma Natural Gas'],
+  'pge':['Pacific Gas & Electric Co.'],
+  'pg-e':['Pacific Gas & Electric Co.'],
+  'pacific-gas-electric':['Pacific Gas & Electric Co.'],
+  'ladwp':['Los Angeles Department of Water & Power'],
+  'sdge':['San Diego Gas & Electric Co'],
+  'sdg-e':['San Diego Gas & Electric Co'],
+  'seattle-city-light':['City of Seattle - (WA)','Seattle City Light'],
+  'xcel-energy-colorado':['Public Service Co of Colorado'],
+  'xcel-colorado':['Public Service Co of Colorado'],
+  'southern-california-edison':['Southern California Edison Co'],
+  'smud':['Sacramento Municipal Utility Dist'],
+  'puget-sound-energy':['Puget Sound Energy Inc'],
+  'portland-general-electric':['Portland General Electric Co'],
+ }
+ def norm(v):
+  v=re.sub(r'\([^)]*\)',' ',str(v).lower()).replace('&',' and ')
+  words=re.sub(r'[^a-z0-9]+',' ',v).split()
+  return ' '.join(w for w in words if w not in ['co','company','inc','llc','corp','corporation','the'])
+ changed=False
+ for u in utilities:
+  if u['slug'] in have:continue
+  names=list(u.get('eia_names',[]))
+  candidates=known_names.get(u['slug'],[])
+  matches=[n for n in eia if any(norm(n)==norm(c) for c in candidates)]
+  if not names:names=matches
+  if not names:
+   names=[n for n in eia if norm(n)==norm(u['name'])]
+  if not names:
+   # Match distinctive western utility identities only when the slug is recognizable.
+   patterns=[(r'pge|pg-e|pacific-gas',r'^Pacific Gas'),(r'ladwp|los-angeles-department',r'^Los Angeles Department of Water'),
+    (r'sdge|sdg-e|san-diego-gas',r'^San Diego Gas'),(r'seattle-city-light',r'^(City of Seattle|Seattle City Light)'),
+    (r'xcel.*col|public-service.*colorado',r'^Public Service Co of Col')]
+   for slugpat,namepat in patterns:
+    if re.search(slugpat,u['slug']):names=[n for n in eia if re.search(namepat,n)];break
+  if not names:
+   names=candidates or [u['name']]
+   print('Check EIA name in data/utility-pages.json for '+u['slug']+': '+names[0])
+  entry={'slug':u['slug'],'name':names[0],'states':u['states']}
+  if len(names)>1:entry['aliases']=names[1:]
+  manifest['pages'].append(entry);have.add(u['slug']);changed=True
+ if changed:write(str(mp),json.dumps(manifest,indent=2,ensure_ascii=False)+'\n')
+update_zip_manifest()
+
+# Canonical redirects for extensionless pages and retired addresses.
+rp=Path('_redirects')
+redirects=rp.read_text() if rp.exists() else ''
+sources={line.split()[0] for line in redirects.splitlines() if line.strip() and not line.lstrip().startswith('#')}
+new_redirects=[]
+def redirect(source,target):
+ if source not in sources:
+  new_redirects.append(source+'  '+target+'  301!')
+  sources.add(source)
+redirect('/changelog','/updates/')
+redirect('/changelog/','/updates/')
+for f in files():
+ if not public(f):continue
+ soup=BeautifulSoup(Path(f).read_text(),'html.parser')
+ canonical=soup.find('link',rel='canonical')
+ if canonical and canonical.get('href')=='https://rebateatlas.org'+url(f):
+  redirect('/'+f,url(f))
+if new_redirects:
+ write('_redirects',redirects.rstrip()+'\n'+'\n'.join(new_redirects)+'\n')
 
 # Add every published, indexable, self-canonical page to the sitemap.
 sm=Path('sitemap.xml').read_text()
@@ -443,7 +521,7 @@ write('sitemap.xml',sm)
 
 # Keep the additional directories reachable without a redirect.
 t=Path('netlify.toml').read_text()
-for d in ['utilities','zip','methodology','updates','editorial-standards','metro','cities','hubs','heat-pump-rebates','insulation-rebates','solar-rebates','water-heater-rebates','battery-rebates','ev-charger-rebates','metros','locations']:
+for d in ['utilities','zip','methodology','updates','editorial-standards','metro','cities','hubs','heat-pump-rebates','insulation-rebates','solar-rebates','water-heater-rebates','battery-rebates','ev-charger-rebates','metros','locations','tracker/map']:
  if Path(d,'index.html').exists() and 'from = "/'+d+'"' not in t:
   t+='\n[[redirects]]\n  from = "/'+d+'"\n  to = "/'+d+'/index.html"\n  status = 200\n  force = true\n'
 write('netlify.toml',t)

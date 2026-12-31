@@ -351,6 +351,43 @@
       "states": [
         "PA"
       ]
+    },
+    {
+      "slug": "centerpoint-energy-minnesota",
+      "name": "CenterPoint Energy",
+      "states": [
+        "MN"
+      ]
+    },
+    {
+      "slug": "nicor-gas",
+      "name": "Nicor Gas",
+      "states": [
+        "IL"
+      ]
+    },
+    {
+      "slug": "oklahoma-natural-gas",
+      "name": "Oklahoma Natural Gas",
+      "states": [
+        "OK"
+      ]
+    },
+    {
+      "slug": "spire-missouri",
+      "name": "Spire Missouri",
+      "states": [
+        "MO"
+      ]
+    },
+    {
+      "slug": "washington-gas",
+      "name": "Washington Gas",
+      "states": [
+        "DC",
+        "MD",
+        "VA"
+      ]
     }
   ]
 }
