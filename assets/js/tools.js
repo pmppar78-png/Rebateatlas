@@ -131,16 +131,20 @@
   function partnerCTA(upgrades) {
     var solar = upgrades && upgrades.length && upgrades.every(function (u) { return u === 'solar'; });
     var html = '<div class="tool-cta"><p><strong>Getting quotes?</strong> Compare written quotes before you sign, and confirm rebate pre-approval first.</p><p>';
-    if (!upgrades || !upgrades.length || upgrades.indexOf('solar') !== -1) {
+    if (upgrades && upgrades.indexOf('solar') !== -1) {
       html += '<a class="tool-partner" href="https://www.energysage.com/" target="_blank" rel="sponsored noopener noreferrer">Compare solar and battery quotes on EnergySage</a> ';
     }
     if (!solar) {
-      html += '<a class="tool-partner" href="https://modernize.com" target="_blank" rel="sponsored noopener noreferrer">Find local contractors on Modernize</a> ';
+      html += '<a href="https://modernize.com" target="_blank" rel="noopener noreferrer">Find local contractors on Modernize</a> ';
       if (upgrades && upgrades.indexOf('smart thermostat') !== -1) {
         html += '<a class="tool-partner" href="https://www.ecobee.com/" target="_blank" rel="sponsored noopener noreferrer">Shop Ecobee thermostats</a> ';
       }
     }
-    html += '</p><p class="tool-note">Partner links may earn Rebate Atlas a commission. They do not change the rebate information above. <a href="/affiliate-disclosure">Affiliate disclosure</a>.</p></div>';
+    html += '</p>';
+    if (html.indexOf('tool-partner') !== -1) {
+      html += '<p class="tool-note">Partner links may earn Rebate Atlas a commission. They do not change the rebate information above. <a href="/affiliate-disclosure">Affiliate disclosure</a>.</p>';
+    }
+    html += '</div>';
     return html;
   }
 

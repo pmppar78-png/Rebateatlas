@@ -1102,13 +1102,13 @@
        "name": "Residential Energy Checkup",
        "amount": "Free home energy assessment",
        "eligible_items": "Home energy audit identifying efficiency improvement opportunities",
-       "url": "https://www.alabamapower.com/residential/energy-savings.html"
+       "url": "https://www.alabamapower.com/residential/save-money-and-energy.html"
       },
       {
        "name": "Appliance Rebate Program",
        "amount": "Varies; typical rebates $50-$300",
        "eligible_items": "ENERGY STAR certified heat pumps, water heaters, smart thermostats",
-       "url": "https://www.alabamapower.com/residential/energy-savings.html"
+       "url": "https://www.alabamapower.com/residential/save-money-and-energy.html"
       }
      ]
     },
@@ -1175,19 +1175,19 @@
        "name": "Entergy Solutions - HVAC Rebates",
        "amount": "Up to $500 for qualifying central AC or heat pump",
        "eligible_items": "High-efficiency central air conditioners, heat pumps, and ductless mini-splits meeting minimum efficiency requirements",
-       "url": "https://www.entergy-arkansas.com/your_home/save_money/"
+       "url": "https://www.adeq.state.ar.us/energy/"
       },
       {
        "name": "Entergy Solutions - Home Weatherization",
        "amount": "Up to $1,000 for qualifying improvements",
        "eligible_items": "Insulation, duct sealing, air sealing",
-       "url": "https://www.entergy-arkansas.com/your_home/save_money/"
+       "url": "https://www.adeq.state.ar.us/energy/"
       },
       {
        "name": "Low-Income Weatherization Program",
        "amount": "Free weatherization for qualifying customers",
        "eligible_items": "Comprehensive weatherization including insulation, air sealing, HVAC repair",
-       "url": "https://www.entergy-arkansas.com/your_home/save_money/"
+       "url": "https://www.adeq.state.ar.us/energy/"
       }
      ]
     },
@@ -1198,7 +1198,7 @@
        "name": "Residential Energy Efficiency Rebates",
        "amount": "Varies by measure; up to $400 for heat pumps",
        "eligible_items": "Central air conditioners, heat pumps, heat pump water heaters, smart thermostats",
-       "url": "https://www.swepco.com/save-money/"
+       "url": "https://www.swepco.com/savings/"
       }
      ]
     },
@@ -1254,19 +1254,19 @@
        "name": "Home Performance with ENERGY STAR",
        "amount": "Up to $2,500 in rebates for comprehensive improvements",
        "eligible_items": "Insulation, air sealing, duct sealing, HVAC upgrades, windows",
-       "url": "https://www.aps.com/residential/save-money-and-energy"
+       "url": "https://www.aps.com/"
       },
       {
        "name": "Cool Savings Rebate Program",
        "amount": "Up to $500 for qualifying AC/heat pump systems",
        "eligible_items": "High-efficiency air conditioners and heat pumps meeting minimum SEER2 requirements",
-       "url": "https://www.aps.com/residential/save-money-and-energy"
+       "url": "https://www.aps.com/"
       },
       {
        "name": "Shade Tree and Shade Screen Programs",
        "amount": "Free shade trees (up to 2) or discounted shade screens",
        "eligible_items": "Shade trees for eligible homes, exterior shade screens",
-       "url": "https://www.aps.com/residential/save-money-and-energy"
+       "url": "https://www.aps.com/"
       }
      ]
     },
@@ -1352,7 +1352,7 @@
      "administrator": "California Public Utilities Commission, implemented by PG&E, SCE, SDG&E, and SoCalGas",
      "amount": "Free energy efficiency upgrades for qualifying households",
      "eligible_items": "Weatherization (insulation, weatherstripping), lighting, refrigerators, HVAC maintenance, smart thermostats, and other energy-saving measures",
-     "url": "https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/demand-side-management/energy-savings-assistance"
+     "url": "https://www.cpuc.ca.gov/consumer-support/financial-assistance-savings-and-discounts"
     },
     {
      "name": "CaliforniaFIRST / PACE Programs",
@@ -1430,7 +1430,7 @@
        "name": "Power Your Drive (EV Charging)",
        "amount": "Reduced installation costs for EV charging in multi-family housing",
        "eligible_items": "EV charging infrastructure for multi-family residential properties",
-       "url": "https://www.sdge.com/residential/electric-vehicles"
+       "url": "https://www.sdge.com/residential/electric-vehicles/ev-incentives"
       }
      ]
     },
@@ -1441,7 +1441,7 @@
        "name": "Residential Rebates",
        "amount": "Varies; up to $1,000 for qualifying equipment",
        "eligible_items": "High-efficiency furnaces, tankless water heaters, smart thermostats, clothes washers",
-       "url": "https://www.socalgas.com/save-money-and-energy/rebates"
+       "url": "https://www.socalgas.com/savings/rebates-and-incentives"
       }
      ]
     }
@@ -1506,7 +1506,7 @@
        "name": "Home Insulation Rebate",
        "amount": "Up to $700 for attic insulation; up to $2,000 for comprehensive improvements",
        "eligible_items": "Attic insulation, wall insulation, air sealing, duct sealing",
-       "url": "https://co.my.xcelenergy.com/s/residential/home-insulation"
+       "url": "https://co.my.xcelenergy.com/s/residential"
       },
       {
        "name": "Refrigerator and Freezer Recycling",
@@ -1529,7 +1529,7 @@
        "name": "Residential Rebate Program",
        "amount": "Up to $1,000 for heat pumps; varies for other measures",
        "eligible_items": "Heat pumps, high-efficiency water heaters, smart thermostats, insulation",
-       "url": "https://www.csu.org/Pages/Residential-Rebates.aspx"
+       "url": "https://www.csu.org/rebates-incentives/"
       }
      ]
     },
@@ -1574,14 +1574,14 @@
      "administrator": "Eversource and United Illuminating (UI), through Energize CT",
      "amount": "Subsidized home energy audit for $50 (or free for income-qualifying households); includes free LED bulbs, water-saving devices, and air sealing",
      "eligible_items": "Home energy assessment, air sealing, duct sealing, LED lighting, pipe insulation, smart power strips, programmable thermostats",
-     "url": "https://energizect.com/your-home/solutions-list/home-energy-solutions"
+     "url": "https://www.energizect.com/your-home"
     },
     {
      "name": "Energize CT Heating and Cooling Rebates",
      "administrator": "Eversource and United Illuminating (UI), through Energize CT",
      "amount": "Up to $15,000 for ground source heat pumps; up to $3,000 for air source heat pumps; up to $750 for heat pump water heaters",
      "eligible_items": "Air source heat pumps, ductless mini-splits, ground source heat pumps, heat pump water heaters, high-efficiency boilers and furnaces",
-     "url": "https://energizect.com/your-home/solutions-list/heat-pumps"
+     "url": "https://www.energizect.com/your-home"
     },
     {
      "name": "Connecticut Green Bank Residential Programs",
@@ -1687,7 +1687,7 @@
      "administrator": "DCSEU (operated by Vermont Energy Investment Corporation - VEIC)",
      "amount": "Up to $2,500 for heat pumps, up to $3,500 for weatherization, $300-$750 for heat pump water heaters, $50-$200 for ENERGY STAR appliances",
      "eligible_items": "Heat pumps (ductless and ducted), insulation, air sealing, heat pump water heaters, smart thermostats, ENERGY STAR appliances, LED lighting",
-     "url": "https://www.dcseu.com/residential"
+     "url": "https://www.dcseu.com/homes"
     },
     {
      "name": "Solar for All",
@@ -1735,7 +1735,7 @@
        "name": "Washington Gas Residential Rebates",
        "amount": "Up to $500 for high-efficiency furnaces, $300 for water heaters, $50 for smart thermostats",
        "eligible_items": "High-efficiency natural gas furnaces, boilers, tankless water heaters, smart thermostats",
-       "url": "https://www.washingtongas.com/save-energy-money"
+       "url": "https://www.washingtongas.com/"
       }
      ]
     }
@@ -1887,7 +1887,7 @@
      "administrator": "Florida Department of Economic Opportunity, through community action agencies",
      "amount": "Average of approximately $5,000-$7,000 per home",
      "eligible_items": "Insulation, air sealing, HVAC repair/replacement, duct sealing, window film, solar screens, attic ventilation",
-     "url": "https://floridajobs.org/community-planning-and-development/community-services/weatherization-assistance-program"
+     "url": "https://floridajobs.org/"
     }
    ],
    "utilities": [
@@ -1921,19 +1921,19 @@
        "name": "Home Energy House Call",
        "amount": "Free in-home energy assessment with installation of free efficiency measures",
        "eligible_items": "Energy assessment plus free LED lighting, water heater wrap, faucet aerators, showerheads",
-       "url": "https://www.duke-energy.com/home/savings/florida"
+       "url": "https://www.duke-energy.com/"
       },
       {
        "name": "Residential HVAC Rebates",
        "amount": "Up to $467 for qualifying systems",
        "eligible_items": "High-efficiency central air conditioning systems and heat pumps",
-       "url": "https://www.duke-energy.com/home/savings/florida"
+       "url": "https://www.duke-energy.com/"
       },
       {
        "name": "Ceiling Insulation Rebate",
        "amount": "Up to $862 for qualifying improvements",
        "eligible_items": "Ceiling/attic insulation meeting minimum R-value requirements",
-       "url": "https://www.duke-energy.com/home/savings/florida"
+       "url": "https://www.duke-energy.com/"
       }
      ]
     },
@@ -1944,13 +1944,13 @@
        "name": "Conservation Rebate Programs",
        "amount": "Varies by measure; up to $477 for qualifying HVAC",
        "eligible_items": "High-efficiency air conditioning, ceiling insulation, duct repair, heat pump water heaters",
-       "url": "https://www.tampaelectric.com/save-energy/"
+       "url": "https://www.tampaelectric.com/"
       },
       {
        "name": "Free Energy Audit",
        "amount": "Free in-home energy assessment",
        "eligible_items": "Comprehensive home energy assessment with efficiency recommendations",
-       "url": "https://www.tampaelectric.com/save-energy/"
+       "url": "https://www.tampaelectric.com/"
       }
      ]
     },
@@ -2098,7 +2098,7 @@
      "administrator": "Hawaii Energy (administered by Leidos)",
      "amount": "$200-$1,500 depending on measure",
      "eligible_items": "Energy-efficient appliances, LED lighting, HVAC systems, heat pump water heaters, building envelope improvements",
-     "url": "https://www.hawaiienergy.com/residential"
+     "url": "https://www.hawaiienergy.com/"
     },
     {
      "name": "Heat Pump Water Heater Rebate",
@@ -2122,7 +2122,7 @@
        "name": "Battery Bonus Program",
        "amount": "Up to $850/kW for residential battery storage",
        "eligible_items": "Battery energy storage systems paired with solar PV",
-       "url": "https://www.hawaiianelectric.com/products-and-services/customer-renewable-programs/battery-bonus"
+       "url": "https://www.hawaiianelectric.com/products-and-services/customer-renewable-programs"
       },
       {
        "name": "Time-of-Use Rate Program",
@@ -2201,7 +2201,7 @@
        "name": "MidAmerican Energy HVAC Rebates",
        "amount": "$200-$1,200 depending on equipment type and efficiency",
        "eligible_items": "High-efficiency furnaces, central air conditioners, heat pumps, ductless mini-splits",
-       "url": "https://www.midamericanenergy.com/saving-at-home"
+       "url": "https://www.midamericanenergy.com/homecheck"
       }
      ]
     },
@@ -2422,7 +2422,7 @@
      "administrator": "Indiana Housing and Community Development Authority (IHCDA)",
      "amount": "Average of $7,669 per home",
      "eligible_items": "Insulation, air sealing, furnace repair or replacement, water heater replacement, window and door repair",
-     "url": "https://www.in.gov/ihcda/homeowners-and-renters/weatherization/"
+     "url": "https://www.in.gov/ihcda/"
     },
     {
      "name": "Energizing Indiana (Successor Programs)",
@@ -2440,7 +2440,7 @@
        "name": "Duke Energy Home Energy Efficiency Programs",
        "amount": "$25-$1,200 depending on measure",
        "eligible_items": "Smart thermostats, HVAC tune-ups, heat pumps, insulation, air sealing",
-       "url": "https://www.duke-energy.com/home/savings/heating-cooling"
+       "url": "https://www.duke-energy.com/"
       },
       {
        "name": "Duke Energy Residential Smart Saver Program",
@@ -2468,7 +2468,7 @@
        "name": "CenterPoint Energy Efficiency Rebates",
        "amount": "$50-$800 depending on measure",
        "eligible_items": "High-efficiency furnaces, heat pumps, insulation, smart thermostats, water heaters",
-       "url": "https://www.centerpointenergy.com/en-us/residential/save-energy-money/rebates-and-programs"
+       "url": "https://www.centerpointenergy.com/"
       }
      ]
     }
@@ -2530,7 +2530,7 @@
        "name": "Kansas Gas Service Energy Efficiency Rebates",
        "amount": "$50-$400 depending on measure",
        "eligible_items": "High-efficiency furnaces, water heaters, smart thermostats, insulation",
-       "url": "https://www.kansasgasservice.com/savings-tips/"
+       "url": "https://www.kansasgasservice.com/"
       }
      ]
     },
@@ -2575,7 +2575,7 @@
      "administrator": "Kentucky Housing Corporation / Community Action Kentucky",
      "amount": "Average of $7,000+ per home",
      "eligible_items": "Insulation, air sealing, furnace repair and replacement, duct sealing, window and door repairs, water heater replacement",
-     "url": "https://www.kyhousing.org/Programs/Pages/Weatherization.aspx"
+     "url": "https://www.kyhousing.org/"
     },
     {
      "name": "TVA EnergyRight Residential Solutions (for TVA-served areas)",
@@ -2593,13 +2593,13 @@
        "name": "LG&E/KU WeCare Home Energy Assistance",
        "amount": "Free energy efficiency improvements for income-qualified customers",
        "eligible_items": "Insulation, air sealing, LED lighting, smart thermostats, HVAC tune-ups for qualifying low-income households",
-       "url": "https://lge-ku.com/residential/wecare"
+       "url": "https://lge-ku.com/"
       },
       {
        "name": "LG&E/KU Demand Conservation Program",
        "amount": "Monthly bill credits for participation",
        "eligible_items": "Smart thermostat demand response program for central air conditioning and heat pump customers",
-       "url": "https://lge-ku.com/residential/save-energy-money"
+       "url": "https://lge-ku.com/"
       }
      ]
     },
@@ -2742,7 +2742,7 @@
      "administrator": "Mass Save partner utilities and participating lenders",
      "amount": "0% interest loans up to $50,000 with terms up to 7 years",
      "eligible_items": "Insulation, HVAC systems, heat pumps, windows, water heaters, solar thermal, and other qualifying energy improvements",
-     "url": "https://www.masssave.com/residential/rebates-and-incentives/heat-loan-program"
+     "url": "https://www.masssave.com/residential"
     },
     {
      "name": "Massachusetts Weatherization Assistance Program",
@@ -2760,19 +2760,19 @@
        "name": "Mass Save Residential Rebates (Eversource)",
        "amount": "$50-$10,000+ depending on measure and income eligibility",
        "eligible_items": "Heat pumps, insulation, air sealing, smart thermostats, ENERGY STAR appliances, heat pump water heaters",
-       "url": "https://www.masssave.com/residential/rebates-and-incentives"
+       "url": "https://www.masssave.com/residential"
       },
       {
        "name": "Mass Save Home Energy Assessment",
        "amount": "Free (no-cost home energy assessment)",
        "eligible_items": "Comprehensive home energy assessment including blower door testing and thermal imaging",
-       "url": "https://www.masssave.com/residential/home-energy-assessments"
+       "url": "https://www.masssave.com/residential"
       },
       {
        "name": "ConnectedSolutions Demand Response",
        "amount": "Up to $1,500/year for battery storage participation; thermostat and EV programs also available",
        "eligible_items": "Battery storage systems, smart thermostats, EV chargers enrolled in demand response",
-       "url": "https://www.masssave.com/residential/rebates-and-incentives/connected-solutions"
+       "url": "https://www.masssave.com/residential"
       }
      ]
     },
@@ -2783,7 +2783,7 @@
        "name": "Mass Save Residential Rebates (National Grid)",
        "amount": "$50-$10,000+ depending on measure and income eligibility",
        "eligible_items": "Heat pumps, insulation, air sealing, smart thermostats, ENERGY STAR appliances, heat pump water heaters",
-       "url": "https://www.masssave.com/residential/rebates-and-incentives"
+       "url": "https://www.masssave.com/residential"
       },
       {
        "name": "National Grid ConnectedSolutions",
@@ -2800,7 +2800,7 @@
        "name": "Mass Save Residential Rebates (Unitil)",
        "amount": "$50-$10,000+ depending on measure",
        "eligible_items": "Heat pumps, insulation, air sealing, smart thermostats, appliances, weatherization",
-       "url": "https://www.masssave.com/residential/rebates-and-incentives"
+       "url": "https://www.masssave.com/residential"
       }
      ]
     }
@@ -2838,21 +2838,21 @@
      "administrator": "Maryland utilities (BGE, Pepco, Delmarva, SMECO, PE) under PSC oversight",
      "amount": "Varies by utility and measure: $100-$3,000+",
      "eligible_items": "HVAC systems, heat pumps, insulation, air sealing, smart thermostats, appliances, lighting, home energy audits",
-     "url": "https://energy.maryland.gov/Pages/Incentives/empower.aspx"
+     "url": "https://energy.maryland.gov/"
     },
     {
      "name": "Maryland Weatherization Assistance Program",
      "administrator": "Maryland Department of Housing and Community Development",
      "amount": "Average of $8,000+ per home",
      "eligible_items": "Insulation, air sealing, HVAC repair and replacement, health and safety improvements",
-     "url": "https://dhcd.maryland.gov/Residents/Pages/wap/default.aspx"
+     "url": "https://dhcd.maryland.gov/"
     },
     {
      "name": "Maryland HEAT Loan Program",
      "administrator": "Maryland Energy Administration with Maryland Clean Energy Center",
      "amount": "Low-interest loans (below market rate) up to $20,000 for energy efficiency improvements",
      "eligible_items": "HVAC systems, insulation, windows, doors, heat pumps, solar thermal, geothermal",
-     "url": "https://energy.maryland.gov/residential/Pages/incentives/MEHeatLoan.aspx"
+     "url": "https://energy.maryland.gov/"
     }
    ],
    "utilities": [
@@ -3019,14 +3019,14 @@
      "administrator": "Michigan Saves (green bank)",
      "amount": "Low-interest loans from $1,000 to $50,000 for energy improvements",
      "eligible_items": "Solar PV, heat pumps, insulation, windows, HVAC systems, geothermal, battery storage, EV chargers",
-     "url": "https://michigansaves.org/residential/"
+     "url": "https://michigansaves.org/"
     },
     {
      "name": "Michigan Weatherization Assistance Program",
      "administrator": "Michigan Department of Health and Human Services / Community Action Agencies",
      "amount": "Average of $7,500+ per home",
      "eligible_items": "Insulation, air sealing, furnace repair and replacement, water heater replacement, health and safety improvements",
-     "url": "https://www.michigan.gov/mdhhs/assistance-programs/energy/weatherization"
+     "url": "https://www.michigan.gov/egle/about/organization/materials-management/energy"
     }
    ],
    "utilities": [
@@ -3043,13 +3043,13 @@
        "name": "DTE Home Energy Consultation",
        "amount": "Free in-home energy assessment with free efficiency products installed",
        "eligible_items": "LED bulbs, smart power strips, faucet aerators, pipe insulation, programmable thermostats",
-       "url": "https://www.dteenergy.com/us/en/residential/save-money-energy/home-energy-consultation.html"
+       "url": "https://www.dteenergy.com/us/en/residential/save-money-energy.html"
       },
       {
        "name": "DTE Income-Qualified Home Energy Services",
        "amount": "Free comprehensive energy efficiency improvements for qualifying households",
        "eligible_items": "Insulation, air sealing, HVAC upgrades, appliance replacement, LED lighting for income-qualified customers",
-       "url": "https://www.dteenergy.com/us/en/residential/save-money-energy/income-qualified.html"
+       "url": "https://www.dteenergy.com/us/en/residential/save-money-energy.html"
       }
      ]
     },
@@ -3125,7 +3125,7 @@
      "administrator": "Minnesota Housing Finance Agency",
      "amount": "Low-interest loans up to $50,000 for home improvements including energy efficiency",
      "eligible_items": "Energy efficiency improvements, HVAC systems, windows, insulation, solar PV, and other home improvements",
-     "url": "https://www.mnhousing.gov/sites/np/fixup"
+     "url": "https://www.mnhousing.gov/"
     }
    ],
    "utilities": [
@@ -3136,7 +3136,7 @@
        "name": "Xcel Energy Home Energy Squad",
        "amount": "$50-$100 for a comprehensive visit; free for income-qualified customers. Includes direct installation of efficiency measures.",
        "eligible_items": "LED lighting, programmable thermostats, insulation assessment, blower door testing, water heater blankets, showerheads",
-       "url": "https://www.xcelenergy.com/programs_and_rebates/residential_programs_and_rebates/home_energy_squad"
+       "url": "https://www.xcelenergy.com/programs_and_rebates/residential_programs_and_rebates/heating_and_cooling"
       },
       {
        "name": "Xcel Energy Residential Heating and Cooling Rebates",
@@ -3159,13 +3159,13 @@
        "name": "CenterPoint Energy Home Energy Rebates",
        "amount": "$50-$1,500 depending on measure",
        "eligible_items": "High-efficiency furnaces, boilers, water heaters, insulation, air sealing, smart thermostats",
-       "url": "https://www.centerpointenergy.com/en-us/residential/save-energy-money/rebates-and-programs"
+       "url": "https://www.centerpointenergy.com/"
       },
       {
        "name": "CenterPoint Energy Home Energy Squad (co-delivered with Xcel)",
        "amount": "$50-$100 for comprehensive visit; free for income-qualified",
        "eligible_items": "Direct install of efficiency measures, energy assessment, insulation recommendations",
-       "url": "https://www.centerpointenergy.com/en-us/residential/save-energy-money"
+       "url": "https://www.centerpointenergy.com/"
       }
      ]
     },
@@ -3231,13 +3231,13 @@
        "name": "Ameren Missouri Home Energy Analysis",
        "amount": "Free online assessment; $25 in-home assessment with direct install of efficiency products",
        "eligible_items": "Comprehensive energy assessment, LED bulbs, smart power strips, faucet aerators, showerheads",
-       "url": "https://www.ameren.com/missouri/residential/energy-efficiency/home-energy-analysis"
+       "url": "https://energy.mo.gov/"
       },
       {
        "name": "Ameren Missouri Income-Eligible Program",
        "amount": "Free comprehensive energy efficiency improvements",
        "eligible_items": "Insulation, air sealing, HVAC repair/replacement, appliance replacement for income-qualified customers",
-       "url": "https://www.ameren.com/missouri/residential/energy-efficiency/income-eligible"
+       "url": "https://energy.mo.gov/"
       }
      ]
     },
@@ -3265,7 +3265,7 @@
        "name": "Spire Energy Efficiency Rebates",
        "amount": "$50-$600 depending on measure",
        "eligible_items": "High-efficiency furnaces, boilers, water heaters, smart thermostats, insulation",
-       "url": "https://www.spireenergy.com/rebates-energy-savings"
+       "url": "https://www.spireenergy.com/"
       }
      ]
     }
@@ -3299,7 +3299,7 @@
      "administrator": "Mississippi Department of Human Services / Community Action Agencies",
      "amount": "Average of $7,000+ per home",
      "eligible_items": "Insulation, air sealing, HVAC repair and replacement, duct sealing, window and door repairs",
-     "url": "https://www.mdhs.ms.gov/community-services/weatherization/"
+     "url": "https://www.mdhs.ms.gov/community-services/"
     }
    ],
    "utilities": [
@@ -3327,7 +3327,7 @@
        "name": "Mississippi Power Residential Energy Efficiency Programs",
        "amount": "$25-$400 depending on measure",
        "eligible_items": "HVAC tune-ups, duct sealing, insulation, LED lighting, smart thermostats",
-       "url": "https://www.mississippipower.com/residential/save-money-energy/"
+       "url": "https://www.mississippipower.com/"
       }
      ]
     },
@@ -3371,15 +3371,13 @@
      "name": "Montana Weatherization Assistance Program",
      "administrator": "Montana Department of Public Health and Human Services / Human Resource Development Councils",
      "amount": "Average of $7,000+ per home",
-     "eligible_items": "Insulation, air sealing, furnace repair and replacement, duct sealing, window and door repairs, water heater replacement",
-     "url": "https://dphhs.mt.gov/hcsd/weatherization"
+     "eligible_items": "Insulation, air sealing, furnace repair and replacement, duct sealing, window and door repairs, water heater replacement"
     },
     {
      "name": "Montana Alternative Energy Revolving Loan Program",
      "administrator": "Montana Department of Environmental Quality",
      "amount": "Low-interest loans up to $40,000 for residential projects",
-     "eligible_items": "Solar PV, solar thermal, wind, geothermal, biomass, and energy efficiency improvements",
-     "url": "https://deq.mt.gov/energy/renewableenergy/altenergyloans"
+     "eligible_items": "Solar PV, solar thermal, wind, geothermal, biomass, and energy efficiency improvements"
     }
    ],
    "utilities": [
@@ -3390,19 +3388,19 @@
        "name": "NorthWestern Energy E+ Home Rebates",
        "amount": "$50-$1,500 depending on measure",
        "eligible_items": "Insulation, air sealing, heat pumps, smart thermostats, ENERGY STAR windows, high-efficiency furnaces, water heaters",
-       "url": "https://www.northwesternenergy.com/save-energy-money/rebates-programs/residential"
+       "url": "https://www.northwesternenergy.com/"
       },
       {
        "name": "NorthWestern Energy Net Metering Program",
        "amount": "Monthly retail-rate credits for excess solar or wind generation",
        "eligible_items": "Solar PV, wind, and qualifying renewable energy systems up to 50 kW",
-       "url": "https://www.northwesternenergy.com/renewable-energy/net-metering"
+       "url": "https://www.northwesternenergy.com/"
       },
       {
        "name": "NorthWestern Energy Low-Income Weatherization",
        "amount": "Free weatherization for income-qualified customers",
        "eligible_items": "Insulation, air sealing, furnace repair, LED lighting for qualifying low-income households",
-       "url": "https://www.northwesternenergy.com/save-energy-money/rebates-programs/residential"
+       "url": "https://www.northwesternenergy.com/"
       }
      ]
     },
@@ -3413,7 +3411,7 @@
        "name": "Montana-Dakota Utilities Energy Efficiency Rebates",
        "amount": "$50-$500 depending on measure",
        "eligible_items": "High-efficiency furnaces, boilers, water heaters, smart thermostats, insulation",
-       "url": "https://www.montana-dakota.com/save-energy/rebates"
+       "url": "https://www.montana-dakota.com/"
       }
      ]
     },
@@ -3539,7 +3537,7 @@
      "administrator": "North Dakota Division of Community Services",
      "amount": "Average expenditure of approximately $7,000 per home",
      "eligible_items": "Insulation, air sealing, heating system repair or replacement, windows, doors",
-     "url": "https://www.communityservices.nd.gov/energy/weatherization/"
+     "url": "https://www.communityservices.nd.gov/"
     }
    ],
    "utilities": [
@@ -3567,7 +3565,7 @@
        "name": "MDU Residential Energy Efficiency Rebates",
        "amount": "Up to $500 for high-efficiency furnaces, $200 for water heaters, $50 for smart thermostats",
        "eligible_items": "High-efficiency natural gas furnaces, water heaters, smart thermostats, insulation",
-       "url": "https://www.montana-dakota.com/save-energy-money"
+       "url": "https://www.montana-dakota.com/"
       }
      ]
     },
@@ -3612,14 +3610,14 @@
      "administrator": "Nebraska Energy Office",
      "amount": "Low-interest loans (5% or below) up to $100,000 for residential projects",
      "eligible_items": "Energy efficiency improvements, insulation, HVAC upgrades, solar panels, geothermal systems, windows",
-     "url": "https://neo.ne.gov/programs/loans/loans.html"
+     "url": "https://neo.ne.gov/"
     },
     {
      "name": "Weatherization Assistance Program",
      "administrator": "Nebraska Energy Office",
      "amount": "Average expenditure of approximately $7,500 per home",
      "eligible_items": "Insulation, air sealing, heating/cooling system repair or replacement, window and door improvements",
-     "url": "https://neo.ne.gov/programs/wx/weatherization.html"
+     "url": "https://neo.ne.gov/"
     }
    ],
    "utilities": [
@@ -3630,13 +3628,13 @@
        "name": "Residential Efficiency Rebates",
        "amount": "Up to $1,000 for HVAC, $500 for insulation, $100 for smart thermostats",
        "eligible_items": "High-efficiency HVAC systems, insulation, air sealing, smart thermostats, ENERGY STAR appliances",
-       "url": "https://www.oppd.com/residential/save-energy-money/"
+       "url": "https://www.oppd.com/"
       },
       {
        "name": "Home Energy Audit",
        "amount": "Free or reduced-cost home energy assessment",
        "eligible_items": "Comprehensive home energy evaluation identifying savings opportunities",
-       "url": "https://www.oppd.com/residential/save-energy-money/"
+       "url": "https://www.oppd.com/"
       }
      ]
     },
@@ -3647,13 +3645,13 @@
        "name": "Sustainable Energy Program (SEP)",
        "amount": "Up to $600 for HVAC, $250 for insulation, $50 for smart thermostats",
        "eligible_items": "High-efficiency heat pumps, central air conditioners, insulation, smart thermostats",
-       "url": "https://www.les.com/efficiency-programs"
+       "url": "https://www.les.com/"
       },
       {
        "name": "LES Home Energy Audit",
        "amount": "Free home energy assessment",
        "eligible_items": "Home energy audit identifying efficiency improvement opportunities",
-       "url": "https://www.les.com/efficiency-programs"
+       "url": "https://www.les.com/"
       }
      ]
     },
@@ -3664,7 +3662,7 @@
        "name": "EnergyWise Residential Rebates",
        "amount": "Varies by measure; up to $500 for qualifying equipment",
        "eligible_items": "High-efficiency HVAC systems, water heaters, insulation",
-       "url": "https://www.nppd.com/save-energy"
+       "url": "https://www.nppd.com/"
       }
      ]
     }
@@ -3722,13 +3720,13 @@
        "name": "NHSaves Home Performance with ENERGY STAR",
        "amount": "Up to 50% of project cost, up to $4,000 for weatherization improvements",
        "eligible_items": "Insulation, air sealing, duct sealing, heating system upgrades following a home energy audit",
-       "url": "https://nhsaves.com/residential/home-improvements/"
+       "url": "https://nhsaves.com/residential/heating-cooling/"
       },
       {
        "name": "NHSaves Appliance Rebates",
        "amount": "$50-$750 depending on appliance type",
        "eligible_items": "Heat pump water heaters, smart thermostats, ENERGY STAR dryers, dehumidifiers",
-       "url": "https://nhsaves.com/residential/appliances-electronics/"
+       "url": "https://nhsaves.com/residential/heating-cooling/"
       }
      ]
     },
@@ -3788,14 +3786,14 @@
      "administrator": "New Jersey Board of Public Utilities / TRC (program administrator)",
      "amount": "Up to $1,000 for heat pumps, $500-$1,000 for HVAC upgrades, $250-$500 for insulation",
      "eligible_items": "High-efficiency HVAC systems, heat pumps, insulation, air sealing, duct sealing, ENERGY STAR windows",
-     "url": "https://njcleanenergy.com/residential/programs/programs"
+     "url": "https://njcleanenergy.com/"
     },
     {
      "name": "Successor Solar Incentive Program (SuSI) / ADI",
      "administrator": "New Jersey Board of Public Utilities",
      "amount": "Fixed incentive payments per kWh of solar generation for 15 years (Administratively Determined Incentive)",
      "eligible_items": "Residential rooftop solar photovoltaic systems",
-     "url": "https://njcleanenergy.com/renewable-energy/programs/susi-program"
+     "url": "https://njcleanenergy.com/"
     },
     {
      "name": "Whole-House Pilot Program",
@@ -3875,7 +3873,7 @@
      "administrator": "New Mexico Mortgage Finance Authority (MFA)",
      "amount": "Average expenditure of approximately $7,000 per home",
      "eligible_items": "Insulation, air sealing, heating system repair or replacement, windows, doors",
-     "url": "https://housingnm.org/find-housing/weatherization"
+     "url": "https://housingnm.org/"
     }
    ],
    "utilities": [
@@ -3903,7 +3901,7 @@
        "name": "Residential Energy Efficiency Rebates",
        "amount": "Up to $600 for HVAC, $300 for insulation, $75 for smart thermostats",
        "eligible_items": "High-efficiency HVAC systems, insulation, duct sealing, smart thermostats",
-       "url": "https://www.epelectric.com/save-energy-money/new-mexico"
+       "url": "https://www.epelectric.com/"
       }
      ]
     },
@@ -3959,7 +3957,7 @@
      "administrator": "Nevada Housing Division",
      "amount": "Average expenditure of approximately $7,500 per home",
      "eligible_items": "Insulation, air sealing, heating/cooling system repair or replacement, windows, doors",
-     "url": "https://housing.nv.gov/programs/WAP/"
+     "url": "https://housing.nv.gov/"
     }
    ],
    "utilities": [
@@ -4128,14 +4126,14 @@
      "administrator": "Ohio Development Services Agency",
      "amount": "Average expenditure of approximately $7,200 per home",
      "eligible_items": "Insulation, air sealing, heating system repair or replacement, windows, doors, health and safety improvements",
-     "url": "https://development.ohio.gov/individual/energy-assistance/home-weatherization-assistance-program"
+     "url": "https://www.energy.gov/cmei/scep/wap/weatherization-assistance-program"
     },
     {
      "name": "Home Energy Assistance Program (HEAP)",
      "administrator": "Ohio Development Services Agency",
      "amount": "One-time assistance payment varies by household size and income",
      "eligible_items": "Heating and cooling bill assistance for income-qualifying households",
-     "url": "https://development.ohio.gov/individual/energy-assistance/heap"
+     "url": "https://www.energy.gov/cmei/scep/wap/weatherization-assistance-program"
     }
    ],
    "utilities": [
@@ -4223,13 +4221,13 @@
        "name": "OG&E Residential Rebates",
        "amount": "Up to $500 for heat pumps, $200 for smart thermostats, $250 for insulation",
        "eligible_items": "High-efficiency heat pumps, central air conditioners, smart thermostats, insulation, duct sealing",
-       "url": "https://oge.com/residential-customers/save-energy-money"
+       "url": "https://oge.com/"
       },
       {
        "name": "OG&E Home Energy Efficiency Audit",
        "amount": "Free online home energy assessment",
        "eligible_items": "Home energy evaluation identifying savings opportunities",
-       "url": "https://oge.com/residential-customers/save-energy-money"
+       "url": "https://oge.com/"
       }
      ]
     },
@@ -4251,7 +4249,7 @@
        "name": "Residential Efficiency Rebates",
        "amount": "Up to $400 for high-efficiency furnaces, $200 for water heaters",
        "eligible_items": "High-efficiency natural gas furnaces, tankless water heaters, smart thermostats",
-       "url": "https://www.oklahomanaturalgas.com/save-money-energy"
+       "url": "https://www.oklahomanaturalgas.com/"
       }
      ]
     }
@@ -4303,7 +4301,7 @@
      "administrator": "Oregon Housing and Community Services",
      "amount": "Average expenditure of approximately $8,000 per home",
      "eligible_items": "Insulation, air sealing, heating system repair or replacement, windows, doors",
-     "url": "https://www.oregon.gov/ohcs/energy-weatherization/pages/weatherization-programs.aspx"
+     "url": "https://www.oregon.gov/energy/incentives/pages/default.aspx"
     }
    ],
    "utilities": [
@@ -4415,7 +4413,7 @@
        "name": "PPL Residential Rebate Programs",
        "amount": "Up to $500 for heat pumps, $300 for insulation, $100 for smart thermostats",
        "eligible_items": "High-efficiency HVAC, heat pumps, heat pump water heaters, smart thermostats, insulation",
-       "url": "https://www.pplelectric.com/save-energy-and-money/for-your-home.aspx"
+       "url": "https://www.pplelectric.com/"
       }
      ]
     },
@@ -4460,21 +4458,21 @@
      "administrator": "RI Energy / Rhode Island Energy Efficiency Resource Management Council",
      "amount": "Up to $2,000 for heat pumps, up to $4,000 for weatherization, $50-$750 for ENERGY STAR appliances",
      "eligible_items": "Heat pumps (ductless and ducted), insulation, air sealing, smart thermostats, ENERGY STAR appliances, heat pump water heaters, windows",
-     "url": "https://www.rienergy.com/RI-Home/Energy-Saving-Programs"
+     "url": "https://www.rienergy.com/"
     },
     {
      "name": "Renewable Energy Growth Program",
      "administrator": "RI Energy / Rhode Island Office of Energy Resources",
      "amount": "Fixed per-kWh compensation above retail rate for 20 years (rate varies by project class and year)",
      "eligible_items": "Small-scale solar (up to 25 kW for residential), wind, and other renewable energy systems",
-     "url": "https://www.rienergy.com/RI-Home/Renewable-Energy/Renewable-Energy-Growth"
+     "url": "https://www.rienergy.com/"
     },
     {
      "name": "Weatherization Assistance Program",
      "administrator": "Rhode Island Department of Human Services",
      "amount": "Average expenditure of approximately $8,500 per home",
      "eligible_items": "Insulation, air sealing, heating system repair or replacement, windows, doors",
-     "url": "https://dhs.ri.gov/programs-and-services/energy-assistance-programs/weatherization-assistance-program"
+     "url": "https://dhs.ri.gov/"
     }
    ],
    "utilities": [
@@ -4485,19 +4483,19 @@
        "name": "EnergyWise Home Energy Assessment",
        "amount": "Free or reduced-cost ($25) comprehensive home energy assessment with direct-install measures",
        "eligible_items": "Home energy audit including free LED bulbs, smart power strips, low-flow showerheads, and faucet aerators. Identifies opportunities for weatherization and HVAC upgrades.",
-       "url": "https://www.rienergy.com/RI-Home/Energy-Saving-Programs/EnergyWise"
+       "url": "https://www.rienergy.com/"
       },
       {
        "name": "Heat Pump Rebates",
        "amount": "Up to $2,000 per system for qualifying air-source heat pumps",
        "eligible_items": "ENERGY STAR certified ductless mini-split and ducted heat pump systems",
-       "url": "https://www.rienergy.com/RI-Home/Energy-Saving-Programs"
+       "url": "https://www.rienergy.com/"
       },
       {
        "name": "Appliance Rebates",
        "amount": "$50-$750 depending on appliance type",
        "eligible_items": "Heat pump water heaters, smart thermostats, ENERGY STAR dehumidifiers, ENERGY STAR dryers",
-       "url": "https://www.rienergy.com/RI-Home/Energy-Saving-Programs"
+       "url": "https://www.rienergy.com/"
       }
      ]
     },
@@ -4527,7 +4525,7 @@
    "hear_label": "Not listed as launched",
    "hear_note": "",
    "state_energy_office": "South Carolina Office of Regulatory Staff - Energy Office",
-   "state_energy_office_url": "https://ors.sc.gov/energy-office",
+   "state_energy_office_url": "https://ors.sc.gov/",
    "ami_examples_family4": [
     {
      "area": "Richland County (Columbia)",
@@ -4546,7 +4544,7 @@
      "administrator": "South Carolina Office of Economic Opportunity",
      "amount": "Average expenditure of approximately $7,000 per home",
      "eligible_items": "Insulation, air sealing, heating/cooling system repair or replacement, windows, doors",
-     "url": "https://ors.sc.gov/energy-office"
+     "url": "https://ors.sc.gov/"
     }
    ],
    "utilities": [
@@ -4662,7 +4660,7 @@
        "name": "Residential Energy Efficiency Rebates",
        "amount": "Varies by measure",
        "eligible_items": "High-efficiency HVAC, insulation, ENERGY STAR appliances",
-       "url": "https://www.midamericanenergy.com/savings-and-efficiency"
+       "url": "https://www.midamericanenergy.com/"
       }
      ]
     }
@@ -4746,7 +4744,7 @@
        "name": "TVA EnergyRight Rebates",
        "amount": "Up to $1,500 for heat pumps, $500 for insulation",
        "eligible_items": "Heat pumps, insulation, air sealing, duct sealing, smart thermostats, ENERGY STAR appliances",
-       "url": "https://www.kub.org/save-energy-and-money"
+       "url": "https://www.kub.org/"
       }
      ]
     }
@@ -4816,7 +4814,7 @@
        "name": "CenterPoint Hard-to-Reach and Standard Offer Programs",
        "amount": "Up to $500 for HVAC, $300 for insulation, free weatherization for income-qualifying",
        "eligible_items": "High-efficiency HVAC, insulation, duct sealing, smart thermostats; enhanced measures for income-qualifying customers",
-       "url": "https://www.centerpointenergy.com/en-us/residential/save-energy-money"
+       "url": "https://www.centerpointenergy.com/"
       }
      ]
     },
@@ -4833,13 +4831,13 @@
        "name": "Austin Energy Solar Rebate",
        "amount": "Per-watt rebate varying by income level; up to $2,500 for standard, higher for income-qualifying",
        "eligible_items": "Residential rooftop solar photovoltaic systems",
-       "url": "https://savings.austinenergy.com/rebates/residential/offerings/solar/solar-photovoltaics-res/"
+       "url": "https://savings.austinenergy.com/rebates/residential/"
       },
       {
        "name": "Austin Energy Value of Solar Tariff",
        "amount": "Credit at a value-of-solar rate for excess generation (approximately $0.097/kWh, varies annually)",
        "eligible_items": "Residential solar PV systems connected to the Austin Energy grid",
-       "url": "https://savings.austinenergy.com/rebates/residential/offerings/solar/solar-photovoltaics-res/"
+       "url": "https://savings.austinenergy.com/rebates/residential/"
       }
      ]
     }
@@ -4877,7 +4875,7 @@
      "administrator": "Utah Department of Workforce Services - Housing and Community Development Division",
      "amount": "Average expenditure of approximately $7,000 per home",
      "eligible_items": "Insulation, air sealing, heating system repair or replacement, windows, doors",
-     "url": "https://jobs.utah.gov/housing/scso/seal/weatherization.html"
+     "url": "https://jobs.utah.gov/"
     }
    ],
    "utilities": [
@@ -4888,13 +4886,13 @@
        "name": "Wattsmart Residential Rebates",
        "amount": "Up to $1,400 for heat pumps, $300 for insulation, $100 for smart thermostats, $300 for heat pump water heaters",
        "eligible_items": "High-efficiency heat pumps, central air conditioners, insulation, smart thermostats, heat pump water heaters, ENERGY STAR windows",
-       "url": "https://www.rockymountainpower.net/savings-energy-choices/home/utah.html"
+       "url": "https://www.rockymountainpower.net/savings-energy-choices/home.html"
       },
       {
        "name": "Home Energy Savings Program",
        "amount": "Free home energy assessment",
        "eligible_items": "Comprehensive home energy evaluation with recommendations and free direct-install measures",
-       "url": "https://www.rockymountainpower.net/savings-energy-choices/home/utah.html"
+       "url": "https://www.rockymountainpower.net/savings-energy-choices/home.html"
       }
      ]
     },
@@ -4977,7 +4975,7 @@
        "name": "Dominion Energy Home Energy Assessment",
        "amount": "Free in-home or online energy assessment",
        "eligible_items": "Comprehensive home energy evaluation with recommendations and free direct-install measures (LEDs, water-saving devices)",
-       "url": "https://www.dominionenergy.com/virginia/save-energy/home-energy-assessment"
+       "url": "https://www.dominionenergy.com/virginia/save-energy"
       },
       {
        "name": "Dominion Energy Income-Qualified Programs",
@@ -5005,7 +5003,7 @@
        "name": "Residential Rebate Programs",
        "amount": "Up to $300 for high-efficiency furnaces, $200 for water heaters, $50 for smart thermostats",
        "eligible_items": "High-efficiency natural gas furnaces, tankless water heaters, smart thermostats",
-       "url": "https://www.washingtongas.com/save-energy-money"
+       "url": "https://www.washingtongas.com/"
       }
      ]
     }
@@ -5084,7 +5082,7 @@
        "name": "Residential Efficiency Programs",
        "amount": "Varies; coordinates with Efficiency Vermont rebates",
        "eligible_items": "Heat pumps, insulation, ENERGY STAR appliances, heat pump water heaters",
-       "url": "https://vermontelectric.coop/programs-services"
+       "url": "https://vermontelectric.coop/"
       }
      ]
     },
@@ -5095,7 +5093,7 @@
        "name": "BED Residential Rebates",
        "amount": "Additional incentives beyond Efficiency Vermont, varies by measure",
        "eligible_items": "Heat pumps, heat pump water heaters, insulation, weatherization, EV chargers",
-       "url": "https://www.burlingtonelectric.com/save-energy"
+       "url": "https://www.burlingtonelectric.com/"
       }
      ]
     }
@@ -5168,7 +5166,7 @@
        "name": "Seattle City Light HomeWise Weatherization",
        "amount": "Free weatherization improvements for income-qualifying customers (up to full cost of improvements)",
        "eligible_items": "Insulation, air sealing, duct sealing, lighting upgrades, and other energy efficiency measures for income-qualifying households",
-       "url": "https://www.seattle.gov/city-light/residential-services/home-energy-solutions/homewise-weatherization"
+       "url": "https://www.seattle.gov/city-light/residential-services/home-energy-solutions"
       },
       {
        "name": "Seattle City Light Rebates",
@@ -5185,7 +5183,7 @@
        "name": "Tacoma Power Residential Rebates",
        "amount": "Up to $1,500 for heat pumps, $500 for insulation, $100 for smart thermostats",
        "eligible_items": "Heat pumps, insulation, air sealing, duct sealing, heat pump water heaters, smart thermostats",
-       "url": "https://www.mytpu.org/save-money-energy/"
+       "url": "https://www.mytpu.org/"
       }
      ]
     }
@@ -5237,7 +5235,7 @@
      "administrator": "Wisconsin Department of Administration - Division of Energy, Housing and Community Resources",
      "amount": "Average expenditure of approximately $7,500 per home",
      "eligible_items": "Insulation, air sealing, heating system repair or replacement, windows, doors, health and safety improvements",
-     "url": "https://doa.wi.gov/Pages/LocalGovtsGrants/Weatherization-for-Renters-and-Homeowners.aspx"
+     "url": "https://doa.wi.gov/"
     }
    ],
    "utilities": [
@@ -5254,7 +5252,7 @@
        "name": "WE Energies Income-Qualified Programs",
        "amount": "Free energy efficiency improvements for income-qualifying customers",
        "eligible_items": "Insulation, air sealing, lighting, appliance replacement for income-qualifying households",
-       "url": "https://www.we-energies.com/home/save-energy/"
+       "url": "https://www.we-energies.com/"
       }
      ]
     },
@@ -5282,7 +5280,7 @@
        "name": "MGE Shared Solar Program",
        "amount": "Monthly bill credit based on solar production share",
        "eligible_items": "Subscription to community solar garden for customers who cannot install rooftop solar",
-       "url": "https://www.mge.com/our-environment/green-power/shared-solar"
+       "url": "https://www.mge.com/"
       }
      ]
     }
@@ -5320,7 +5318,7 @@
      "administrator": "West Virginia Office of Economic Opportunity",
      "amount": "Average expenditure of approximately $7,000 per home",
      "eligible_items": "Insulation, air sealing, heating system repair or replacement, windows, doors, health and safety improvements",
-     "url": "https://oeo.wv.gov/Pages/weatherization.aspx"
+     "url": "https://energywv.org/"
     }
    ],
    "utilities": [
@@ -5408,13 +5406,13 @@
        "name": "Wattsmart Residential Rebates",
        "amount": "Up to $1,000 for heat pumps, $300 for insulation, $100 for smart thermostats",
        "eligible_items": "High-efficiency heat pumps, central air conditioners, insulation, smart thermostats, heat pump water heaters",
-       "url": "https://www.rockymountainpower.net/savings-energy-choices/home/wyoming.html"
+       "url": "https://www.rockymountainpower.net/savings-energy-choices/home.html"
       },
       {
        "name": "Home Energy Savings",
        "amount": "Free online home energy assessment",
        "eligible_items": "Home energy evaluation with personalized recommendations",
-       "url": "https://www.rockymountainpower.net/savings-energy-choices/home/wyoming.html"
+       "url": "https://www.rockymountainpower.net/savings-energy-choices/home.html"
       }
      ]
     },
