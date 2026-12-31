@@ -386,7 +386,11 @@ textarea:focus {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
 }
+.chip-row li { margin: 0; padding: 0; }
 
 .chip {
   padding: 6px 11px;
