@@ -4,7 +4,7 @@
  "homes_hear_status": "HOMES: Not listed as launched; HEAR: Not listed as launched",
  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Not listed as launched. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
  "state_energy_office": "Ohio Development Services Agency - Office of Community Development",
- "state_energy_office_url": "https://development.ohio.gov/community/energy",
+ "state_energy_office_url": "https://www.energy.gov/cmei/scep/wap/weatherization-assistance-program",
  "income_thresholds": {
   "low_income_80_ami": "For Ohio, 80% of Area Median Income varies by county. In Franklin County (Columbus), 80% AMI for a family of four is approximately $65,200. In Cuyahoga County (Cleveland), it is approximately $59,700.",
   "moderate_income_150_ami": "For Ohio, 150% of Area Median Income varies by county. In Franklin County (Columbus), 150% AMI for a family of four is approximately $122,250. In Cuyahoga County (Cleveland), it is approximately $111,900."

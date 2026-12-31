@@ -2321,7 +2321,7 @@
    "hear_label": "Not listed as launched",
    "hear_note": "",
    "state_energy_office": "Illinois Energy Office (within DCEO)",
-   "state_energy_office_url": "https://dceo.illinois.gov/expandingcleanenergy.html",
+   "state_energy_office_url": "https://dceo.illinois.gov/",
    "ami_examples_family4": [
     {
      "area": "the Chicago metro area",
@@ -3518,7 +3518,7 @@
    "hear_label": "Not listed as launched",
    "hear_note": "",
    "state_energy_office": "North Dakota Division of Community Services",
-   "state_energy_office_url": "https://www.communityservices.nd.gov/energy/",
+   "state_energy_office_url": "https://www.commerce.nd.gov/",
    "ami_examples_family4": [
     {
      "area": "Cass County (Fargo)",
@@ -4107,7 +4107,7 @@
    "hear_label": "Not listed as launched",
    "hear_note": "",
    "state_energy_office": "Ohio Development Services Agency - Office of Community Development",
-   "state_energy_office_url": "https://development.ohio.gov/community/energy",
+   "state_energy_office_url": "https://www.energy.gov/cmei/scep/wap/weatherization-assistance-program",
    "ami_examples_family4": [
     {
      "area": "Franklin County (Columbus)",

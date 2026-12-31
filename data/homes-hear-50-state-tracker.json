@@ -196,7 +196,7 @@
    "hear_label": "Not listed as launched",
    "hear_note": "",
    "state_energy_office": "Illinois Energy Office (within DCEO)",
-   "state_energy_office_url": "https://dceo.illinois.gov/expandingcleanenergy.html"
+   "state_energy_office_url": "https://dceo.illinois.gov/"
   },
   {
    "code": "IN",
@@ -378,7 +378,7 @@
    "hear_label": "Not listed as launched",
    "hear_note": "",
    "state_energy_office": "North Dakota Division of Community Services",
-   "state_energy_office_url": "https://www.communityservices.nd.gov/energy/"
+   "state_energy_office_url": "https://www.commerce.nd.gov/"
   },
   {
    "code": "NE",
@@ -469,7 +469,7 @@
    "hear_label": "Not listed as launched",
    "hear_note": "",
    "state_energy_office": "Ohio Development Services Agency - Office of Community Development",
-   "state_energy_office_url": "https://development.ohio.gov/community/energy"
+   "state_energy_office_url": "https://www.energy.gov/cmei/scep/wap/weatherization-assistance-program"
   },
   {
    "code": "OK",
@@ -534,7 +534,7 @@
    "hear_label": "Not listed as launched",
    "hear_note": "",
    "state_energy_office": "South Carolina Office of Regulatory Staff - Energy Office",
-   "state_energy_office_url": "https://ors.sc.gov/energy-office"
+   "state_energy_office_url": "https://energy.sc.gov/"
   },
   {
    "code": "SD",

@@ -4,7 +4,7 @@
  "homes_hear_status": "HOMES: Not listed as launched; HEAR: Not listed as launched",
  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Not listed as launched. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
  "state_energy_office": "Illinois Energy Office (within DCEO)",
- "state_energy_office_url": "https://dceo.illinois.gov/expandingcleanenergy.html",
+ "state_energy_office_url": "https://dceo.illinois.gov/",
  "income_thresholds": {
   "low_income_80_ami": "For a family of four in the Chicago metro area, 80% AMI is approximately $72,800. Downstate areas have lower thresholds. Low-income households qualify for up to 100% of project costs under HOMES.",
   "moderate_income_150_ami": "For a family of four in the Chicago metro area, 150% AMI is approximately $136,500. Moderate-income households qualify for rebates covering up to 50% of project costs under HOMES."
