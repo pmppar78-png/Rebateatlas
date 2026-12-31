@@ -176,7 +176,7 @@
       html += '<p>HOMES and HEAR status checked December 31, 2026 against the <a href="https://www.naseo.org/topics/home-energy-rebates" target="_blank" rel="noopener">NASEO Home Energy Rebates tracker</a>. <a href="/states/' + esc(st.slug) + '/">Open the full ' + esc(st.name) + ' rebate page</a>.</p>';
       html += '<ul>' + statusItem('HOMES whole-home rebates', st, 'homes') + statusItem('HEAR electrification rebates', st, 'hear') + '</ul>';
       html += homeTypeNote(opts.home);
-      html += '<p><strong>Federal tax credits:</strong> The IRS says the 25C credit applies only to property placed in service before December 31, 2025, and the 25D credit "is not available for any property placed in service after December 31, 2025" (<a href="https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit" target="_blank" rel="noopener">IRS 25C</a>, <a href="https://www.irs.gov/credits-deductions/residential-clean-energy-credit" target="_blank" rel="noopener">IRS 25D</a>). Neither belongs in a 2027 stack for new work.</p>';
+      html += '<p><strong>Federal tax credits:</strong> The IRS says the 25C credit applies only to property placed in service through December 31, 2025, and the 25D credit "is not available for any property placed in service after December 31, 2025" (<a href="https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit" target="_blank" rel="noopener">IRS 25C</a>, <a href="https://www.irs.gov/credits-deductions/residential-clean-energy-credit" target="_blank" rel="noopener">IRS 25D</a>). Neither belongs in a 2027 stack for new work.</p>';
 
       // Income lines from HUD FY2026 by ZIP
       if (ami && ami.zip[zip]) {
