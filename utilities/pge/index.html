@@ -92,6 +92,27 @@
   
   
   <script data-grow-initializer="">!(function(){window.growMe||((window.growMe=function(e){window.growMe._.push(e);}),(window.growMe._=[]));var e=document.createElement("script");(e.type="text/javascript"),(e.src="https://faves.grow.me/main.js"),(e.defer=!0),e.setAttribute("data-grow-faves-site-id","U2l0ZTpmZTljYTU0Zi1hMmEzLTQyYzMtYTEwYS02ZTkzZjgxNjk1NmE=");var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t);})();</script>
+  <style id="utility-compact-mobile">
+    @media (max-width: 640px) {
+      main .breadcrumb { margin-bottom: 4px; }
+      main .explainer:has(> h1) { margin-top: 4px; padding: 8px 8px; }
+      main .explainer:has(> h1) > h1 { font-size: 1.35rem; line-height: 1.2; margin: 0 0 6px; }
+      main .explainer:has(> h1) > .answer-box { margin: 6px 0 8px; padding: 7px 9px; font-size: 14px; line-height: 1.3; }
+      main .explainer:has(> h1) > .answer-box + h2 { font-size: 1.05rem; line-height: 1.2; margin: 6px 0 4px; }
+      main table.utility-main-table, main table.utility-main-table tbody { display: block !important; width: 100% !important; max-width: 100% !important; font-size: 13px !important; line-height: 1.25 !important; margin: 0 !important; }
+      main table.utility-main-table thead { display: block; }
+      main table.utility-main-table thead tr { display: block; padding: 2px 0; border-bottom: 2px solid rgba(255,255,255,.2); }
+      main table.utility-main-table thead th { display: inline !important; padding: 0 !important; border: 0 !important; font-size: 11px !important; line-height: 1.2 !important; }
+      main table.utility-main-table thead th + th::before { content: " · "; }
+      main table.utility-main-table tbody tr { display: block; padding: 4px 0; border-bottom: 1px solid rgba(255,255,255,.12); }
+      main table.utility-main-table tbody td { display: inline !important; padding: 0 !important; border: 0 !important; font-size: 13px !important; line-height: 1.25 !important; overflow-wrap: break-word; text-align: left; }
+      main table.utility-main-table tbody td + td::before { content: " · " attr(data-label) ": "; font-weight: 600; color: #b8c0d9; }
+      main table.utility-main-table a { padding: 0 !important; min-height: 0 !important; display: inline !important; }
+      .utility-main-table-wrap { margin: 0 !important; }
+      #utility-provider-options { margin-top: 8px !important; padding-top: 8px !important; padding-bottom: 8px !important; }
+      #utility-provider-options .ra-provider-heading { margin: 0 0 6px !important; }
+    }
+  </style>
 </head>
 <body class="page">
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -158,79 +179,77 @@
 
     <section class="explainer">
       <h1>Pacific Gas and Electric (PG&amp;E) Home Rebates</h1>
-      <div class="status-strip" aria-label="Utility summary">
-        <p class="status-item"><span class="status-label">Utility:</span> <span class="status-badge status-utility">Pacific Gas &amp; Electric Co.</span></p>
-        <p class="status-item"><span class="status-label">Residential customers:</span> <span>5,055,556 residential electric customers (EIA Form 861, 2025)</span></p>
-        <p class="status-item status-verified"><span class="status-label">Checked December 31, 2026</span></p>
-      </div>
-
       <div class="answer-box" data-geo="answer">
         <p><strong>Short answer:</strong> PG&E's current residential rebates are mostly about electric vehicles and backup power. The standard home EV charging rebate covers up to 50% of the charger price, and income-eligible customers can get up to $2,000 for charger installation or up to $5,000 for a panel upgrade plus installation. PG&E also offers a $300 generator and battery rebate, up to $4,000 back on a used EV, and free home upgrades through the Energy Savings Assistance Program.</p>
       </div>
-
-      <h2>Heat pump rebates and TECH Clean California</h2>
-      <p>PG&E's rebates page does not list a standard heat pump or heat pump water heater rebate for market-rate customers. Statewide HEEHRA rebates through TECH Clean California, which offered up to $8,000 for low-income households and $4,000 for moderate-income households on a heat pump HVAC unit, are fully reserved: single-family since February 24, 2026, and multifamily since September 1, 2026. TECH Clean California is not accepting new reservations.</p>
-      <p>PG&E's building electrification page says eligible customers can upgrade to efficient electric appliances, heating and cooling, and water heaters at low or no cost through programs that serve eligible customers, some by invitation.</p>
-
       <h2>PG&amp;E residential programs checked December 31, 2026</h2>
-      <div style="overflow-x:auto;">
-        <table style="width:100%;border-collapse:collapse;font-size:0.95rem;">
-          <thead>
-            <tr>
-              <th style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">Program</th>
-              <th style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">Amount</th>
-              <th style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">Who qualifies</th>
-              <th style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">How to apply</th>
-              <th style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">Official source</th>
+      <div class="utility-main-table-wrap" style="overflow-x:auto;">
+        <table role="table" class="utility-main-table" style="width:100%;border-collapse:collapse;font-size:0.95rem;">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th role="columnheader" style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">Program</th>
+              <th role="columnheader" style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">Amount</th>
+              <th role="columnheader" style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">Who qualifies</th>
+              <th role="columnheader" style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">How to apply</th>
+              <th role="columnheader" style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">Official source</th>
             </tr>
           </thead>
-          <tbody>
-          <tr>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Residential EV charging: Standard Rebate</strong></td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Up to 50% of the purchase price of one eligible charger</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Customers who do not meet income requirements and have already bought and installed eligible equipment.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Apply within 180 days of purchase. Processing takes about 10 business days, and the check is mailed within 5 business days after approval.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.pge.com/en/clean-energy/electric-vehicles/getting-started-with-electric-vehicles/residential-electric-vehicle-charging-rebate.html" class="inline-link" target="_blank" rel="noopener">PG&amp;E residential EV charging rebate</a></td>
+          <tbody role="rowgroup">
+          <tr role="row">
+            <td role="cell" data-label="Program" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Residential EV charging: Standard Rebate</strong></td>
+            <td role="cell" data-label="Amount" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Up to 50% of the purchase price of one eligible charger</td>
+            <td role="cell" data-label="Who qualifies" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Customers who do not meet income requirements and have already bought and installed eligible equipment.</td>
+            <td role="cell" data-label="How to apply" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Apply within 180 days of purchase. Processing takes about 10 business days, and the check is mailed within 5 business days after approval.</td>
+            <td role="cell" data-label="Official source" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.pge.com/en/clean-energy/electric-vehicles/getting-started-with-electric-vehicles/residential-electric-vehicle-charging-rebate.html" class="inline-link" target="_blank" rel="noopener">PG&amp;E residential EV charging rebate</a></td>
           </tr>
-          <tr>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Residential EV charging: Rebate Plus</strong></td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Up to $2,000 for charger installation, or up to $5,000 for a panel upgrade and installation</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Households below 80% of county area median income, or participants in programs such as CARE, FERA, LIHEAP or SSI.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Apply before a Trade Ally Network contractor buys and installs the equipment. Customers who already bought equipment cannot use Rebate Plus.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.pge.com/en/clean-energy/electric-vehicles/getting-started-with-electric-vehicles/residential-electric-vehicle-charging-rebate.html" class="inline-link" target="_blank" rel="noopener">PG&amp;E Rebate Plus details</a></td>
+          <tr role="row">
+            <td role="cell" data-label="Program" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Residential EV charging: Rebate Plus</strong></td>
+            <td role="cell" data-label="Amount" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Up to $2,000 for charger installation, or up to $5,000 for a panel upgrade and installation</td>
+            <td role="cell" data-label="Who qualifies" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Households below 80% of county area median income, or participants in programs such as CARE, FERA, LIHEAP or SSI.</td>
+            <td role="cell" data-label="How to apply" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Apply before a Trade Ally Network contractor buys and installs the equipment. Customers who already bought equipment cannot use Rebate Plus.</td>
+            <td role="cell" data-label="Official source" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.pge.com/en/clean-energy/electric-vehicles/getting-started-with-electric-vehicles/residential-electric-vehicle-charging-rebate.html" class="inline-link" target="_blank" rel="noopener">PG&amp;E Rebate Plus details</a></td>
           </tr>
-          <tr>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Generator and Battery Rebate</strong></td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">$300, plus an additional $200 for CARE or FERA customers</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Eligible portable batteries; one rebate per customer account.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Apply within 12 months of purchase or by December 31, 2026, whichever is sooner.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.pge.com/en/outages-and-safety/outage-preparedness-and-support/general-outage-resources/generator-and-battery-rebate-program.html" class="inline-link" target="_blank" rel="noopener">PG&amp;E generator and battery rebate</a></td>
+          <tr role="row">
+            <td role="cell" data-label="Program" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Generator and Battery Rebate</strong></td>
+            <td role="cell" data-label="Amount" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">$300, plus an additional $200 for CARE or FERA customers</td>
+            <td role="cell" data-label="Who qualifies" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Eligible portable batteries; one rebate per customer account.</td>
+            <td role="cell" data-label="How to apply" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Apply within 12 months of purchase or by December 31, 2026, whichever is sooner.</td>
+            <td role="cell" data-label="Official source" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.pge.com/en/outages-and-safety/outage-preparedness-and-support/general-outage-resources/generator-and-battery-rebate-program.html" class="inline-link" target="_blank" rel="noopener">PG&amp;E generator and battery rebate</a></td>
           </tr>
-          <tr>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Pre-owned EV rebate</strong></td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Up to $4,000</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Customers buying a used electric vehicle.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Check eligibility through PG&amp;E's EV rebate program.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.pge.com/en/save-energy-and-money/rebates-and-incentives.html" class="inline-link" target="_blank" rel="noopener">PG&amp;E rebates and incentives</a></td>
+          <tr role="row">
+            <td role="cell" data-label="Program" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Pre-owned EV rebate</strong></td>
+            <td role="cell" data-label="Amount" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Up to $4,000</td>
+            <td role="cell" data-label="Who qualifies" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Customers buying a used electric vehicle.</td>
+            <td role="cell" data-label="How to apply" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Check eligibility through PG&amp;E's EV rebate program.</td>
+            <td role="cell" data-label="Official source" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.pge.com/en/save-energy-and-money/rebates-and-incentives.html" class="inline-link" target="_blank" rel="noopener">PG&amp;E rebates and incentives</a></td>
           </tr>
-          <tr>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Energy Savings Assistance (ESA)</strong></td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Free home upgrades</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">PG&amp;E customers who meet income guidelines.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">PG&amp;E's assistance page lists free home upgrades for customers who meet income guidelines.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.pge.com/en/account/billing-and-assistance/financial-assistance.html" class="inline-link" target="_blank" rel="noopener">PG&amp;E financial assistance</a></td>
+          <tr role="row">
+            <td role="cell" data-label="Program" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Energy Savings Assistance (ESA)</strong></td>
+            <td role="cell" data-label="Amount" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Free home upgrades</td>
+            <td role="cell" data-label="Who qualifies" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">PG&amp;E customers who meet income guidelines.</td>
+            <td role="cell" data-label="How to apply" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">PG&amp;E's assistance page lists free home upgrades for customers who meet income guidelines.</td>
+            <td role="cell" data-label="Official source" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.pge.com/en/account/billing-and-assistance/financial-assistance.html" class="inline-link" target="_blank" rel="noopener">PG&amp;E financial assistance</a></td>
           </tr>
-          <tr>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>TECH Clean California HEEHRA</strong></td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Fully reserved; no new reservations</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Was available to income-qualified households.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Statewide single-family rebates were fully reserved as of February 24, 2026.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://techcleanca.com/incentives/heehrarebates/" class="inline-link" target="_blank" rel="noopener">TECH Clean California HEEHRA status</a></td>
+          <tr role="row">
+            <td role="cell" data-label="Program" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>TECH Clean California HEEHRA</strong></td>
+            <td role="cell" data-label="Amount" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Fully reserved; no new reservations</td>
+            <td role="cell" data-label="Who qualifies" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Was available to income-qualified households.</td>
+            <td role="cell" data-label="How to apply" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Statewide single-family rebates were fully reserved as of February 24, 2026.</td>
+            <td role="cell" data-label="Official source" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://techcleanca.com/incentives/heehrarebates/" class="inline-link" target="_blank" rel="noopener">TECH Clean California HEEHRA status</a></td>
           </tr>
           </tbody>
         </table>
       </div>
       <section id="utility-provider-options" class="ra-page-providers ra-provider-options" data-ra-cta data-technologies="hvac,general" data-needs="quotes" data-ra-state="CA" data-prefer="angi,modernize" aria-label="Contractor options"><p class="ra-provider-heading">Options for your next step</p><div class="chat-partner-ctas"><div class="chat-partner-item"><a class="ra-affiliate-cta" href="https://www.angi.com/" target="_blank" rel="nofollow noopener" data-provider="angi">Get quotes from Angi</a></div><div class="chat-partner-item"><a class="ra-affiliate-cta" href="https://modernize.com/" target="_blank" rel="nofollow noopener" data-provider="modernize">Get quotes from Modernize</a></div></div></section>
+      <div class="status-strip" aria-label="Utility summary">
+        <p class="status-item"><span class="status-label">Utility:</span> <span class="status-badge status-utility">Pacific Gas &amp; Electric Co.</span></p>
+        <p class="status-item"><span class="status-label">Residential customers:</span> <span>5,055,556 residential electric customers (EIA Form 861, 2025)</span></p>
+        <p class="status-item status-verified"><span class="status-label">Checked December 31, 2026</span></p>
+      </div>
+      <h2>Heat pump rebates and TECH Clean California</h2>
+      <p>PG&E's rebates page does not list a standard heat pump or heat pump water heater rebate for market-rate customers. Statewide HEEHRA rebates through TECH Clean California, which offered up to $8,000 for low-income households and $4,000 for moderate-income households on a heat pump HVAC unit, are fully reserved: single-family since February 24, 2026, and multifamily since September 1, 2026. TECH Clean California is not accepting new reservations.</p>
+      <p>PG&E's building electrification page says eligible customers can upgrade to efficient electric appliances, heating and cooling, and water heaters at low or no cost through programs that serve eligible customers, some by invitation.</p>
+
 
       <h2>Deadlines at the end of 2026</h2>
       <p>The generator and battery rebate has a hard cutoff: applications must arrive within 12 months of purchase or by December 31, 2026, whichever comes first. PG&E has not said on that page whether the rebate continues into 2027.</p>

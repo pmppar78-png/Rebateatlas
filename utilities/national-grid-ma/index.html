@@ -98,6 +98,27 @@
 }
   </script>
   <script data-grow-initializer="">!(function(){window.growMe||((window.growMe=function(e){window.growMe._.push(e);}),(window.growMe._=[]));var e=document.createElement("script");(e.type="text/javascript"),(e.src="https://faves.grow.me/main.js"),(e.defer=!0),e.setAttribute("data-grow-faves-site-id","U2l0ZTpmZTljYTU0Zi1hMmEzLTQyYzMtYTEwYS02ZTkzZjgxNjk1NmE=");var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t);})();</script>
+  <style id="utility-compact-mobile">
+    @media (max-width: 640px) {
+      main .breadcrumb { margin-bottom: 4px; }
+      main .explainer:has(> h1) { margin-top: 4px; padding: 8px 8px; }
+      main .explainer:has(> h1) > h1 { font-size: 1.35rem; line-height: 1.2; margin: 0 0 6px; }
+      main .explainer:has(> h1) > .answer-box { margin: 6px 0 8px; padding: 7px 9px; font-size: 14px; line-height: 1.3; }
+      main .explainer:has(> h1) > .answer-box + h2 { font-size: 1.05rem; line-height: 1.2; margin: 6px 0 4px; }
+      main table.utility-main-table, main table.utility-main-table tbody { display: block !important; width: 100% !important; max-width: 100% !important; font-size: 13px !important; line-height: 1.25 !important; margin: 0 !important; }
+      main table.utility-main-table thead { display: block; }
+      main table.utility-main-table thead tr { display: block; padding: 2px 0; border-bottom: 2px solid rgba(255,255,255,.2); }
+      main table.utility-main-table thead th { display: inline !important; padding: 0 !important; border: 0 !important; font-size: 11px !important; line-height: 1.2 !important; }
+      main table.utility-main-table thead th + th::before { content: " · "; }
+      main table.utility-main-table tbody tr { display: block; padding: 4px 0; border-bottom: 1px solid rgba(255,255,255,.12); }
+      main table.utility-main-table tbody td { display: inline !important; padding: 0 !important; border: 0 !important; font-size: 13px !important; line-height: 1.25 !important; overflow-wrap: break-word; text-align: left; }
+      main table.utility-main-table tbody td + td::before { content: " · " attr(data-label) ": "; font-weight: 600; color: #b8c0d9; }
+      main table.utility-main-table a { padding: 0 !important; min-height: 0 !important; display: inline !important; }
+      .utility-main-table-wrap { margin: 0 !important; }
+      #utility-provider-options { margin-top: 8px !important; padding-top: 8px !important; padding-bottom: 8px !important; }
+      #utility-provider-options .ra-provider-heading { margin: 0 0 6px !important; }
+    }
+  </style>
 </head>
 <body class="page">
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -164,64 +185,62 @@
 
     <section class="explainer">
       <h1>National Grid Massachusetts Energy Rebates 2026–2027</h1>
-      <div class="status-strip" aria-label="Utility summary">
-        <p class="status-item"><span class="status-label">Utility:</span> <span class="status-badge status-utility">Massachusetts Electric Co. &amp; Boston Gas Co.</span></p>
-        <p class="status-item"><span class="status-label">Service footprint:</span> <span>1,210,113 residential electric customers (EIA Form 861, 2024) plus 871,143 Boston Gas residential accounts (AGA 2024)</span></p>
-        <p class="status-item status-verified"><span class="status-label">Verified December 31, 2026</span></p>
-      </div>
-
       <div class="answer-box" data-geo="answer">
         <p><strong>Direct answer:</strong> National Grid Massachusetts electric and Boston Gas customers participate in the Mass Save rebate portfolio, where Whole-Home air-source heat pump incentives reset on January 1, 2027 to $2,350 per ton (up to $7,500) and Partial-Home rebates reset to $1,000 per ton (up to $7,500), alongside $100 ENERGY STAR smart thermostat rebates and up to $16,000 or no-cost Income-Eligible upgrades. For EV drivers, National Grid separately operates Charge Smart MA for off-peak charging credits. With federal Section 25C and 25D tax credits no longer available for installations after December 31, 2025, Mass Save remains the primary incentive for National Grid customers.</p>
       </div>
-
-      <h2>National Grid Massachusetts Service Territory &amp; Program Structure</h2>
-      <p>National Grid delivers electricity to 1,210,113 Massachusetts residential accounts (Massachusetts Electric Co., EIA Form 861 2024) and natural gas to 871,143 residential accounts (Boston Gas Co., AGA 2024) across Worcester, Lowell, North Shore, Merrimack Valley, and Greater Boston. Dual-fuel National Grid households can coordinate both gas weatherization and electric heat pump incentives under one Mass Save assessment.</p>
-
       <h2>Verified 2026&ndash;2027 National Grid Massachusetts Residential Rebate Table</h2>
-      <div style="overflow-x:auto;">
-        <table style="width:100%;border-collapse:collapse;font-size:0.95rem;">
-          <thead>
-            <tr>
-              <th style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">Program / Upgrade</th>
-              <th style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">Published Incentive</th>
-              <th style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">Key Eligibility</th>
-              <th style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">How to Apply</th>
-              <th style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">Official Source</th>
+      <div class="utility-main-table-wrap" style="overflow-x:auto;">
+        <table role="table" class="utility-main-table" style="width:100%;border-collapse:collapse;font-size:0.95rem;">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th role="columnheader" style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">Program / Upgrade</th>
+              <th role="columnheader" style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">Published Incentive</th>
+              <th role="columnheader" style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">Key Eligibility</th>
+              <th role="columnheader" style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">How to Apply</th>
+              <th role="columnheader" style="text-align:left;padding:10px 12px;border-bottom:2px solid rgba(255,255,255,0.2);">Official Source</th>
             </tr>
           </thead>
-          <tbody>
-          <tr>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Mass Save Air-Source Heat Pump Rebates</strong></td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">2027 (Jan 1+): $2,350/ton up to $7,500 Whole-Home; $1,000/ton up to $7,500 Partial</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">National Grid MA residential customers replacing oil, propane, or electric resistance (2026 rates were $2,650/ton Whole-Home up to $8,500; Basic tier remains $250/ton up to $2,500).</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Schedule a Mass Save Home Energy Assessment and contract with a Mass Save Heat Pump Installer Network professional to file AHRI tonnage documentation.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.masssave.com/residential/rebates-offers-services/heating-and-cooling/heat-pumps/air-source-heat-pumps" class="inline-link" target="_blank" rel="noopener">Mass Save Air-Source Heat Pumps</a></td>
+          <tbody role="rowgroup">
+          <tr role="row">
+            <td role="cell" data-label="Program / Upgrade" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Mass Save Air-Source Heat Pump Rebates</strong></td>
+            <td role="cell" data-label="Published Incentive" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">2027 (Jan 1+): $2,350/ton up to $7,500 Whole-Home; $1,000/ton up to $7,500 Partial</td>
+            <td role="cell" data-label="Key Eligibility" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">National Grid MA residential customers replacing oil, propane, or electric resistance (2026 rates were $2,650/ton Whole-Home up to $8,500; Basic tier remains $250/ton up to $2,500).</td>
+            <td role="cell" data-label="How to Apply" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Schedule a Mass Save Home Energy Assessment and contract with a Mass Save Heat Pump Installer Network professional to file AHRI tonnage documentation.</td>
+            <td role="cell" data-label="Official Source" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.masssave.com/residential/rebates-offers-services/heating-and-cooling/heat-pumps/air-source-heat-pumps" class="inline-link" target="_blank" rel="noopener">Mass Save Air-Source Heat Pumps</a></td>
           </tr>
-          <tr>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Mass Save Smart Thermostats</strong></td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Up to $100 per ENERGY STAR smart thermostat</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">National Grid MA residential electric or gas customers; capped at 3 units per account every 3 years ($25 for 7-day programmable models).</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Order directly from the Mass Save Online Marketplace for instant markdowns or upload your itemized receipt to the Mass Save rebate portal.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.masssave.com/residential/rebates-offers-services/heating-and-cooling/smart-and-programmable-thermostats" class="inline-link" target="_blank" rel="noopener">Mass Save Smart Thermostats</a></td>
+          <tr role="row">
+            <td role="cell" data-label="Program / Upgrade" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Mass Save Smart Thermostats</strong></td>
+            <td role="cell" data-label="Published Incentive" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Up to $100 per ENERGY STAR smart thermostat</td>
+            <td role="cell" data-label="Key Eligibility" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">National Grid MA residential electric or gas customers; capped at 3 units per account every 3 years ($25 for 7-day programmable models).</td>
+            <td role="cell" data-label="How to Apply" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Order directly from the Mass Save Online Marketplace for instant markdowns or upload your itemized receipt to the Mass Save rebate portal.</td>
+            <td role="cell" data-label="Official Source" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.masssave.com/residential/rebates-offers-services/heating-and-cooling/smart-and-programmable-thermostats" class="inline-link" target="_blank" rel="noopener">Mass Save Smart Thermostats</a></td>
           </tr>
-          <tr>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Charge Smart MA Off-Peak EV Charging</strong></td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">$50 enrollment incentive plus $0.05/kWh (June&ndash;Sept) or $0.03/kWh (Oct&ndash;May) for off-peak charging</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">National Grid Massachusetts residential electric customers with a compatible EV or networked Level 2 home charger.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Enroll your vehicle or charger through National Grid's Charge Smart MA portal to earn credits for shifting charging to overnight off-peak windows.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.nationalgridus.com/Charge-Smart-MA" class="inline-link" target="_blank" rel="noopener">National Grid Charge Smart MA</a></td>
+          <tr role="row">
+            <td role="cell" data-label="Program / Upgrade" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Charge Smart MA Off-Peak EV Charging</strong></td>
+            <td role="cell" data-label="Published Incentive" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">$50 enrollment incentive plus $0.05/kWh (June&ndash;Sept) or $0.03/kWh (Oct&ndash;May) for off-peak charging</td>
+            <td role="cell" data-label="Key Eligibility" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">National Grid Massachusetts residential electric customers with a compatible EV or networked Level 2 home charger.</td>
+            <td role="cell" data-label="How to Apply" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Enroll your vehicle or charger through National Grid's Charge Smart MA portal to earn credits for shifting charging to overnight off-peak windows.</td>
+            <td role="cell" data-label="Official Source" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.nationalgridus.com/Charge-Smart-MA" class="inline-link" target="_blank" rel="noopener">National Grid Charge Smart MA</a></td>
           </tr>
-          <tr>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Income-Eligible &amp; Enhanced Mass Save Upgrades</strong></td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Up to $16,000 or no-cost turnkey weatherization &amp; heat pumps</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Households meeting Mass Save Income-Eligible (&lt;=60% SMI) or Enhanced Residential (61%–80% SMI) income thresholds.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Submit income verification through Mass Save's Income-Eligible portal or regional Community Action Agency prior to beginning work.</td>
-            <td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.masssave.com/en/Rebates-and-Incentives/Income-Eligible-Program" class="inline-link" target="_blank" rel="noopener">Mass Save Income-Eligible Program</a></td>
+          <tr role="row">
+            <td role="cell" data-label="Program / Upgrade" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><strong>Income-Eligible &amp; Enhanced Mass Save Upgrades</strong></td>
+            <td role="cell" data-label="Published Incentive" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Up to $16,000 or no-cost turnkey weatherization &amp; heat pumps</td>
+            <td role="cell" data-label="Key Eligibility" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Households meeting Mass Save Income-Eligible (&lt;=60% SMI) or Enhanced Residential (61%–80% SMI) income thresholds.</td>
+            <td role="cell" data-label="How to Apply" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;">Submit income verification through Mass Save's Income-Eligible portal or regional Community Action Agency prior to beginning work.</td>
+            <td role="cell" data-label="Official Source" style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);vertical-align:top;"><a href="https://www.masssave.com/en/Rebates-and-Incentives/Income-Eligible-Program" class="inline-link" target="_blank" rel="noopener">Mass Save Income-Eligible Program</a></td>
           </tr>
           </tbody>
         </table>
       </div>
       <section id="utility-provider-options" class="ra-page-providers ra-provider-options" data-ra-cta data-technologies="hvac,general" data-needs="quotes" data-ra-state="MA" data-prefer="thumbtack,angi" aria-label="Contractor options"><p class="ra-provider-heading">Options for your next step</p><div class="chat-partner-ctas"><div class="chat-partner-item"><a class="ra-affiliate-cta" href="https://www.thumbtack.com/" target="_blank" rel="nofollow noopener" data-provider="thumbtack">Get quotes from Thumbtack</a></div><div class="chat-partner-item"><a class="ra-affiliate-cta" href="https://www.angi.com/" target="_blank" rel="nofollow noopener" data-provider="angi">Get quotes from Angi</a></div></div></section>
+      <div class="status-strip" aria-label="Utility summary">
+        <p class="status-item"><span class="status-label">Utility:</span> <span class="status-badge status-utility">Massachusetts Electric Co. &amp; Boston Gas Co.</span></p>
+        <p class="status-item"><span class="status-label">Service footprint:</span> <span>1,210,113 residential electric customers (EIA Form 861, 2024) plus 871,143 Boston Gas residential accounts (AGA 2024)</span></p>
+        <p class="status-item status-verified"><span class="status-label">Verified December 31, 2026</span></p>
+      </div>
+      <h2>National Grid Massachusetts Service Territory &amp; Program Structure</h2>
+      <p>National Grid delivers electricity to 1,210,113 Massachusetts residential accounts (Massachusetts Electric Co., EIA Form 861 2024) and natural gas to 871,143 residential accounts (Boston Gas Co., AGA 2024) across Worcester, Lowell, North Shore, Merrimack Valley, and Greater Boston. Dual-fuel National Grid households can coordinate both gas weatherization and electric heat pump incentives under one Mass Save assessment.</p>
+
 
       <h2>Planning &amp; Stacking National Grid Massachusetts Incentives</h2>
       <p>Worcester and Merrimack Valley homeowners with older oil or steam systems should use National Grid's Mass Save weatherization incentives first—often covering 75% to 100% of approved attic and wall insulation—before installing a cold-climate heat pump. Check our Massachusetts state page for Mass Save HEAT Loan details and statewide HEAR/HOMES updates.</p>
