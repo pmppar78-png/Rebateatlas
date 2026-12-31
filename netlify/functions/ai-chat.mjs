@@ -473,6 +473,7 @@ async function buildLocationContext(req, body, messages) {
 // --- Conversation Summarization (rolling window with compression) ---
 
 // --- Site-wide search index and controlled partner buttons ---
+const UTILITY_NAMES = new Map(require('../../data/utility-directory.json').pages.map(u=>[u.slug,u.name]));
 const SEARCH_STOP = new Set('a an and are as at be by can could do does for from get give how i in is it me my of on or our please s tell that the there this to us was we what whats when where which who why will with would you your about have has any available find show some want need know'.split(' '));
 
 function searchTokens(text) {
@@ -539,6 +540,17 @@ async function searchSite(req,messages,locationContext) {
         if(query.includes(t)||generic.has(t))continue;
         if(f.title.has(t))score+=1.5*idf(t);
         if(f.facts.has(t))score+=.25*idf(t);
+      }
+    }
+    // Prefer the dedicated utility or metro page when the visitor names it.
+    const localPath=new URL(f.p.url).pathname.split('/').filter(Boolean);
+    if(localPath.length===2&&(localPath[0]==='utilities'||localPath[0]==='metro')){
+      const slugTokens=searchTokens(localPath[1].replace(/-/g,' '));
+      const nameToken=localPath[0]==='utilities'?searchTokens(UTILITY_NAMES.get(localPath[1])||''):slugTokens;
+      const matches=(tokens)=>tokens.length>0&&tokens.every(t=>query.includes(t));
+      if(matches(slugTokens)||matches(nameToken)){
+        score+=40;
+        // A multi-state utility can have separate pages; location scoring below distinguishes them.
       }
     }
     const states=f.p.states||[];
