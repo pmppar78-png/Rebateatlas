@@ -11,6 +11,14 @@
 (function () {
   'use strict';
 
+  // Load the same provider buttons on every page without editing each page.
+  if (!document.querySelector('script[src="/assets/js/monetize-slots.js"]')) {
+    var providerScript = document.createElement('script');
+    providerScript.src = '/assets/js/monetize-slots.js';
+    providerScript.defer = true;
+    document.head.appendChild(providerScript);
+  }
+
   var toggle = document.getElementById('nav-toggle');
   var drawer = document.getElementById('mobileMenuDrawer');
   var backdrop = document.getElementById('mobileMenuBackdrop');
