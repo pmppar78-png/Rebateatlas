@@ -1,73 +1,73 @@
 {
- "state_code": "SC",
- "state_name": "South Carolina",
- "homes_hear_status": "HOMES: Not listed as launched; HEAR: Not listed as launched",
- "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Not listed as launched. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
- "state_energy_office": "South Carolina Office of Regulatory Staff - Energy Office",
- "state_energy_office_url": "https://energy.sc.gov/",
- "income_thresholds": {
-  "low_income_80_ami": "For South Carolina, 80% of Area Median Income varies by county. In Richland County (Columbia), 80% AMI for a family of four is approximately $73,900. In Charleston County, it is approximately $94,000.",
-  "moderate_income_150_ami": "For South Carolina, 150% of Area Median Income varies by county. In Richland County (Columbia), 150% AMI for a family of four is approximately $138,600. In Charleston County, it is approximately $176,250."
- },
- "net_metering": "South Carolina has net metering for systems up to 20 kW for residential customers under the Energy Freedom Act (2019). Customers of investor-owned utilities receive credit at the retail rate for excess generation under the current net metering tariff, though the state is transitioning to a successor rate structure.",
- "state_tax_credits": [
-  {
-   "name": "South Carolina Solar Energy and Small Hydroelectric Tax Credit",
-   "amount": "25% of the cost of a solar energy system, up to $3,500 per year (or 50% of tax liability), with unused credit carried forward for up to 10 years",
-   "eligible_items": "Solar photovoltaic systems, solar thermal systems, and small hydroelectric systems installed on residential property",
-   "details": "South Carolina offers one of the more generous state solar tax credits. The credit can be spread over multiple years if it exceeds the taxpayer's annual liability.",
-   "url": "https://dor.sc.gov/tax/individual-income"
-  }
- ],
- "state_rebate_programs": [
-  {
-   "name": "Weatherization Assistance Program",
-   "administrator": "South Carolina Office of Economic Opportunity",
-   "amount": "Average expenditure of approximately $7,000 per home",
-   "eligible_items": "Insulation, air sealing, heating/cooling system repair or replacement, windows, doors",
-   "details": "Federally funded program for income-qualifying households at or below 200% of federal poverty level. Administered through community action agencies across South Carolina.",
-   "url": "https://energy.sc.gov/"
-  }
- ],
- "top_utilities": [
-  {
-   "name": "Duke Energy Carolinas (South Carolina)",
-   "programs": [
+  "state_code": "SC",
+  "state_name": "South Carolina",
+  "homes_hear_status": "HOMES: Not listed as launched; HEAR: Not listed as launched",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Not listed as launched. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
+  "state_energy_office": "South Carolina Office of Regulatory Staff - Energy Office",
+  "state_energy_office_url": "https://energy.sc.gov/",
+  "income_thresholds": {
+    "low_income_80_ami": "For South Carolina, 80% of Area Median Income varies by county. In Richland County (Columbia), 80% AMI for a family of four is approximately $73,900. In Charleston County, it is approximately $94,000.",
+    "moderate_income_150_ami": "For South Carolina, 150% of Area Median Income varies by county. In Richland County (Columbia), 150% AMI for a family of four is approximately $138,600. In Charleston County, it is approximately $176,250."
+  },
+  "net_metering": "New residential solar customers of Duke Energy in South Carolina go on Solar Choice tariffs, which place them on a solar time-of-use rate. Exports offset usage within each time-of-use period, and remaining net excess energy earns a monthly credit of $0.0419 per kilowatt-hour under the tariff update effective January 1, 2026.",
+  "state_tax_credits": [
     {
-     "name": "Duke Energy Smart $aver Rebates",
-     "amount": "Up to $600 for heat pumps, $200 for smart thermostats, $300 for insulation",
-     "eligible_items": "High-efficiency heat pumps, central air conditioners, smart thermostats, insulation, duct sealing",
-     "url": "https://www.duke-energy.com/home/products/smart-saver"
+      "name": "South Carolina Solar Energy and Small Hydroelectric Tax Credit",
+      "amount": "25% of the cost of a solar energy system, up to $3,500 per year (or 50% of tax liability), with unused credit carried forward for up to 10 years",
+      "eligible_items": "Solar photovoltaic systems, solar thermal systems, and small hydroelectric systems installed on residential property",
+      "details": "South Carolina offers one of the more generous state solar tax credits. The credit can be spread over multiple years if it exceeds the taxpayer's annual liability.",
+      "url": "https://dor.sc.gov/tax/individual-income"
+    }
+  ],
+  "state_rebate_programs": [
+    {
+      "name": "Weatherization Assistance Program",
+      "administrator": "South Carolina Office of Economic Opportunity",
+      "amount": "Average expenditure of approximately $7,000 per home",
+      "eligible_items": "Insulation, air sealing, heating/cooling system repair or replacement, windows, doors",
+      "details": "Federally funded program for income-qualifying households at or below 200% of federal poverty level. Administered through community action agencies across South Carolina.",
+      "url": "https://energy.sc.gov/"
+    }
+  ],
+  "top_utilities": [
+    {
+      "name": "Duke Energy Carolinas (South Carolina)",
+      "programs": [
+        {
+          "name": "Duke Energy Smart $aver Rebates",
+          "amount": "Up to $600 for heat pumps, $200 for smart thermostats, $300 for insulation",
+          "eligible_items": "High-efficiency heat pumps, central air conditioners, smart thermostats, insulation, duct sealing",
+          "url": "https://www.duke-energy.com/home/products/smart-saver"
+        },
+        {
+          "name": "Duke Energy Home Energy Assessment",
+          "amount": "Free online energy assessment",
+          "eligible_items": "Home energy evaluation identifying savings opportunities",
+          "url": "https://www.duke-energy.com/home/products/home-energy-house-call"
+        }
+      ]
     },
     {
-     "name": "Duke Energy Home Energy Assessment",
-     "amount": "Free online energy assessment",
-     "eligible_items": "Home energy evaluation identifying savings opportunities",
-     "url": "https://www.duke-energy.com/home/products/home-energy-house-call"
-    }
-   ]
-  },
-  {
-   "name": "Dominion Energy South Carolina",
-   "programs": [
+      "name": "Dominion Energy South Carolina",
+      "programs": [
+        {
+          "name": "Dominion Energy Conservation Programs",
+          "amount": "Up to $500 for heat pumps, $200 for insulation, $100 for smart thermostats",
+          "eligible_items": "High-efficiency HVAC systems, heat pumps, insulation, smart thermostats",
+          "url": "https://www.dominionenergy.com/south-carolina/save-energy"
+        }
+      ]
+    },
     {
-     "name": "Dominion Energy Conservation Programs",
-     "amount": "Up to $500 for heat pumps, $200 for insulation, $100 for smart thermostats",
-     "eligible_items": "High-efficiency HVAC systems, heat pumps, insulation, smart thermostats",
-     "url": "https://www.dominionenergy.com/south-carolina/save-energy"
+      "name": "Santee Cooper (South Carolina Public Service Authority)",
+      "programs": [
+        {
+          "name": "Residential Rebate Programs",
+          "amount": "Up to $500 for heat pumps, $200 for insulation",
+          "eligible_items": "High-efficiency heat pumps, water heaters, insulation, duct sealing",
+          "url": "https://www.santeecooper.com/save-energy-money/"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "name": "Santee Cooper (South Carolina Public Service Authority)",
-   "programs": [
-    {
-     "name": "Residential Rebate Programs",
-     "amount": "Up to $500 for heat pumps, $200 for insulation",
-     "eligible_items": "High-efficiency heat pumps, water heaters, insulation, duct sealing",
-     "url": "https://www.santeecooper.com/save-energy-money/"
-    }
-   ]
-  }
- ]
+  ]
 }

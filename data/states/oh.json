@@ -1,73 +1,73 @@
 {
- "state_code": "OH",
- "state_name": "Ohio",
- "homes_hear_status": "HOMES: Not listed as launched; HEAR: Not listed as launched",
- "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Not listed as launched. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
- "state_energy_office": "Ohio Development Services Agency - Office of Community Development",
- "state_energy_office_url": "https://www.energy.gov/cmei/scep/wap/weatherization-assistance-program",
- "income_thresholds": {
-  "low_income_80_ami": "For Ohio, 80% of Area Median Income varies by county. In Franklin County (Columbus), 80% AMI for a family of four is approximately $89,200. In Cuyahoga County (Cleveland), it is approximately $84,000.",
-  "moderate_income_150_ami": "For Ohio, 150% of Area Median Income varies by county. In Franklin County (Columbus), 150% AMI for a family of four is approximately $167,250. In Cuyahoga County (Cleveland), it is approximately $157,500."
- },
- "net_metering": "Ohio has net metering rules for customer-owned generating facilities up to the customer's load. Customers receive credit at the retail rate for excess generation, carried forward to subsequent billing periods. Ohio law requires all electric distribution utilities to offer net metering.",
- "state_tax_credits": [],
- "state_rebate_programs": [
-  {
-   "name": "Home Weatherization Assistance Program (HWAP)",
-   "administrator": "Ohio Development Services Agency",
-   "amount": "Average expenditure of approximately $7,200 per home",
-   "eligible_items": "Insulation, air sealing, heating system repair or replacement, windows, doors, health and safety improvements",
-   "details": "Federally funded program for income-qualifying households at or below 200% of federal poverty level. Administered through local community action agencies across Ohio.",
-   "url": "https://www.energy.gov/cmei/scep/wap/weatherization-assistance-program"
+  "state_code": "OH",
+  "state_name": "Ohio",
+  "homes_hear_status": "HOMES: Not listed as launched; HEAR: Not listed as launched",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Not listed as launched. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
+  "state_energy_office": "Ohio Development Services Agency - Office of Community Development",
+  "state_energy_office_url": "https://www.energy.gov/cmei/scep/wap/weatherization-assistance-program",
+  "income_thresholds": {
+    "low_income_80_ami": "For Ohio, 80% of Area Median Income varies by county. In Franklin County (Columbus), 80% AMI for a family of four is approximately $89,200. In Cuyahoga County (Cleveland), it is approximately $84,000.",
+    "moderate_income_150_ami": "For Ohio, 150% of Area Median Income varies by county. In Franklin County (Columbus), 150% AMI for a family of four is approximately $167,250. In Cuyahoga County (Cleveland), it is approximately $157,500."
   },
-  {
-   "name": "Home Energy Assistance Program (HEAP)",
-   "administrator": "Ohio Development Services Agency",
-   "amount": "One-time assistance payment varies by household size and income",
-   "eligible_items": "Heating and cooling bill assistance for income-qualifying households",
-   "details": "Provides assistance with energy bills for eligible low-income Ohio residents. Eligibility is based on income at or below 175% of the federal poverty level.",
-   "url": "https://www.energy.gov/cmei/scep/wap/weatherization-assistance-program"
-  }
- ],
- "top_utilities": [
-  {
-   "name": "AEP Ohio",
-   "programs": [
+  "net_metering": "Under Ohio Administrative Code Rule 4901:1-10-28, when a customer-generator on the utility's standard net metering tariff sends the utility more electricity than it receives in a monthly billing cycle, the excess is converted to a monetary credit at the energy component of the utility's standard service offer. That credit carries forward on future bills. It is not a credit at the full retail rate. A customer-generator must size the system so it does not exceed 120 percent of its electricity requirements at interconnection.",
+  "state_tax_credits": [],
+  "state_rebate_programs": [
     {
-     "name": "AEP Ohio Energy Efficiency Rebates",
-     "amount": "Up to $500 for heat pumps, $300 for smart thermostats and insulation, $50-$200 for ENERGY STAR appliances",
-     "eligible_items": "High-efficiency HVAC systems, heat pumps, smart thermostats, insulation, ENERGY STAR appliances, heat pump water heaters",
-     "url": "https://www.aepohio.com/savings/"
+      "name": "Home Weatherization Assistance Program (HWAP)",
+      "administrator": "Ohio Development Services Agency",
+      "amount": "Average expenditure of approximately $7,200 per home",
+      "eligible_items": "Insulation, air sealing, heating system repair or replacement, windows, doors, health and safety improvements",
+      "details": "Federally funded program for income-qualifying households at or below 200% of federal poverty level. Administered through local community action agencies across Ohio.",
+      "url": "https://www.energy.gov/cmei/scep/wap/weatherization-assistance-program"
     },
     {
-     "name": "AEP Ohio Home Energy Assessment",
-     "amount": "Free in-home or online energy assessment",
-     "eligible_items": "Comprehensive home energy evaluation with energy-saving recommendations",
-     "url": "https://www.aepohio.com/savings/"
+      "name": "Home Energy Assistance Program (HEAP)",
+      "administrator": "Ohio Development Services Agency",
+      "amount": "One-time assistance payment varies by household size and income",
+      "eligible_items": "Heating and cooling bill assistance for income-qualifying households",
+      "details": "Provides assistance with energy bills for eligible low-income Ohio residents. Eligibility is based on income at or below 175% of the federal poverty level.",
+      "url": "https://www.energy.gov/cmei/scep/wap/weatherization-assistance-program"
     }
-   ]
-  },
-  {
-   "name": "Duke Energy Ohio",
-   "programs": [
+  ],
+  "top_utilities": [
     {
-     "name": "Duke Energy Smart $aver Rebates",
-     "amount": "Up to $600 for heat pumps, $200 for smart thermostats, $300 for insulation",
-     "eligible_items": "High-efficiency heat pumps, central air conditioners, smart thermostats, attic insulation, duct sealing",
-     "url": "https://www.duke-energy.com/home/products/smart-saver"
-    }
-   ]
-  },
-  {
-   "name": "FirstEnergy Ohio (Ohio Edison, The Illuminating Company, Toledo Edison)",
-   "programs": [
+      "name": "AEP Ohio",
+      "programs": [
+        {
+          "name": "AEP Ohio Energy Efficiency Rebates",
+          "amount": "Up to $500 for heat pumps, $300 for smart thermostats and insulation, $50-$200 for ENERGY STAR appliances",
+          "eligible_items": "High-efficiency HVAC systems, heat pumps, smart thermostats, insulation, ENERGY STAR appliances, heat pump water heaters",
+          "url": "https://www.aepohio.com/savings/"
+        },
+        {
+          "name": "AEP Ohio Home Energy Assessment",
+          "amount": "Free in-home or online energy assessment",
+          "eligible_items": "Comprehensive home energy evaluation with energy-saving recommendations",
+          "url": "https://www.aepohio.com/savings/"
+        }
+      ]
+    },
     {
-     "name": "Residential Energy Efficiency Programs",
-     "amount": "Varies by measure; rebates for qualifying equipment",
-     "eligible_items": "ENERGY STAR HVAC systems, smart thermostats, insulation, efficient lighting",
-     "url": "https://www.firstenergycorp.com/save_energy.html"
+      "name": "Duke Energy Ohio",
+      "programs": [
+        {
+          "name": "Duke Energy Smart $aver Rebates",
+          "amount": "Up to $600 for heat pumps, $200 for smart thermostats, $300 for insulation",
+          "eligible_items": "High-efficiency heat pumps, central air conditioners, smart thermostats, attic insulation, duct sealing",
+          "url": "https://www.duke-energy.com/home/products/smart-saver"
+        }
+      ]
+    },
+    {
+      "name": "FirstEnergy Ohio (Ohio Edison, The Illuminating Company, Toledo Edison)",
+      "programs": [
+        {
+          "name": "Residential Energy Efficiency Programs",
+          "amount": "Varies by measure; rebates for qualifying equipment",
+          "eligible_items": "ENERGY STAR HVAC systems, smart thermostats, insulation, efficient lighting",
+          "url": "https://www.firstenergycorp.com/save_energy.html"
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }

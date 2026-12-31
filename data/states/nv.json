@@ -1,76 +1,76 @@
 {
- "state_code": "NV",
- "state_name": "Nevada",
- "homes_hear_status": "HOMES: Not listed as launched; HEAR: Not listed as launched",
- "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Not listed as launched. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
- "state_energy_office": "Governor's Office of Energy",
- "state_energy_office_url": "https://energy.nv.gov/",
- "income_thresholds": {
-  "low_income_80_ami": "For Nevada, 80% of Area Median Income varies by county. In Clark County (Las Vegas), 80% AMI for a family of four is approximately $84,400. In Washoe County (Reno), it is approximately $93,450.",
-  "moderate_income_150_ami": "For Nevada, 150% of Area Median Income varies by county. In Clark County (Las Vegas), 150% AMI for a family of four is approximately $147,300. In Washoe County (Reno), it is approximately $175,200."
- },
- "net_metering": "Nevada restored net metering in 2017 after a controversial rollback. Under current rules, residential solar customers receive credits at approximately 75% of the retail rate for excess generation, with the rate declining over time as solar adoption increases. Systems up to 1 MW are eligible.",
- "state_tax_credits": [
-  {
-   "name": "Nevada Solar Energy Systems Tax Abatement",
-   "amount": "Property tax abatement for solar installations; assessed value of solar equipment is partially exempt from property taxes",
-   "eligible_items": "Solar photovoltaic systems, solar thermal systems installed on residential property",
-   "details": "Nevada provides a property tax exemption for renewable energy systems. The assessed value of qualifying solar energy systems is not included in the property valuation for tax purposes.",
-   "url": "https://www.energy.nv.gov/programs/"
-  }
- ],
- "state_rebate_programs": [
-  {
-   "name": "Home Energy Retrofit Opportunities for Seniors (HEROS)",
-   "administrator": "Governor's Office of Energy",
-   "amount": "Up to $6,000 per home for qualifying improvements",
-   "eligible_items": "Insulation, air sealing, HVAC upgrades, duct sealing, water heater replacement",
-   "details": "Program designed for low-income senior homeowners (62+) to improve home energy efficiency and reduce energy costs. Income qualification required.",
-   "url": "https://energy.nv.gov/"
+  "state_code": "NV",
+  "state_name": "Nevada",
+  "homes_hear_status": "HOMES: Not listed as launched; HEAR: Not listed as launched",
+  "homes_hear_details": "Verified December 31, 2026 against the NASEO Home Energy Rebates tracker (HOMES list updated December 9, 2026; HEAR list updated December 4, 2026). HOMES: Not listed as launched. HEAR: Not listed as launched. 'Not listed as launched' means the state does not appear on NASEO's December 2026 launch lists; it does not prove the state declined to participate. Federal 25C and 25D tax credits ended for property placed in service after December 31, 2025 (IRS).",
+  "state_energy_office": "Governor's Office of Energy",
+  "state_energy_office_url": "https://energy.nv.gov/",
+  "income_thresholds": {
+    "low_income_80_ami": "For Nevada, 80% of Area Median Income varies by county. In Clark County (Las Vegas), 80% AMI for a family of four is approximately $84,400. In Washoe County (Reno), it is approximately $93,450.",
+    "moderate_income_150_ami": "For Nevada, 150% of Area Median Income varies by county. In Clark County (Las Vegas), 150% AMI for a family of four is approximately $147,300. In Washoe County (Reno), it is approximately $175,200."
   },
-  {
-   "name": "Weatherization Assistance Program",
-   "administrator": "Nevada Housing Division",
-   "amount": "Average expenditure of approximately $7,500 per home",
-   "eligible_items": "Insulation, air sealing, heating/cooling system repair or replacement, windows, doors",
-   "details": "Federally funded program for income-qualifying households at or below 200% of federal poverty level.",
-   "url": "https://housing.nv.gov/"
-  }
- ],
- "top_utilities": [
-  {
-   "name": "NV Energy",
-   "programs": [
+  "net_metering": "The Public Utilities Commission of Nevada says the current net metering tier is Tier 4, which credits excess energy at 75% of the retail rate. Tier 4 is open and has no capacity limit. The rate structure applies to renewable energy systems of not more than 25 kilowatts. Customers who sign up under Tier 4 keep that rate for 20 years at the original location. Earlier tiers of 95%, 88%, and 81% are closed.",
+  "state_tax_credits": [
     {
-     "name": "Residential Energy Efficiency Rebates",
-     "amount": "Up to $1,800 for heat pumps, $750 for smart thermostats and insulation, $50-$200 for ENERGY STAR appliances",
-     "eligible_items": "High-efficiency HVAC systems, heat pumps, insulation, smart thermostats, ENERGY STAR windows, duct sealing",
-     "url": "https://www.nvenergy.com/save-with-powershift"
+      "name": "Nevada Solar Energy Systems Tax Abatement",
+      "amount": "Property tax abatement for solar installations; assessed value of solar equipment is partially exempt from property taxes",
+      "eligible_items": "Solar photovoltaic systems, solar thermal systems installed on residential property",
+      "details": "Nevada provides a property tax exemption for renewable energy systems. The assessed value of qualifying solar energy systems is not included in the property valuation for tax purposes.",
+      "url": "https://www.energy.nv.gov/programs/"
+    }
+  ],
+  "state_rebate_programs": [
+    {
+      "name": "Home Energy Retrofit Opportunities for Seniors (HEROS)",
+      "administrator": "Governor's Office of Energy",
+      "amount": "Up to $6,000 per home for qualifying improvements",
+      "eligible_items": "Insulation, air sealing, HVAC upgrades, duct sealing, water heater replacement",
+      "details": "Program designed for low-income senior homeowners (62+) to improve home energy efficiency and reduce energy costs. Income qualification required.",
+      "url": "https://energy.nv.gov/"
     },
     {
-     "name": "Free Home Energy Assessment",
-     "amount": "Free",
-     "eligible_items": "Comprehensive home energy evaluation with free installation of LEDs, smart power strips, and low-flow devices",
-     "url": "https://www.nvenergy.com/save-with-powershift"
+      "name": "Weatherization Assistance Program",
+      "administrator": "Nevada Housing Division",
+      "amount": "Average expenditure of approximately $7,500 per home",
+      "eligible_items": "Insulation, air sealing, heating/cooling system repair or replacement, windows, doors",
+      "details": "Federally funded program for income-qualifying households at or below 200% of federal poverty level.",
+      "url": "https://housing.nv.gov/"
+    }
+  ],
+  "top_utilities": [
+    {
+      "name": "NV Energy",
+      "programs": [
+        {
+          "name": "Residential Energy Efficiency Rebates",
+          "amount": "Up to $1,800 for heat pumps, $750 for smart thermostats and insulation, $50-$200 for ENERGY STAR appliances",
+          "eligible_items": "High-efficiency HVAC systems, heat pumps, insulation, smart thermostats, ENERGY STAR windows, duct sealing",
+          "url": "https://www.nvenergy.com/save-with-powershift"
+        },
+        {
+          "name": "Free Home Energy Assessment",
+          "amount": "Free",
+          "eligible_items": "Comprehensive home energy evaluation with free installation of LEDs, smart power strips, and low-flow devices",
+          "url": "https://www.nvenergy.com/save-with-powershift"
+        },
+        {
+          "name": "Solar Generations Rebate Program",
+          "amount": "Rebates vary; declining block structure as capacity is filled",
+          "eligible_items": "Rooftop solar photovoltaic systems",
+          "url": "https://www.nvenergy.com/cleanenergy/solar-generations"
+        }
+      ]
     },
     {
-     "name": "Solar Generations Rebate Program",
-     "amount": "Rebates vary; declining block structure as capacity is filled",
-     "eligible_items": "Rooftop solar photovoltaic systems",
-     "url": "https://www.nvenergy.com/cleanenergy/solar-generations"
+      "name": "Valley Electric Association",
+      "programs": [
+        {
+          "name": "Energy Efficiency Rebates",
+          "amount": "Varies by measure",
+          "eligible_items": "High-efficiency HVAC, water heaters, insulation",
+          "url": "https://www.vea.coop/"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "name": "Valley Electric Association",
-   "programs": [
-    {
-     "name": "Energy Efficiency Rebates",
-     "amount": "Varies by measure",
-     "eligible_items": "High-efficiency HVAC, water heaters, insulation",
-     "url": "https://www.vea.coop/"
-    }
-   ]
-  }
- ]
+  ]
 }
