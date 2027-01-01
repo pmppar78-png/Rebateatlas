@@ -14,6 +14,14 @@ const esc = s => s.replace(/&(?!(?:amp|lt|gt|quot|#39|rsquo|nbsp);)/g, '&amp;');
 const links = s => [...s.matchAll(/<a\b[^>]*\bhref="(https?:\/\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/gi)].map(m => ({url:m[1],name:plain(m[2]),html:m[0]}));
 const host = u => { try { return new URL(u.replace(/&amp;/g,'&')).hostname.replace(/^www\./,''); } catch { return ''; } };
 
+function isPartner(x) {
+ const url=x.url||'',name=x.name||'',html=x.html||'';
+ if(/\bsponsored\b|ra-affiliate|data-provider=|data-affiliate|affiliate-link/i.test(html))return true;
+ if(/thumbtack\.com|angi\.com|homeadvisor\.com|modernize\.com|energysage\.com|solarreviews\.com|amazon\.|amzn\.to|impact\.com|impactradius|sjv\.io|ojrq\.net|7tiv\.net|pxf\.io|awin1\.com|anrdoezrs|dpbolvw|jdoqocy|kqzyfj|tkqlhce|shareasale|skimresources|sovrn|linksynergy|mosaic|sunpower/i.test(url))return true;
+ if(/[?&](?:amp;)?(?:irclickid|irgwc|utm_source|subid\d*|clickid|aff(?:iliate)?(?:id)?|tag|ref)=/i.test(url))return true;
+ return /\b(?:get (?:free )?quotes?|request (?:a |free )?quotes?|compare quotes)\b|\b(?:Thumbtack|Angi|HomeAdvisor|Modernize|EnergySage|SolarReviews)\b/i.test(name) || /\/go\/|\/out\/|\/redirect\//i.test(url);
+}
+
 function processHTML(input, rel, collect) {
  const es = /<html\b[^>]*\blang=["']es/i.test(input) || (rel || '').startsWith('es/');
  const edition = es ? 'Edición 2027' : '2027 Edition';
@@ -289,6 +297,8 @@ function processHTML(input, rel, collect) {
      }
    }
 
+   matched=matched.filter(hit=>!links(hit.li).some(x=>isPartner(x)));
+
    const dateText=es?'fecha original de consulta '+r.date:'original check date '+r.date;
    let insertion, where;
    if(matched.length){
@@ -297,181 +307,72 @@ function processHTML(input, rel, collect) {
      insertion=' <span class="source-check-date">('+short+': '+dateText+'.)</span>';
      where=hit.index+hit.li.lastIndexOf('</li>');
      r.destination='specific source entry';
-   }else{
-     
- // Attach each check date directly after every relevant named source.
- const dateNote=' <span class="source-check-date">('+(es?'consultado el ':'checked ')+r.date+')</span>';
- let selectedLists=[];
- if(target && (target.list || links(s.slice(target.after,target.end)).length))selectedLists=[target];
- else {
-   selectedLists=[...lists];
-   const official=selectedLists.filter(x=>x.official);
-   if(official.length)selectedLists=official;
- }
- function sourceCandidates(chosen){
-   const result=[];
-   for(const l of chosen){
-     const start=l.list?l.list.openEnd:l.after;
-     const end=l.list?l.list.end:l.end;
-     const area=s.slice(start,end);
-     for(const m of area.matchAll(/<a\b[^>]*\bhref="(https?:\/\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/gi)){
-       result.push({url:m[1],name:plain(m[2]),html:m[0],index:start+m.index,end:start+m.index+m[0].length});
-     }
-   }
-   return result;
- }
- const edits=[];
- let extra=[];
- function annotate(c){
-   const next=s.slice(c.end,c.end+250);
-   const adjacent=next.match(/^\s*(?:<span class="source-check-date">([\s\S]*?)<\/span>|\((?:checked|verified|consultado el)\s+([^)]+)\))/i);
-   if(adjacent && (adjacent[1]||adjacent[2]||'').includes(r.date))return;
-   const liStart=s.lastIndexOf('<li',c.index);
-   const liEnd=s.indexOf('</li>',c.end);
-   if(liStart>=0&&liEnd>=0){
-     const li=s.slice(liStart,liEnd);
-     if(links(li).length===1 && (li.includes('class="source-check-date"')||li.includes('(checked '+r.date+')')||li.includes('(consultado el '+r.date+')')) && li.includes(r.date))return;
-   }
-   edits.push(c.end);
- }
- const candidates=sourceCandidates(selectedLists);
- const uniqueSources=[];
- for(const x of own)if(!uniqueSources.some(y=>y.url===x.url))uniqueSources.push(x);
- let handled=true;
-
- if(uniqueSources.length){
-   for(const x of uniqueSources){
-     const hits=sourceCandidates([...selectedLists,...lists.filter(l=>!selectedLists.includes(l))]).filter(c=>c.url===x.url);
-     if(hits.length)annotate(hits[0]);
-     else extra.push(x);
-   }
- }else if(/^(HUD|EIA)$/i.test(context)){
-   const hits=candidates.filter(c=>new RegExp('\\b'+context+'\\b','i').test(c.name));
-   if(hits.length)for(const c of hits)annotate(c);
-   else{
-     for(const m of s.matchAll(/<a\b[^>]*\bhref="(https?:\/\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/gi)){
-       if(!isVisible(s,m.index))continue;
-       const h=host(m[1]);
-       if((context==='HUD'&&(h==='hud.gov'||h.endsWith('.hud.gov')||h.includes('huduser')))||(context==='EIA'&&(h==='eia.gov'||h.endsWith('.eia.gov')))){
-         extra.push({url:m[1],name:plain(m[2]),html:m[0]});
-         break;
-       }
-     }
-     if(!extra.length)extra.push({url:'',name:context,html:context});
-   }
- }else if(/program status$/.test(r.label)&&context&&!/[<>]/.test(r.context)){
-   const names=context.replace(/^Sources?:\s*/i,'').replace(/\.$/,'').split(/\s*;\s*/).filter(Boolean);
-   for(const name of names){
-     const clean=name.replace(/^Sources?:\s*/i,'').trim();
-     const n=clean.toLowerCase();
-     let hit=candidates.find(c=>c.name.toLowerCase()===n);
-     if(!hit&&/naseo/.test(n))hit=candidates.find(c=>/naseo/.test(c.name.toLowerCase()));
-     if(!hit&&/^irs\b/.test(n))hit=candidates.find(c=>/^irs\b/i.test(c.name));
-     if(!hit)hit=candidates.find(c=>c.name.toLowerCase().startsWith(n+' ')||c.name.toLowerCase().startsWith(n+':'));
-     if(hit)annotate(hit);
-     else extra.push({url:'',name:clean,html:esc(clean)});
-   }
- }else{
-   for(const c of candidates)annotate(c);
-   for(const l of selectedLists){
-     if(!l.list)continue;
-     for(const m of s.slice(l.list.openEnd,l.list.end).matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)){
-       if(/^<li class="source-check-date"/.test(m[0])||/<a\b/i.test(m[1])||!plain(m[1]))continue;
-       if(m[1].includes(r.date))continue;
-       edits.push(l.list.openEnd+m.index+m[0].lastIndexOf('</li>'));
-     }
-   }
-   if(!candidates.length&&!edits.length){
-     const main=s.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i);
-     const content=main?main[1]:s.split(/<footer\b/i)[0];
-     const visible=content.split(PROTECTED).filter((_,i)=>i%2===0).join('');
-     for(const x of links(visible)){
-       if(!x.name||/\bsponsored\b/i.test(x.html)||/mosaic|sunpower/i.test(x.url+' '+x.name))continue;
-       if(/rebateatlas\.org/.test(host(x.url)))continue;
-       if(!extra.some(y=>y.url===x.url))extra.push({url:x.url,name:x.name,html:'<a href="'+x.url+'" class="inline-link" target="_blank" rel="noopener">'+esc(x.name)+'</a>'});
-     }
-     if(!extra.length&&rel==='zip/index.html'){
-       for(const name of ['U.S. Census Bureau 2020 ZIP Code Tabulation Area to county relationship file','EIA-861 2024 Service Territory file','EIA-861 2024 sales file','NASEO Home Energy Rebates tracker','HUD FY2026 Income Limits']){
-         extra.push({url:'',name:name,html:name});
-       }
-     }
-     if(!extra.length){
-        const named={"metro/index.html":["NASEO Home Energy Rebates tracker","City and utility energy rebate programs"],"utilities/index.html":["Utility program pages"],"affiliate-disclosure.html":["U.S. Federal Trade Commission's Endorsement Guides"],"disclaimer.html":["IRS"],"faq.html":["IRS guidance","U.S. Department of Energy","NASEO rebate tracker","State energy offices","Utility program pages","DSIRE"],"guides/rebate-glossary.html":["HUD","Air-Conditioning, Heating, and Refrigeration Institute (AHRI)","U.S. Department of Energy","NASEO"],"tools/index.html":["HUD FY2026 Income Limits","EIA state prices"]};
-        if(named[rel])for(const name of named[rel])extra.push({url:'',name:name,html:esc(name.replace(/'/g,"&#39;"))});
-        else handled=false;
+   
+    }else{
+      let l=target || [...lists].sort((a,b)=>Number(b.official)-Number(a.official))[0] || null;
+      const unique=[];
+      for(const x of own)if(!unique.some(y=>y.url===x.url))unique.push(x);
+      const named=[];
+      if(unique.length){
+        for(const x of unique)named.push({html:x.html,text:x.name,url:x.url});
+      }else if(context && !/[<>]/.test(r.context) && context.length<240 && !/ — opening note$/.test(r.label)){
+        let c=context.replace(/[.]\s*$/,'');
+        let parts=[c];
+        // These phrases describe one provider's website or group of pages.
+        const single=/^(?:Duke Energy Indiana's|LG&E and KU's)\b/i.test(c);
+        if(!single){
+          parts=c.split(/\s*;\s*|,\s*(?:and\s+)?|\s+(?:and|y)\s+/i).map(x=>x.trim()).filter(Boolean);
+        }
+        for(const part of parts)named.push({html:esc(part),text:part,url:''});
       }
-   }
- }
- if(handled){
-   for(const pos of [...new Set(edits)].sort((a,b)=>b-a))s=s.slice(0,pos)+dateNote+s.slice(pos);
-   if(extra.length){
-     const current=sourceLists(s);
-     const l=(target&&current.find(x=>x.head===target.head))||[...current].sort((a,b)=>Number(b.official)-Number(a.official))[0]||null;
-     let entries='';
-     for(const x of extra){
-       if(s.includes(x.html+dateNote)||entries.includes(x.html+dateNote))continue;
-       entries+='<li>'+x.html+dateNote+'</li>';
-     }
-     if(entries){
-       const generated=s.indexOf('<section class="source-check-dates"');
-       if(!l&&generated>=0){
-         const at=s.indexOf('</ul>',generated);
-         s=s.slice(0,at)+entries+s.slice(at);
-       }else if(l&&l.list){
-         s=s.slice(0,l.list.end)+entries+s.slice(l.list.end);
-       }else if(l){
-         s=s.slice(0,l.end)+'<ul>'+entries+'</ul>\n'+s.slice(l.end);
-       }else{
-         const article=s.lastIndexOf('</article>');
-         const main=s.lastIndexOf('</main>');
-         const at=article>=0?article:main>=0?main:(s.lastIndexOf('<footer')>=0?s.lastIndexOf('<footer'):s.lastIndexOf('</body>'));
-         if(at<0)throw new Error('No visible destination for check date in '+rel);
-         s=s.slice(0,at)+'<section class="source-check-dates"><h2>'+(es?'Fuentes':'Sources')+'</h2><ul>'+entries+'</ul></section>\n'+s.slice(at);
-       }
-     }
-   }
-   r.destination='named sources';
-   continue;
- }
 
-let l=target || [...lists].sort((a,b)=>Number(b.official)-Number(a.official))[0] || null;
-     let source='';
-     const unique=[];
-     for(const x of own)if(!unique.some(y=>y.url===x.url))unique.push(x);
-     // If the check cited one specific external source, that entry names and links it.
-     if(unique.length===1){
-       source=unique[0].html+' — ';
-     }else if(unique.length>1 && r.kind==='check' && /program status$/.test(r.label)){
-       source='Sources: '+unique.map(x=>esc(x.name)).join('; ')+' — ';
-     }else if(context && !/[<>]/.test(r.context) && context.length<240){
-       const c=context.replace(/[.]\s*$/,'');
-       const multi=/\b(?:and|y)\b|,|;/.test(c);
-       if(c)source=(es?(multi?'Fuentes: ':'Fuente: '):(multi?'Sources: ':'Source: '))+esc(c)+' — ';
-     }
-     const dateSentence=es?'fecha original de consulta: '+r.date+'.':'original check date: '+r.date+'.';
-     const entry='<li class="source-check-date">'+source+r.label+': '+dateSentence+'</li>';
-     if(l && l.list){
-       where=l.list.end;insertion=entry;
-       r.destination='separate source-list entry';
-     }else if(l){
-       where=l.end;insertion='<ul>'+entry+'</ul>\n';
-       r.destination='source section';
-     }else{
-       const existing=s.indexOf('<section class="source-check-dates"');
-       if(existing>=0){
-         where=s.indexOf('</ul>',existing);insertion=entry;
-       }else{
-         const article=s.lastIndexOf('</article>');
-         const main=s.lastIndexOf('</main>');
-         where=article>=0?article:main>=0?main:(s.lastIndexOf('<footer')>=0?s.lastIndexOf('<footer'):s.lastIndexOf('</body>'));
-         // Keep the section inside the page's main content container when possible.
-         if(where<0)throw new Error('No visible destination for check date in '+rel);
-         insertion='<section class="source-check-dates"><h2>'+(es?'Fechas de consulta':'Source check dates')+'</h2><ul>'+entry+'</ul></section>\n';
-       }
-       r.destination='new source-date section';
-     }
-   }
-   s=s.slice(0,where)+insertion+s.slice(where);
+      const dateNote=' <span class="source-check-date">('+(es?'consultado el ':'checked ')+r.date+')</span>';
+      let entry='';
+      const allowed=named.filter(x=>!isPartner({url:x.url,name:x.text,html:x.html}));
+      for(const x of allowed){
+        // Reuse a date already present directly on this exact cited source.
+        if(x.url){
+          const existing=lists.some(source=>{
+            const area=source.list?s.slice(source.list.openEnd,source.list.end):s.slice(source.after,source.end);
+            for(const m of area.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>[\s\S]*?<\/a>/gi)){
+              if(m[1]!==x.url)continue;
+              const next=area.slice(m.index+m[0].length,m.index+m[0].length+160);
+              if(/^\s*(?:<span class="source-check-date">|\((?:checked|consultado el))/.test(next)&&next.split(/<\/li>|<\/span>|\.\s/)[0].includes(r.date))return true;
+            }
+            return false;
+          });
+          if(existing)continue;
+        }
+        const item='<li class="source-named-check">'+x.html+dateNote+'</li>';
+        if(!s.includes(item)&&!entry.includes(item))entry+=item;
+      }
+
+      if(!entry){
+        // The page's replacement sentence is already dateless. Do not spread a date.
+        r.destination=allowed.length?'already recorded':'dateless fallback';
+        continue;
+      }
+      if(l && l.list){
+        where=l.list.end;insertion=entry;
+        r.destination='separate source-list entry';
+      }else if(l){
+        where=l.end;insertion='<ul>'+entry+'</ul>\n';
+        r.destination='source section';
+      }else{
+        const existing=s.indexOf('<section class="source-check-dates"');
+        if(existing>=0){
+          where=s.indexOf('</ul>',existing);insertion=entry;
+        }else{
+          const article=s.lastIndexOf('</article>');
+          const main=s.lastIndexOf('</main>');
+          where=article>=0?article:main>=0?main:(s.lastIndexOf('<footer')>=0?s.lastIndexOf('<footer'):s.lastIndexOf('</body>'));
+          if(where<0)throw new Error('No visible destination for check date in '+rel);
+          insertion='<section class="source-check-dates"><h2>'+(es?'Fuentes':'Sources')+'</h2><ul>'+entry+'</ul></section>\n';
+        }
+        r.destination='new source-date section';
+      }
+    }
+s=s.slice(0,where)+insertion+s.slice(where);
  }
  s=s.replace(/<!--moved-check-\d+-->/g,'');
  if(collect)collect.push(...records.map(({id,date,label,kind,destination,context})=>({date,label,kind,destination,context:plain(context)})));
