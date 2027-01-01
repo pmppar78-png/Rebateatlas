@@ -36,4 +36,35 @@ function walk(dir) {
 }
 walk(root);
 if (!pages) throw new Error('No copyright footers found');
+
+// Final guard: every copyright notice in served HTML must use the current edition year.
+const CURRENT_YEAR = '2027';
+const copyrightErrors = [];
+function checkCopyright(dir) {
+ for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+   if (entry.name.startsWith('.')) continue;
+   const full = path.join(dir, entry.name);
+   if (entry.isDirectory()) {
+     if (!(dir === root && skipped.has(entry.name))) checkCopyright(full);
+   } else if (entry.isFile() && entry.name.endsWith('.html')) {
+     const html = fs.readFileSync(full, 'utf8');
+     const re = /(?:©|&copy;|&#169;|&#x0*a9;|\\u00a9)(?:\s|&nbsp;|&#160;|<[^>]*>)*((?:19|20)\d{2})(?:\s*(?:[-–—]|&#8211;|&ndash;)\s*(?:<[^>]*>|\s)*((?:19|20)\d{2}))?/gi;
+     let m;
+     while ((m = re.exec(html))) {
+       const years = [m[1], m[2]].filter(Boolean);
+       // For a range, the ending year is the current copyright year.
+       const shown = years[years.length - 1];
+       if (shown !== CURRENT_YEAR) {
+         const line = html.slice(0, m.index).split('\n').length;
+         copyrightErrors.push(path.relative(root, full) + ':' + line + ': ' + m[0]);
+       }
+     }
+   }
+ }
+}
+checkCopyright(root);
+if (copyrightErrors.length) {
+ throw new Error('Copyright year must be ' + CURRENT_YEAR + ':\n' + copyrightErrors.join('\n'));
+}
+
 console.log('Footer year 2027: ' + pages + ' HTML pages, ' + changed + ' updated');
