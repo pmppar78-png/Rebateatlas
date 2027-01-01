@@ -1823,3 +1823,19 @@ main table {
     overflow-wrap: break-word;
   }
 }
+
+/* Let stacked phone cards flow with the page in every wrapper. The :has()
+   function cannot be nested, so check the table's header columns directly. */
+@media screen and (max-width: 640px) {
+  html body main :has(> table:not(.utility-main-table) > thead > tr > :nth-child(3)),
+  html body main table:has(> thead > tr > :nth-child(3)):not(.utility-main-table) {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  html body main :is(div, section, article, aside, figure):has(table:not(.utility-main-table) > thead > tr > :nth-child(3)) {
+    max-height: none !important;
+    overflow: visible !important;
+  }
+}
