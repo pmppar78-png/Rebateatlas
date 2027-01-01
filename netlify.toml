@@ -1,5 +1,5 @@
 [build]
-  command = "node scripts/write-footer-year.cjs && node scripts/apply-2027-labels.cjs && node scripts/build-site-index.mjs && node scripts/add-metro-sitemap.cjs && node scripts/validate-generated.cjs && node scripts/write-footer-year.cjs"
+  command = "node scripts/write-footer-year.cjs && node scripts/apply-2027-labels.cjs && node scripts/build-site-index.mjs && node scripts/add-metro-sitemap.cjs && node scripts/responsive-tables.cjs && node scripts/validate-generated.cjs && node scripts/write-footer-year.cjs"
   publish = "."
   functions = "netlify/functions"
 

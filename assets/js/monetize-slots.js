@@ -376,6 +376,10 @@
         restore('max-height',original.height,original.hp);
         restore('overflow-y',original.overflow,original.op);
         if(window.innerWidth>600)return;
+        // Stacked phone cards flow with the page instead of scrolling inside
+        // a capped container. Other tables retain their existing behavior.
+        if(table.matches('main table:not(.utility-main-table)') &&
+           table.tHead && table.tHead.querySelector(':scope > tr > :nth-child(3)'))return;
         var button=block.querySelector('a.ra-affiliate-cta');
         if(!button)return;
         var limitY=Math.min(1480,Math.max(1200,window.innerHeight*2-120));
