@@ -112,8 +112,8 @@
     }
 
 
-  // 6. Freshness line on every program card and program table (Stream D, December 31, 2026).
-  var VERIFIED_TEXT = 'Verified December 31, 2026.';
+  // 6. Freshness line on every program card and program table (Stream D).
+  var VERIFIED_TEXT = '2027 Edition.';
   function hasVerified(el) { return /verified/i.test(el.textContent || ''); }
   function stamp(after) {
     var p = document.createElement('p');
