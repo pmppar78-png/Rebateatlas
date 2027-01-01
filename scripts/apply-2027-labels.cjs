@@ -14,6 +14,14 @@ const esc = s => s.replace(/&(?!(?:amp|lt|gt|quot|#39|rsquo|nbsp);)/g, '&amp;');
 const links = s => [...s.matchAll(/<a\b[^>]*\bhref="(https?:\/\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/gi)].map(m => ({url:m[1],name:plain(m[2]),html:m[0]}));
 const host = u => { try { return new URL(u.replace(/&amp;/g,'&')).hostname.replace(/^www\./,''); } catch { return ''; } };
 
+function isPartner(x) {
+ const url=x.url||'',name=x.name||'',html=x.html||'';
+ if(/\bsponsored\b|ra-affiliate|data-provider=|data-affiliate|affiliate-link/i.test(html))return true;
+ if(/thumbtack\.com|angi\.com|homeadvisor\.com|modernize\.com|energysage\.com|solarreviews\.com|amazon\.|amzn\.to|impact\.com|impactradius|sjv\.io|ojrq\.net|7tiv\.net|pxf\.io|awin1\.com|anrdoezrs|dpbolvw|jdoqocy|kqzyfj|tkqlhce|shareasale|skimresources|sovrn|linksynergy|mosaic|sunpower/i.test(url))return true;
+ if(/[?&](?:amp;)?(?:irclickid|irgwc|utm_source|subid\d*|clickid|aff(?:iliate)?(?:id)?|tag|ref)=/i.test(url))return true;
+ return /\b(?:get (?:free )?quotes?|request (?:a |free )?quotes?|compare quotes)\b|\b(?:Thumbtack|Angi|HomeAdvisor|Modernize|EnergySage|SolarReviews)\b/i.test(name) || /\/go\/|\/out\/|\/redirect\//i.test(url);
+}
+
 function processHTML(input, rel, collect) {
  const es = /<html\b[^>]*\blang=["']es/i.test(input) || (rel || '').startsWith('es/');
  const edition = es ? 'Edición 2027' : '2027 Edition';
@@ -289,6 +297,8 @@ function processHTML(input, rel, collect) {
      }
    }
 
+   matched=matched.filter(hit=>!links(hit.li).some(x=>isPartner(x)));
+
    const dateText=es?'fecha original de consulta '+r.date:'original check date '+r.date;
    let insertion, where;
    if(matched.length){
@@ -297,45 +307,72 @@ function processHTML(input, rel, collect) {
      insertion=' <span class="source-check-date">('+short+': '+dateText+'.)</span>';
      where=hit.index+hit.li.lastIndexOf('</li>');
      r.destination='specific source entry';
-   }else{
-     let l=target || [...lists].sort((a,b)=>Number(b.official)-Number(a.official))[0] || null;
-     let source='';
-     const unique=[];
-     for(const x of own)if(!unique.some(y=>y.url===x.url))unique.push(x);
-     // If the check cited one specific external source, that entry names and links it.
-     if(unique.length===1){
-       source=unique[0].html+' — ';
-     }else if(unique.length>1 && r.kind==='check' && /program status$/.test(r.label)){
-       source='Sources: '+unique.map(x=>esc(x.name)).join('; ')+' — ';
-     }else if(context && !/[<>]/.test(r.context) && context.length<240){
-       const c=context.replace(/[.]\s*$/,'');
-       const multi=/\b(?:and|y)\b|,|;/.test(c);
-       if(c)source=(es?(multi?'Fuentes: ':'Fuente: '):(multi?'Sources: ':'Source: '))+esc(c)+' — ';
-     }
-     const dateSentence=es?'fecha original de consulta: '+r.date+'.':'original check date: '+r.date+'.';
-     const entry='<li class="source-check-date">'+source+r.label+': '+dateSentence+'</li>';
-     if(l && l.list){
-       where=l.list.end;insertion=entry;
-       r.destination='separate source-list entry';
-     }else if(l){
-       where=l.end;insertion='<ul>'+entry+'</ul>\n';
-       r.destination='source section';
-     }else{
-       const existing=s.indexOf('<section class="source-check-dates"');
-       if(existing>=0){
-         where=s.indexOf('</ul>',existing);insertion=entry;
-       }else{
-         const article=s.lastIndexOf('</article>');
-         const main=s.lastIndexOf('</main>');
-         where=article>=0?article:main>=0?main:(s.lastIndexOf('<footer')>=0?s.lastIndexOf('<footer'):s.lastIndexOf('</body>'));
-         // Keep the section inside the page's main content container when possible.
-         if(where<0)throw new Error('No visible destination for check date in '+rel);
-         insertion='<section class="source-check-dates"><h2>'+(es?'Fechas de consulta':'Source check dates')+'</h2><ul>'+entry+'</ul></section>\n';
-       }
-       r.destination='new source-date section';
-     }
-   }
-   s=s.slice(0,where)+insertion+s.slice(where);
+   
+    }else{
+      let l=target || [...lists].sort((a,b)=>Number(b.official)-Number(a.official))[0] || null;
+      const unique=[];
+      for(const x of own)if(!unique.some(y=>y.url===x.url))unique.push(x);
+      const named=[];
+      if(unique.length){
+        for(const x of unique)named.push({html:x.html,text:x.name,url:x.url});
+      }else if(context && !/[<>]/.test(r.context) && context.length<240 && !/ — opening note$/.test(r.label)){
+        let c=context.replace(/[.]\s*$/,'');
+        let parts=[c];
+        // These phrases describe one provider's website or group of pages.
+        const single=/^(?:Duke Energy Indiana's|LG&E and KU's)\b/i.test(c);
+        if(!single){
+          parts=c.split(/\s*;\s*|,\s*(?:and\s+)?|\s+(?:and|y)\s+/i).map(x=>x.trim()).filter(Boolean);
+        }
+        for(const part of parts)named.push({html:esc(part),text:part,url:''});
+      }
+
+      const dateNote=' <span class="source-check-date">('+(es?'consultado el ':'checked ')+r.date+')</span>';
+      let entry='';
+      const allowed=named.filter(x=>!isPartner({url:x.url,name:x.text,html:x.html}));
+      for(const x of allowed){
+        // Reuse a date already present directly on this exact cited source.
+        if(x.url){
+          const existing=lists.some(source=>{
+            const area=source.list?s.slice(source.list.openEnd,source.list.end):s.slice(source.after,source.end);
+            for(const m of area.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>[\s\S]*?<\/a>/gi)){
+              if(m[1]!==x.url)continue;
+              const next=area.slice(m.index+m[0].length,m.index+m[0].length+160);
+              if(/^\s*(?:<span class="source-check-date">|\((?:checked|consultado el))/.test(next)&&next.split(/<\/li>|<\/span>|\.\s/)[0].includes(r.date))return true;
+            }
+            return false;
+          });
+          if(existing)continue;
+        }
+        const item='<li class="source-named-check">'+x.html+dateNote+'</li>';
+        if(!s.includes(item)&&!entry.includes(item))entry+=item;
+      }
+
+      if(!entry){
+        // The page's replacement sentence is already dateless. Do not spread a date.
+        r.destination=allowed.length?'already recorded':'dateless fallback';
+        continue;
+      }
+      if(l && l.list){
+        where=l.list.end;insertion=entry;
+        r.destination='separate source-list entry';
+      }else if(l){
+        where=l.end;insertion='<ul>'+entry+'</ul>\n';
+        r.destination='source section';
+      }else{
+        const existing=s.indexOf('<section class="source-check-dates"');
+        if(existing>=0){
+          where=s.indexOf('</ul>',existing);insertion=entry;
+        }else{
+          const article=s.lastIndexOf('</article>');
+          const main=s.lastIndexOf('</main>');
+          where=article>=0?article:main>=0?main:(s.lastIndexOf('<footer')>=0?s.lastIndexOf('<footer'):s.lastIndexOf('</body>'));
+          if(where<0)throw new Error('No visible destination for check date in '+rel);
+          insertion='<section class="source-check-dates"><h2>'+(es?'Fuentes':'Sources')+'</h2><ul>'+entry+'</ul></section>\n';
+        }
+        r.destination='new source-date section';
+      }
+    }
+s=s.slice(0,where)+insertion+s.slice(where);
  }
  s=s.replace(/<!--moved-check-\d+-->/g,'');
  if(collect)collect.push(...records.map(({id,date,label,kind,destination,context})=>({date,label,kind,destination,context:plain(context)})));

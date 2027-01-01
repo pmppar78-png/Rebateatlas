@@ -115,7 +115,7 @@
       if (t.state_energy_office_url) html += '<p>State energy office: <a href="' + esc(t.state_energy_office_url) + '" class="inline-link" target="_blank" rel="noopener">' + esc(t.state_energy_office) + '</a>.</p>';
     });
     if (!shown) html += '<p>The HOMES and HEAR tracker covers the 50 states and Washington, D.C.</p>';
-    else html += '<p class="verified-line">Program details verified December 31, 2026.</p>';
+    else html += '<p class="verified-line">2027 Edition.</p>';
 
     // AMI
     html += '<h3>Income lines (HUD FY2026) for a household of ' + esc(size) + '</h3>';

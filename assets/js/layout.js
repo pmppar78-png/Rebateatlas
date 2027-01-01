@@ -112,9 +112,9 @@
     }
 
 
-  // 6. Freshness line on every program card and program table (Stream D, December 31, 2026).
-  var VERIFIED_TEXT = 'Verified December 31, 2026.';
-  function hasVerified(el) { return /verified/i.test(el.textContent || ''); }
+  // 6. Freshness line on every program card and program table (Stream D).
+  var VERIFIED_TEXT = (/^es(?:-|$)/i.test(document.documentElement.lang || '') || /^\/es(?:\/|$)/i.test(location.pathname)) ? 'Edición 2027.' : '2027 Edition.';
+  function hasVerified(el) { return /verified|2027 Edition|Edición 2027/i.test(el.textContent || ''); }
   function stamp(after) {
     var p = document.createElement('p');
     p.className = 'verified-line sources-verified';
@@ -142,7 +142,7 @@
       var capText = cap ? cap.textContent : '';
       var isProgram = /program|rebate|credit|status|incentive|upgrade|combination|installation year|available through/i.test(headText + ' ' + capText);
       if (!isProgram) continue;
-      if (/verified/i.test(capText)) continue;
+      if (/verified|2027 Edition|Edición 2027/i.test(capText)) continue;
       var wrap = tb.closest('.table-scroll') || tb;
       var next = wrap.nextElementSibling;
       if (next && next.classList && next.classList.contains('verified-line')) { tb.setAttribute('data-verified-line', 'true'); continue; }

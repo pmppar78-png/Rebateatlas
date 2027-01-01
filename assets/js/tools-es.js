@@ -172,7 +172,7 @@
       }
       var upgrades = opts.upgrades || [];
       var html = '<h2>Reembolsos disponibles para el código postal ' + esc(zip) + ' (' + esc(st.name) + ')</h2>';
-      html += '<p>Estado de HOMES y HEAR verificado el 31 de diciembre de 2026 con el <a href="https://www.naseo.org/topics/home-energy-rebates" target="_blank" rel="noopener">registro de reembolsos de energía para el hogar de NASEO</a>. <a href="/states/' + esc(st.slug) + '/">Abrir la página completa de reembolsos de ' + esc(st.name) + ' (en inglés)</a>.</p>';
+      html += '<p>El estado de HOMES y HEAR proviene del <a href="https://www.naseo.org/topics/home-energy-rebates" target="_blank" rel="noopener">registro de reembolsos de energía para el hogar de NASEO</a> (consultado el 31 de diciembre de 2026). <a href="/states/' + esc(st.slug) + '/">Abrir la página completa de reembolsos de ' + esc(st.name) + ' (en inglés)</a>.</p>';
       html += '<ul>' + statusItem('Reembolsos HOMES para toda la vivienda', st, 'homes') + statusItem('Reembolsos HEAR de electrificación', st, 'hear') + '</ul>';
       html += homeTypeNote(opts.home);
       html += '<p><strong>Créditos fiscales federales:</strong> el IRS indica que el crédito 25C solo se aplica a equipos puestos en servicio hasta el 31 de diciembre de 2025, y que el crédito 25D "no está disponible para ninguna propiedad puesta en servicio después del 31 de diciembre de 2025" (<a href="https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit" target="_blank" rel="noopener">IRS 25C</a>, <a href="https://www.irs.gov/credits-deductions/residential-clean-energy-credit" target="_blank" rel="noopener">IRS 25D</a>). Ninguno de los dos cuenta para trabajos nuevos en 2027.</p>';
