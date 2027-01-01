@@ -113,7 +113,7 @@
 
 
   // 6. Freshness line on every program card and program table (Stream D).
-  var VERIFIED_TEXT = '2027 Edition.';
+  var VERIFIED_TEXT = (/^es(?:-|$)/i.test(document.documentElement.lang || '') || /^\/es(?:\/|$)/i.test(location.pathname)) ? 'Edición 2027.' : '2027 Edition.';
   function hasVerified(el) { return /verified|2027 Edition|Edición 2027/i.test(el.textContent || ''); }
   function stamp(after) {
     var p = document.createElement('p');
