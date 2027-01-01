@@ -1691,3 +1691,138 @@ html body a.ra-affiliate-cta:focus-visible {
 }
 .review-notice-label { font-weight: 700; color: #93c5fd; margin-right: 4px; }
 .status-strip .review-notice { margin: 0; }
+
+/* Layout fix 2027-01-01: nothing cut off on phones.
+   Tables become real tables again so columns wrap and fit instead of scrolling sideways inside a block table. */
+@media (max-width: 640px) {
+  main table {
+    display: table;
+    width: 100%;
+    overflow-x: visible;
+  }
+  main table th,
+  main table td {
+    white-space: normal;
+    overflow-wrap: break-word;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 4px;
+    font-size: 14px;
+  }
+  /* Five-column rating tables: fixed layout keeps every column inside the screen. */
+  main .table-scroll > table:has(> thead > tr > :nth-child(5)):not(:has(> thead > tr > :nth-child(6))),
+  main .table-scroll > table:not(:has(thead)):has(> tbody > tr:first-child > :nth-child(5)):not(:has(> tbody > tr:first-child > :nth-child(6))) {
+    table-layout: fixed;
+  }
+  main .table-scroll > table th,
+  main .table-scroll > table td {
+    padding-left: 3px;
+    padding-right: 3px;
+  }
+  main table caption {
+    white-space: normal;
+    max-width: 100%;
+  }
+  .table-scroll {
+    overflow-x: visible;
+  }
+
+  /* Wide 4- and 5-column tables become stacked cards with their column names as labels. */
+  main table.ra-main-table,
+  main table.tracker-table,
+  main table.map-table,
+  main table.change-log {
+    display: block;
+    width: 100%;
+    overflow: visible;
+  }
+  main table.ra-main-table > thead,
+  main table.tracker-table > thead,
+  main table.map-table > thead,
+  main table.change-log > thead {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    overflow: hidden !important;
+    clip: rect(0 0 0 0) !important;
+    clip-path: inset(50%) !important;
+    white-space: nowrap !important;
+  }
+  main table.ra-main-table > tbody,
+  main table.tracker-table > tbody,
+  main table.map-table > tbody,
+  main table.change-log > tbody {
+    display: block;
+  }
+  main table.ra-main-table > tbody > tr,
+  main table.tracker-table > tbody > tr,
+  main table.map-table > tbody > tr,
+  main table.change-log > tbody > tr {
+    display: block;
+    margin: 0 0 12px;
+    padding: 10px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.03);
+  }
+  main table.ra-main-table > tbody > tr > td,
+  main table.tracker-table > tbody > tr > *,
+  main table.map-table > tbody > tr > *,
+  main table.change-log > tbody > tr > * {
+    display: block;
+    width: auto !important;
+    padding: 4px 0;
+    border: 0;
+    text-align: left;
+    font-size: 15px;
+    white-space: normal;
+    overflow-wrap: break-word;
+  }
+  main table.ra-main-table > tbody > tr > td::before,
+  main table.tracker-table > tbody > tr > td::before,
+  main table.map-table > tbody > tr > td::before,
+  main table.change-log > tbody > tr > td::before {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    color: #b8c0d9;
+    margin-bottom: 1px;
+  }
+  main table.ra-main-table > tbody > tr > td:first-child,
+  main table.tracker-table > tbody > tr > th,
+  main table.map-table > tbody > tr > th,
+  main table.change-log > tbody > tr > th {
+    font-weight: 700;
+    font-size: 16px;
+    color: #f9fafb;
+  }
+  main table.ra-main-table > tbody > tr > td:nth-child(2)::before { content: "Administrator"; }
+  main table.ra-main-table > tbody > tr > td:nth-child(3)::before { content: "Benefit / Cap"; }
+  main table.ra-main-table > tbody > tr > td:nth-child(4)::before { content: "Eligibility"; }
+  main table.ra-main-table > tbody > tr > td:nth-child(5)::before { content: "How to Apply"; }
+  main table.tracker-table > tbody > tr > td:nth-child(2)::before,
+  main table.map-table > tbody > tr > td:nth-child(2)::before { content: "HEAR status"; }
+  main table.tracker-table > tbody > tr > td:nth-child(3)::before,
+  main table.map-table > tbody > tr > td:nth-child(3)::before { content: "HOMES status"; }
+  main table.tracker-table > tbody > tr > td:nth-child(4)::before,
+  main table.map-table > tbody > tr > td:nth-child(4)::before { content: "State energy office"; }
+  main table.change-log > tbody > tr > td:nth-child(1)::before { content: "Program date"; }
+  main table.change-log > tbody > tr > td:nth-child(3)::before { content: "Change"; }
+  main table.change-log > tbody > tr > td:nth-child(4)::before { content: "Source"; }
+  main table.ra-main-table caption,
+  main table.tracker-table caption,
+  main table.map-table caption,
+  main table.change-log caption {
+    display: block;
+    width: 100%;
+    text-align: left;
+    white-space: normal;
+  }
+  .ra-mobile-table-scroll,
+  .table-scroll:has(> table.tracker-table),
+  .table-scroll:has(> table.map-table),
+  .table-scroll:has(> table.change-log) {
+    overflow: visible !important;
+    max-height: none !important;
+  }
+}
