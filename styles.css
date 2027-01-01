@@ -1693,53 +1693,55 @@ html body a.ra-affiliate-cta:focus-visible {
 .status-strip .review-notice { margin: 0; }
 
 /* Layout fix 2027-01-01: nothing cut off on phones.
-   Tables become real tables again so columns wrap and fit instead of scrolling sideways inside a block table. */
-@media (max-width: 640px) {
+   Every table fits its container. On phones, tables with three or more columns
+   become stacked cards whose labels come from that table's own column headers. */
+main table {
+  max-width: 100%;
+}
+
+@media screen and (max-width: 640px) {
   main table {
     display: table;
-    width: 100%;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100%;
+    table-layout: fixed;
     overflow-x: visible;
   }
   main table th,
   main table td {
-    white-space: normal;
+    white-space: normal !important;
     overflow-wrap: break-word;
     word-break: normal;
     hyphens: manual;
     padding: 6px 4px;
     font-size: 14px;
   }
-  /* Five-column rating tables: fixed layout keeps every column inside the screen. */
-  main .table-scroll > table:has(> thead > tr > :nth-child(5)):not(:has(> thead > tr > :nth-child(6))),
-  main .table-scroll > table:not(:has(thead)):has(> tbody > tr:first-child > :nth-child(5)):not(:has(> tbody > tr:first-child > :nth-child(6))) {
-    table-layout: fixed;
-  }
-  main .table-scroll > table th,
-  main .table-scroll > table td {
-    padding-left: 3px;
-    padding-right: 3px;
+  main table td a,
+  main table th a {
+    overflow-wrap: break-word;
+    white-space: normal;
   }
   main table caption {
     white-space: normal;
+    overflow-wrap: break-word;
     max-width: 100%;
   }
   .table-scroll {
     overflow-x: visible;
   }
-
-  /* Wide 4- and 5-column tables become stacked cards with their column names as labels. */
-  main table.ra-main-table,
-  main table.tracker-table,
-  main table.map-table,
-  main table.change-log {
-    display: block;
-    width: 100%;
-    overflow: visible;
+  main div:has(> table) {
+    max-width: 100%;
   }
-  main table.ra-main-table > thead,
-  main table.tracker-table > thead,
-  main table.map-table > thead,
-  main table.change-log > thead {
+
+  html body main table:has(> thead > tr > :nth-child(3)):not(.utility-main-table) {
+    display: block;
+    position: relative;
+    overflow: visible;
+    border-collapse: separate;
+    border-spacing: 0;
+  }
+  html body main table:has(> thead > tr > :nth-child(3)):not(.utility-main-table) > thead {
     position: absolute !important;
     width: 1px !important;
     height: 1px !important;
@@ -1748,81 +1750,73 @@ html body a.ra-affiliate-cta:focus-visible {
     clip-path: inset(50%) !important;
     white-space: nowrap !important;
   }
-  main table.ra-main-table > tbody,
-  main table.tracker-table > tbody,
-  main table.map-table > tbody,
-  main table.change-log > tbody {
+  html body main table:has(> thead > tr > :nth-child(3)):not(.utility-main-table) > tbody,
+  html body main table:has(> thead > tr > :nth-child(3)):not(.utility-main-table) > tfoot {
     display: block;
   }
-  main table.ra-main-table > tbody > tr,
-  main table.tracker-table > tbody > tr,
-  main table.map-table > tbody > tr,
-  main table.change-log > tbody > tr {
+  html body main table:has(> thead > tr > :nth-child(3)):not(.utility-main-table) > :is(tbody, tfoot) > tr:not([hidden]) {
     display: block;
+    width: 100%;
     margin: 0 0 12px;
     padding: 10px 12px;
-    border: 1px solid rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.18);
     border-radius: 12px;
     background: rgba(255, 255, 255, 0.03);
   }
-  main table.ra-main-table > tbody > tr > td,
-  main table.tracker-table > tbody > tr > *,
-  main table.map-table > tbody > tr > *,
-  main table.change-log > tbody > tr > * {
+  html body main table:has(> thead > tr > :nth-child(3)):not(.utility-main-table) > :is(tbody, tfoot) > tr > :is(td, th) {
     display: block;
     width: auto !important;
-    padding: 4px 0;
-    border: 0;
-    text-align: left;
-    font-size: 15px;
-    white-space: normal;
+    min-width: 0 !important;
+    max-width: 100%;
+    padding: 5px 0 !important;
+    border: 0 !important;
+    text-align: left !important;
+    font-size: 15px !important;
+    line-height: 1.45 !important;
+    white-space: normal !important;
     overflow-wrap: break-word;
   }
-  main table.ra-main-table > tbody > tr > td::before,
-  main table.tracker-table > tbody > tr > td::before,
-  main table.map-table > tbody > tr > td::before,
-  main table.change-log > tbody > tr > td::before {
+  html body main table:has(> thead > tr > :nth-child(3)):not(.utility-main-table) > :is(tbody, tfoot) > tr > td::before {
+    content: attr(data-label);
     display: block;
     font-size: 14px;
     font-weight: 700;
     color: #b8c0d9;
     margin-bottom: 1px;
   }
-  main table.ra-main-table > tbody > tr > td:first-child,
-  main table.tracker-table > tbody > tr > th,
-  main table.map-table > tbody > tr > th,
-  main table.change-log > tbody > tr > th {
+  html body main table:has(> thead > tr > :nth-child(3)):not(.utility-main-table) > :is(tbody, tfoot) > tr > td:empty::before,
+  html body main table:has(> thead > tr > :nth-child(3)):not(.utility-main-table) > :is(tbody, tfoot) > tr > td[data-label=""]::before {
+    display: none;
+  }
+  html body main table:has(> thead > tr > :nth-child(3)):not(.utility-main-table) > :is(tbody, tfoot) > tr > :first-child {
     font-weight: 700;
-    font-size: 16px;
+    font-size: 16px !important;
     color: #f9fafb;
   }
-  main table.ra-main-table > tbody > tr > td:nth-child(2)::before { content: "Administrator"; }
-  main table.ra-main-table > tbody > tr > td:nth-child(3)::before { content: "Benefit / Cap"; }
-  main table.ra-main-table > tbody > tr > td:nth-child(4)::before { content: "Eligibility"; }
-  main table.ra-main-table > tbody > tr > td:nth-child(5)::before { content: "How to Apply"; }
-  main table.tracker-table > tbody > tr > td:nth-child(2)::before,
-  main table.map-table > tbody > tr > td:nth-child(2)::before { content: "HEAR status"; }
-  main table.tracker-table > tbody > tr > td:nth-child(3)::before,
-  main table.map-table > tbody > tr > td:nth-child(3)::before { content: "HOMES status"; }
-  main table.tracker-table > tbody > tr > td:nth-child(4)::before,
-  main table.map-table > tbody > tr > td:nth-child(4)::before { content: "State energy office"; }
-  main table.change-log > tbody > tr > td:nth-child(1)::before { content: "Program date"; }
-  main table.change-log > tbody > tr > td:nth-child(3)::before { content: "Change"; }
-  main table.change-log > tbody > tr > td:nth-child(4)::before { content: "Source"; }
-  main table.ra-main-table caption,
-  main table.tracker-table caption,
-  main table.map-table caption,
-  main table.change-log caption {
+  html body main table:has(> thead > tr > :nth-child(3)):not(.utility-main-table) > caption {
     display: block;
     width: 100%;
+    max-width: 100%;
+    margin-bottom: 8px;
     text-align: left;
     white-space: normal;
+    overflow-wrap: break-word;
   }
-  .ra-mobile-table-scroll,
-  .table-scroll:has(> table.tracker-table),
-  .table-scroll:has(> table.map-table),
-  .table-scroll:has(> table.change-log) {
+  html body main .ra-mobile-table-scroll,
+  html body main div:has(> table:has(> thead > tr > :nth-child(3)):not(.utility-main-table)) {
     overflow: visible !important;
     max-height: none !important;
+    max-width: 100%;
+  }
+  html body main table:not(.utility-main-table) [hidden] {
+    display: none !important;
+  }
+}
+
+/* On wider screens, keep long web addresses inside utility table cells. */
+@media screen and (min-width: 641px) {
+  main table.utility-main-table th,
+  main table.utility-main-table td {
+    overflow-wrap: anywhere;
   }
 }
