@@ -1815,8 +1815,11 @@ main table {
 
 /* On wider screens, keep long web addresses inside utility table cells. */
 @media screen and (min-width: 641px) {
-  main table.utility-main-table th,
-  main table.utility-main-table td {
-    overflow-wrap: anywhere;
+  html body main table.utility-main-table {
+    table-layout: fixed;
+  }
+  html body main table.utility-main-table th,
+  html body main table.utility-main-table td {
+    overflow-wrap: break-word;
   }
 }
