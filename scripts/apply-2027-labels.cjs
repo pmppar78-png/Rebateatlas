@@ -9,9 +9,9 @@ const DATE = MON + '\\s+\\d{1,2},\\s+2026';
 
 function processHTML(input, rel) {
  // Skip scripts, styles, and comments entirely.
- return input.replace(/<!--[\s\S]*?-->|<script\b[\s\S]*?<\/script\s*>|<style\b[\s\S]*?<\/style\s*>|<p class="(byline|sources-verified|page-reviewed|verified-line|blog-date|status-item status-verified)">([\s\S]*?)<\/p>|<h2>([\s\S]*?)<\/h2>/gi,
- (all, cls, inner, heading) => {
-   if (heading !== undefined) {
+ return input.replace(/<!--[\s\S]*?-->|<script\b[\s\S]*?<\/script\s*>|<style\b[\s\S]*?<\/style\s*>|<p class="(byline|sources-verified|page-reviewed|verified-line|blog-date|status-item status-verified)"( data-page-reviewed)?>([\s\S]*?)<\/p>|<h2>([\s\S]*?)<\/h2>/gi,
+ (all, cls, attr, inner) => {
+   if (!cls) {
      return all.replace(new RegExp('^<h2>(Official (?:[A-Za-z ]+ )?Sources) (?:Verified|Checked) (' + DATE + ')</h2>$'), '<h2>$1 as of $2</h2>');
    }
    if (!cls) return all;
@@ -34,7 +34,7 @@ function processHTML(input, rel) {
      n = n.replace(new RegExp('^<span class="status-label">([A-Za-z ]+) status checked (' + DATE + ')\\.</span>'), '<span class="status-label">$1 source data as of $2.</span>');
    }
    // A class is not enough if the selected paragraph contains nested paragraphs.
-   return '<p class="' + cls + '">' + n + '</p>';
+   return '<p class="' + cls + '"' + (attr || '') + '>' + n + '</p>';
  });
 }
 
