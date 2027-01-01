@@ -6,7 +6,8 @@ if ('serviceWorker' in navigator) {
 document.addEventListener('DOMContentLoaded', () => {
   const yearEl = document.getElementById('year');
   if (yearEl) {
-    yearEl.textContent = new Date().getFullYear();
+    const writtenYear = parseInt(yearEl.textContent.trim(), 10) || 0;
+    yearEl.textContent = String(Math.max(writtenYear, new Date().getFullYear()));
   }
 
   // ── Mobile Quick Links (replaces hamburger drawer on mobile) ──

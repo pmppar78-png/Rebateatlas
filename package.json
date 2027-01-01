@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "node scripts/build-site-index.mjs && node scripts/add-metro-sitemap.cjs && node scripts/validate-generated.cjs",
+    "build": "node scripts/write-footer-year.cjs && node scripts/build-site-index.mjs && node scripts/add-metro-sitemap.cjs && node scripts/validate-generated.cjs",
     "dev": "netlify dev",
     "test": "node scripts/test-provider-ctas.cjs",
     "check": "node scripts/validate-generated.cjs"

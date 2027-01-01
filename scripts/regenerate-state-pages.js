@@ -554,7 +554,7 @@ ${neighborLinks}
   </main>
 
   <footer class="site-footer" role="contentinfo">
-    <p>&copy; <span id="year"></span> Rebate Atlas. Educational use only &middot; Not tax or legal advice.</p>
+    <p>&copy; <span id="year">2027</span> Rebate Atlas. Educational use only &middot; Not tax or legal advice.</p>
     <p>Some suggestions may include sponsored partners. This does not affect guidance.</p>
     <p><a href="/chat" class="inline-link">Ask the AI</a> &middot; <a href="/states/" class="inline-link">States</a> &middot; <a href="/categories/" class="inline-link">Categories</a> &middot; <a href="/blog/" class="inline-link">Updates</a> &middot; <a href="/about" class="inline-link">About</a> &middot; <a href="/faq" class="inline-link">FAQ</a> &middot; <a href="/privacy-policy" class="inline-link">Privacy Policy</a> &middot; <a href="/terms" class="inline-link">Terms</a> &middot; <a href="/contact" class="inline-link">Contact</a></p>
   </footer>
