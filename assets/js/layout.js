@@ -177,6 +177,75 @@
     for (var j = 0; j < ra.length; j++) ra[j].setAttribute('aria-hidden', 'true');
   }
 
+
+  // Keep every cell's mobile label in sync with its own table, including
+  // tables that calculators and lookup tools create after the page loads.
+  function labelTables() {
+    var tables = document.querySelectorAll('main table');
+    Array.prototype.forEach.call(tables, function (table) {
+      var head = table.tHead;
+      if (!head || !head.rows.length) return;
+      var headers = [];
+      Array.prototype.forEach.call(head.rows[head.rows.length - 1].cells, function (header) {
+        var label = header.textContent.replace(/\s+/g, ' ').trim();
+        for (var n = 0; n < (header.colSpan || 1); n++) headers.push(label);
+      });
+      var cards = headers.length >= 3 && !table.classList.contains('utility-main-table');
+      function setRole(el, value) {
+        if (cards && !el.hasAttribute('role')) el.setAttribute('role', value);
+      }
+      if (table.style.minWidth) table.style.removeProperty('min-width');
+      setRole(table, 'table');
+      setRole(head, 'rowgroup');
+      Array.prototype.forEach.call(head.rows, function (row) {
+        setRole(row, 'row');
+        Array.prototype.forEach.call(row.cells, function (cell) { setRole(cell, cell.tagName === 'TH' ? 'columnheader' : 'cell'); });
+      });
+      var sections = Array.prototype.slice.call(table.tBodies);
+      if (table.tFoot) sections.push(table.tFoot);
+      sections.forEach(function (section) {
+        setRole(section, 'rowgroup');
+        Array.prototype.forEach.call(section.rows, function (row) {
+          setRole(row, 'row');
+          var index = 0;
+          Array.prototype.forEach.call(row.cells, function (cell) {
+            if (cell.tagName === 'TD') {
+              if (index < headers.length && cell.getAttribute('data-label') !== headers[index]) {
+                cell.setAttribute('data-label', headers[index]);
+              }
+              setRole(cell, 'cell');
+            } else {
+              setRole(cell, 'rowheader');
+            }
+            index += cell.colSpan || 1;
+          });
+        });
+      });
+    });
+  }
+  labelTables();
+  document.addEventListener('DOMContentLoaded', labelTables);
+  window.addEventListener('load', labelTables);
+  if (window.MutationObserver) {
+    var labelPending = false;
+    new MutationObserver(function (mutations) {
+      if (labelPending) return;
+      var relevant = mutations.some(function (m) {
+        var target = m.target.nodeType === 1 ? m.target : m.target.parentElement;
+        if (target && target.closest && target.closest('table')) return true;
+        return Array.prototype.some.call(m.addedNodes, function (node) {
+          return node.nodeType === 1 && (node.matches('table') || !!node.querySelector('table'));
+        });
+      });
+      if (!relevant) return;
+      labelPending = true;
+      Promise.resolve().then(function () {
+        labelPending = false;
+        labelTables();
+      });
+    }).observe(document.documentElement, { childList: true, subtree: true, characterData: true });
+  }
+
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', enhance);
   else enhance();
   // Run again after late injections.
