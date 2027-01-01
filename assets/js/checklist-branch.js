@@ -54,7 +54,7 @@
       '<tr><th scope="row">CEE Tier 1, split, Path B (cooling-focused or dual fuel), from January 1, 2026</th><td>16.0 or higher</td><td>11.0 or higher</td><td>8.0 or higher</td><td>COP at 5\u00b0F at least 1.75; capacity at 5\u00b0F at least 50% of capacity at 47\u00b0F; AHRI 1380 load management</td></tr>' +
       '<tr><th scope="row">CEE Tier 1, packaged, from January 1, 2026</th><td>15.2 or higher</td><td>10.0 or higher</td><td>7.2 or higher</td><td>COP at 5\u00b0F at least 1.75; capacity at 5\u00b0F at least 45% of capacity at 47\u00b0F; AHRI 1380 load management</td></tr>' +
       '</tbody></table></div>' +
-      '<p class="tool-note">CEE\'s Advanced Tier refers to the DOE Cold Climate Heat Pump Challenge specification. Sources: ' + src(ES_HP, 'ENERGY STAR heat pump criteria') + ', ' + src(CEE_HP, 'CEE electric HVAC specification effective January 1, 2026') + ', and the ' + src(AHRI, 'AHRI Directory') + ' for the certified ratings of a matched system. Checked December 31, 2026.</p>'
+      '<p class="tool-note">CEE\'s Advanced Tier refers to the DOE Cold Climate Heat Pump Challenge specification. Sources: ' + src(ES_HP, 'ENERGY STAR heat pump criteria') + ', ' + src(CEE_HP, 'CEE electric HVAC specification effective January 1, 2026') + ', and the ' + src(AHRI, 'AHRI Directory') + ' for the certified ratings of a matched system. 2027 Edition.</p>'
   };
 
   B.hpwh = {
@@ -72,7 +72,7 @@
       '<tr><th scope="row">Integrated, 120 volt / 15 amp</th><td>UEF 2.20 or higher</td><td>UEF 2.20 or higher</td><td>UEF 3.30 or higher</td></tr>' +
       '<tr><th scope="row">Split-system heat pump water heater</th><td>UEF 2.20 or higher</td><td>UEF 2.20 or higher</td><td>UEF 3.30 or higher</td></tr>' +
       '</tbody></table></div>' +
-      '<p class="tool-note">ENERGY STAR also requires a first-hour rating of at least 45 gallons per hour and a sealed-system warranty of at least 6 years. CEE tiers also require ENERGY STAR Version 5.0 compliance. The CEE specification lists AHRI Standard 1430 for the Advanced Tier, and for Tier 1 it notes that AHRI 1430 was not required until January 1, 2026. Sources: ' + src(ES_WH, 'ENERGY STAR water heater criteria') + ' and ' + src(CEE_WH, 'CEE electric water heating specification effective January 1, 2025') + '. Checked December 31, 2026.</p>'
+      '<p class="tool-note">ENERGY STAR also requires a first-hour rating of at least 45 gallons per hour and a sealed-system warranty of at least 6 years. CEE tiers also require ENERGY STAR Version 5.0 compliance. The CEE specification lists AHRI Standard 1430 for the Advanced Tier, and for Tier 1 it notes that AHRI 1430 was not required until January 1, 2026. Sources: ' + src(ES_WH, 'ENERGY STAR water heater criteria') + ' and ' + src(CEE_WH, 'CEE electric water heating specification effective January 1, 2025') + '. 2027 Edition.</p>'
   };
 
   B.insulation = {
@@ -92,7 +92,7 @@
       '<tr><th scope="row">4C, 5 and 6</th><td>R60</td><td>R49</td><td>R30</td></tr>' +
       '<tr><th scope="row">7 and 8</th><td>R60</td><td>R49</td><td>R38</td></tr>' +
       '</tbody></table></div>' +
-      '<p class="tool-note">Walls: ENERGY STAR says that when exterior siding is removed from an uninsulated wood-frame wall, blow insulation into the cavity, and add R5 insulating sheathing in zone 3 or R5 to R10 in zones 4\u20138. Basement or crawlspace walls: R5 sheathing or R13 batts in zone 3; R10 sheathing or R13 batts in zones 4A and 4B; R15 sheathing or R19 batts in zones 4C and 5\u20138. Sources: ' + src(ES_INS, 'ENERGY STAR recommended insulation R-values') + ' and the ' + src(DOE_INS, 'DOE 2021 IECC insulation table') + ', which lists ceiling R30 in zone 1, R49 in zones 2 and 3, and R60 in zones 4 through 8. Checked December 31, 2026.</p>'
+      '<p class="tool-note">Walls: ENERGY STAR says that when exterior siding is removed from an uninsulated wood-frame wall, blow insulation into the cavity, and add R5 insulating sheathing in zone 3 or R5 to R10 in zones 4\u20138. Basement or crawlspace walls: R5 sheathing or R13 batts in zone 3; R10 sheathing or R13 batts in zones 4A and 4B; R15 sheathing or R19 batts in zones 4C and 5\u20138. Sources: ' + src(ES_INS, 'ENERGY STAR recommended insulation R-values') + ' and the ' + src(DOE_INS, 'DOE 2021 IECC insulation table') + ', which lists ceiling R30 in zone 1, R49 in zones 2 and 3, and R60 in zones 4 through 8. 2027 Edition.</p>'
   };
 
   B.windows = {
@@ -111,7 +111,7 @@
       '<tr><th scope="row">South-Central</th><td>0.28 or lower</td><td>0.23 or lower</td></tr>' +
       '<tr><th scope="row">Southern</th><td>0.32 or lower</td><td>0.23 or lower</td></tr>' +
       '</tbody></table></div>' +
-      '<p class="tool-note">Air leakage must be 0.3 cfm/ft\u00b2 or lower. U-factor is in Btu/h\u00b7ft\u00b2\u00b7\u00b0F. Source: ' + src(ES_WIN, 'ENERGY STAR certification criteria for residential windows (October 2023 table)') + '. Checked December 31, 2026.</p>'
+      '<p class="tool-note">Air leakage must be 0.3 cfm/ft\u00b2 or lower. U-factor is in Btu/h\u00b7ft\u00b2\u00b7\u00b0F. Source: ' + src(ES_WIN, 'ENERGY STAR certification criteria for residential windows (October 2023 table)') + '. 2027 Edition.</p>'
   };
 
   B.panel = {
