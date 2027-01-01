@@ -54,7 +54,7 @@
       '<tr><th scope="row">CEE nivel 1, sistema dividido, vía B (orientada a refrigeración o combustible dual), desde el 1 de enero de 2026</th><td>16.0 o más</td><td>11.0 o más</td><td>8.0 o más</td><td>COP a 5\u00b0F de al menos 1.75; capacidad a 5\u00b0F de al menos el 50% de la capacidad a 47\u00b0F; gestión de carga AHRI 1380</td></tr>' +
       '<tr><th scope="row">CEE nivel 1, equipo compacto, desde el 1 de enero de 2026</th><td>15.2 o más</td><td>10.0 o más</td><td>7.2 o más</td><td>COP a 5\u00b0F de al menos 1.75; capacidad a 5\u00b0F de al menos el 45% de la capacidad a 47\u00b0F; gestión de carga AHRI 1380</td></tr>' +
       '</tbody></table></div>' +
-      '<p class="tool-note">El nivel avanzado de CEE remite a la especificación del DOE Cold Climate Heat Pump Challenge. Fuentes: ' + src(ES_HP, 'criterios de ENERGY STAR para bombas de calor') + ', ' + src(CEE_HP, 'especificación de CEE para equipos eléctricos de climatización vigente desde el 1 de enero de 2026') + ', y el ' + src(AHRI, 'directorio de AHRI') + ' para las calificaciones certificadas de un sistema combinado. Edición 2027.</p>'
+      '<p class="tool-note">El nivel avanzado de CEE remite a la especificación del DOE Cold Climate Heat Pump Challenge. Fuentes: ' + src(ES_HP, 'criterios de ENERGY STAR para bombas de calor') + ', ' + src(CEE_HP, 'especificación de CEE para equipos eléctricos de climatización vigente desde el 1 de enero de 2026') + ', y el ' + src(AHRI, 'directorio de AHRI') + ' para las calificaciones certificadas de un sistema combinado (consultado el 31 de diciembre de 2026). Edición 2027.</p>'
   };
 
   B.hpwh = {
@@ -72,7 +72,7 @@
       '<tr><th scope="row">Integrado, 120 voltios / 15 amperios</th><td>UEF 2.20 o más</td><td>UEF 2.20 o más</td><td>UEF 3.30 o más</td></tr>' +
       '<tr><th scope="row">Calentador de agua con bomba de calor de sistema dividido</th><td>UEF 2.20 o más</td><td>UEF 2.20 o más</td><td>UEF 3.30 o más</td></tr>' +
       '</tbody></table></div>' +
-      '<p class="tool-note">ENERGY STAR también exige una capacidad de primera hora de al menos 45 galones por hora y una garantía del sistema sellado de al menos 6 años. Los niveles de CEE también exigen cumplir la versión 5.0 de ENERGY STAR. La especificación de CEE indica la norma AHRI 1430 para el nivel avanzado, y para el nivel 1 señala que AHRI 1430 no se exigía hasta el 1 de enero de 2026. Fuentes: ' + src(ES_WH, 'criterios de ENERGY STAR para calentadores de agua') + ' and ' + src(CEE_WH, 'especificación de CEE para calentamiento de agua eléctrico vigente desde el 1 de enero de 2025') + '. Edición 2027.</p>'
+      '<p class="tool-note">ENERGY STAR también exige una capacidad de primera hora de al menos 45 galones por hora y una garantía del sistema sellado de al menos 6 años. Los niveles de CEE también exigen cumplir la versión 5.0 de ENERGY STAR. La especificación de CEE indica la norma AHRI 1430 para el nivel avanzado, y para el nivel 1 señala que AHRI 1430 no se exigía hasta el 1 de enero de 2026. Fuentes: ' + src(ES_WH, 'criterios de ENERGY STAR para calentadores de agua') + ' and ' + src(CEE_WH, 'especificación de CEE para calentamiento de agua eléctrico vigente desde el 1 de enero de 2025') + ' (consultado el 31 de diciembre de 2026). Edición 2027.</p>'
   };
 
   B.insulation = {
@@ -92,7 +92,7 @@
       '<tr><th scope="row">4C, 5 y 6</th><td>R60</td><td>R49</td><td>R30</td></tr>' +
       '<tr><th scope="row">7 y 8</th><td>R60</td><td>R49</td><td>R38</td></tr>' +
       '</tbody></table></div>' +
-      '<p class="tool-note">Paredes: ENERGY STAR indica que, cuando se retira el revestimiento exterior de una pared con estructura de madera sin aislamiento, se debe insuflar aislamiento en la cavidad y agregar revestimiento aislante R5 en la zona 3, o de R5 a R10 en las zonas 4 a 8. Paredes de sótanos o espacios bajo el piso: revestimiento R5 o mantas R13 en la zona 3; revestimiento R10 o mantas R13 en las zonas 4A y 4B; revestimiento R15 o mantas R19 en las zonas 4C y 5 a 8. Fuentes: ' + src(ES_INS, 'valores R de aislamiento recomendados por ENERGY STAR') + ' y la ' + src(DOE_INS, 'tabla del DOE con los niveles de aislamiento del IECC 2021') + ', que indica R30 en el techo de la zona 1, R49 en las zonas 2 y 3, y R60 en las zonas 4 a 8. Edición 2027.</p>'
+      '<p class="tool-note">Paredes: ENERGY STAR indica que, cuando se retira el revestimiento exterior de una pared con estructura de madera sin aislamiento, se debe insuflar aislamiento en la cavidad y agregar revestimiento aislante R5 en la zona 3, o de R5 a R10 en las zonas 4 a 8. Paredes de sótanos o espacios bajo el piso: revestimiento R5 o mantas R13 en la zona 3; revestimiento R10 o mantas R13 en las zonas 4A y 4B; revestimiento R15 o mantas R19 en las zonas 4C y 5 a 8. Fuentes: ' + src(ES_INS, 'valores R de aislamiento recomendados por ENERGY STAR') + ' y la ' + src(DOE_INS, 'tabla del DOE con los niveles de aislamiento del IECC 2021') + ', que indica R30 en el techo de la zona 1, R49 en las zonas 2 y 3, y R60 en las zonas 4 a 8 (consultado el 31 de diciembre de 2026). Edición 2027.</p>'
   };
 
   B.windows = {
@@ -111,7 +111,7 @@
       '<tr><th scope="row">Centro-sur</th><td>0.28 o menos</td><td>0.23 o menos</td></tr>' +
       '<tr><th scope="row">Sur</th><td>0.32 o menos</td><td>0.23 o menos</td></tr>' +
       '</tbody></table></div>' +
-      '<p class="tool-note">La filtración de aire debe ser de 0.3 cfm/ft\u00b2 o menos. El factor U se expresa en Btu/h\u00b7ft\u00b2\u00b7\u00b0F. Fuente: ' + src(ES_WIN, 'criterios de certificación ENERGY STAR para ventanas residenciales (tabla de octubre de 2023)') + '. Edición 2027.</p>'
+      '<p class="tool-note">La filtración de aire debe ser de 0.3 cfm/ft\u00b2 o menos. El factor U se expresa en Btu/h\u00b7ft\u00b2\u00b7\u00b0F. Fuente: ' + src(ES_WIN, 'criterios de certificación ENERGY STAR para ventanas residenciales (tabla de octubre de 2023)') + ' (consultado el 31 de diciembre de 2026). Edición 2027.</p>'
   };
 
   B.panel = {
